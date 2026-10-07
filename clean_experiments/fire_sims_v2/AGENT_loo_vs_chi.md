@@ -161,6 +161,22 @@ Every row printed by the run also shows the per-shard wall-clock
 (`folds Xs full Ys`). **Report these timings.** They set the time limit for
 step 4.
 
+For comparison, the CPU reference (Apple M4 Max) took, per trial:
+- n=20: folds 143–183 s, full model 31–41 s
+- n=50: folds 331–398 s, full model 33–36 s
+
+Its rule epochs, to compare against:
+
+| n | trial | chi | loo | loo1se | iwloo | iwloo1se |
+|---|---|---|---|---|---|---|
+| 20 | 0 | 33 | 122 | 5 | 122 | 4 |
+| 20 | 1 | 39 | 18 | 6 | 19 | 5 |
+| 50 | 0 | 94 | 71 | 26 | 127 | 3 |
+| 50 | 1 | 16 | 6 | 5 | 550 | 6 |
+
+The n=50 t1 IW-LOO epoch (550) is late, so the GPU may legitimately land
+elsewhere.
+
 **Step 3: memory and timing at the largest n** (one task):
 
 ```bash
