@@ -95,6 +95,21 @@ data/
 *.npz
 
 # fire_sims_v2: model checkpoints and run logs are regenerated per run (summary CSVs are tracked)
-clean_experiments/fire_sims_v2/results_*/checkpoints/
+clean_experiments/fire_sims_v2/results/**/checkpoints/
 clean_experiments/fire_sims_v2/logs/*
 !clean_experiments/fire_sims_v2/logs/.gitkeep
+
+# fire_sims_v2 sub-experiments: eval caches and trained params (*.pkl) are regenerated per run
+clean_experiments/fire_sims_v2/**/*.pkl
+
+# slurm stdout/stderr of the experiment folders
+clean_experiments/fire_sims_v2/*/logs/
+clean_experiments/multiple_sims/logs/
+clean_experiments/color_plot/logs/
+tensor/*/logs/
+
+# full-text extracts of published papers (same reason as *.pdf)
+tensor/scoping/lit/txt/
+
+# personal meeting notes (public fork)
+meeting_notes/
