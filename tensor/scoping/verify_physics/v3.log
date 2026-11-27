@@ -1,0 +1,43 @@
+['x_bubble|2.0', 'a_bubble|2.0']
+x_obs [-8.1  0.   0. ] a_obs (mm/s/yr) [ 7.21328859 -0.39956121 -0.6610898 ]
+bubble: N 2048 max r 1.999 centroid/R [ 0.008 -0.008 -0.016] <x^2>/R^2 [0.208 0.195 0.191] N(<1) 245 N(<0.5) 25
+truth LSQ R=0.5 (asym 0.050): Txx=1199 Tyy=-679 Tzz=-2425 Txy=355 Txz=382 Tyz=206 rho=0.0352 Om,A,B=(26.1,18.0,-8.0)
+truth LSQ R=0.75 (asym 0.046): Txx=1346 Tyy=-829 Tzz=-2415 Txy=296 Txz=317 Tyz=140 rho=0.0351 Om,A,B=(28.8,18.9,-9.9)
+truth LSQ R=1.0 (asym 0.015): Txx=1247 Tyy=-950 Tzz=-2270 Txy=198 Txz=165 Tyz=51 rho=0.0365 Om,A,B=(30.8,17.8,-13.0)
+truth LSQ R=1.5 (asym 0.017): Txx=907 Tyy=-993 Tzz=-2153 Txy=68 Txz=87 Tyz=9 rho=0.0414 Om,A,B=(31.5,15.1,-16.4)
+truth LSQ R=2.0 (asym 0.006): Txx=909 Tyy=-934 Tzz=-1929 Txy=57 Txz=75 Tyz=10 rho=0.0362 Om,A,B=(30.6,15.1,-15.5)
+density_truth_bubbles.json: {
+ "R_grid": {
+  "0.5": {
+   "dark": [
+    0.010616156682706842,
+    0.0008445760778878283,
+    158
+   ],
+   "star": [
+    0.015086458405843009,
+    0.00045721588174540116,
+    1174
+   ],
+   "gas": [
+    0.004893161997813693,
+    0.0003061693918198527,
+    274
+   ],
+   "baryons": [
+    0.019979620403656705,
+    0.0005502599921923846,
+    1448
+   ],
+   "total": [
+    0.030595777086363546,
+    0.001
+clean_data n2000_c000-009 bub_a R=1.0: median T diag=(1083,-941,-2251) off=(130,147,45) | MAE diag=(164,20,24) off=(68,22,10) | rho med 0.0392 [0.0374,0.0412] truth 0.0365
+clean_data n2000_c000-009 bub_a R=2.0: median T diag=(900,-925,-1919) off=(40,72,4) | MAE diag=(20,12,14) off=(17,7,7) | rho med 0.0359 [0.0346,0.0371] truth 0.0362
+    flux_sun (100, 3) median per R [-0.07550743 -0.28804296 -0.45798215]
+aa_realistic_noise n2000_c000-009 bub_a_chi R=1.0: median T diag=(985,-974,-2222) off=(132,61,27) | MAE diag=(262,117,88) off=(68,112,67) | rho med 0.0400 [0.0374,0.0433] truth 0.0365
+aa_realistic_noise n2000_c000-009 bub_a_chi R=2.0: median T diag=(908,-931,-1909) off=(53,58,8) | MAE diag=(30,38,46) off=(20,40,31) | rho med 0.0358 [0.0341,0.0386] truth 0.0362
+    flux_sun_chi (100, 3) median per R [-0.09060831 -0.29671293 -0.4609421 ]
+aa_realistic_noise n0050_c000-009 bub_a_chi R=1.0: median T diag=(704,-1059,-1580) off=(4,-74,31) | MAE diag=(543,152,690) off=(200,262,158) | rho med 0.0380 [0.0262,0.0507] truth 0.0365
+aa_realistic_noise n0050_c000-009 bub_a_chi R=2.0: median T diag=(648,-1042,-1536) off=(9,-39,31) | MAE diag=(261,146,393) off=(114,162,189) | rho med 0.0377 [0.0261,0.0503] truth 0.0362
+    flux_sun_chi (100, 3) median per R [-0.08636157 -0.34291422 -0.66744256]

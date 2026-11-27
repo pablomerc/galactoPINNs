@@ -1,0 +1,70 @@
+
+######## z_sun = 0.0 pc
+
+R = 0.25 kpc   (quadrature convergence: vol 2.80e-10, surf 3.46e-11)
+ max|surf(rel) - vol| = 5.812e-10  max|surf(abs) - surf(rel)| = 6.594e-12  max|tangential-identity - vol| = 6.030e-10
+ Gauss: -tr<T>/(4piG) = 0.09968 Msun/pc3 ; <rho>_ball analytic = 0.09968 ; rho(0) = 0.13070
+        sky-mean of a_los/R = -1795.82 vs tr<T>/3 = -1795.82  (vs trT(0)/3 = -2354.66)
+ diag  T(0)      : [  866.39  -797.77 -7132.6 ]  Txz -0.0
+ diag  <T>_ball  : [  860.64  -796.02 -5452.07]  Txz 0.0
+ diag  M_LOS-fit : [  680.57  -973.07 -5094.95]  Txz -0.0
+
+R = 0.5 kpc   (quadrature convergence: vol 1.28e-10, surf 3.55e-11)
+ max|surf(rel) - vol| = 2.399e-11  max|surf(abs) - surf(rel)| = 1.182e-11  max|tangential-identity - vol| = 1.842e-11
+ Gauss: -tr<T>/(4piG) = 0.07043 Msun/pc3 ; <rho>_ball analytic = 0.07043 ; rho(0) = 0.13070
+        sky-mean of a_los/R = -1268.89 vs tr<T>/3 = -1268.89  (vs trT(0)/3 = -2354.66)
+ diag  T(0)      : [  866.39  -797.77 -7132.6 ]  Txz -0.0
+ diag  <T>_ball  : [  847.54  -792.04 -3862.18]  Txz 0.0
+ diag  M_LOS-fit : [  610.23 -1020.18 -3396.72]  Txz -0.0
+
+R = 1.0 kpc   (quadrature convergence: vol 8.52e-11, surf 2.91e-11)
+ max|surf(rel) - vol| = 1.066e-10  max|surf(abs) - surf(rel)| = 8.868e-12  max|tangential-identity - vol| = 1.073e-10
+ Gauss: -tr<T>/(4piG) = 0.04492 Msun/pc3 ; <rho>_ball analytic = 0.04492 ; rho(0) = 0.13070
+        sky-mean of a_los/R = -809.26 vs tr<T>/3 = -809.26  (vs trT(0)/3 = -2354.66)
+ diag  T(0)      : [  866.39  -797.77 -7132.6 ]  Txz -0.0
+ diag  <T>_ball  : [  812.78  -781.36 -2459.19]  Txz 0.0
+ diag  M_LOS-fit : [  611.54  -958.87 -2080.45]  Txz 0.0
+
+R = 2.0 kpc   (quadrature convergence: vol 2.04e-10, surf 3.30e-12)
+ max|surf(rel) - vol| = 2.121e-10  max|surf(abs) - surf(rel)| = 4.206e-12  max|tangential-identity - vol| = 2.224e-10
+ Gauss: -tr<T>/(4piG) = 0.02909 Msun/pc3 ; <rho>_ball analytic = 0.02909 ; rho(0) = 0.13070
+        sky-mean of a_los/R = -524.10 vs tr<T>/3 = -524.10  (vs trT(0)/3 = -2354.66)
+ diag  T(0)      : [  866.39  -797.77 -7132.6 ]  Txz -0.0
+ diag  <T>_ball  : [  729.22  -755.14 -1546.39]  Txz -0.0
+ diag  M_LOS-fit : [  577.93  -849.62 -1300.62]  Txz -0.0
+
+######## z_sun = 20.8 pc
+
+R = 0.25 kpc   (quadrature convergence: vol 2.29e-11, surf 1.36e-11)
+ max|surf(rel) - vol| = 4.729e-11  max|surf(abs) - surf(rel)| = 1.319e-10  max|tangential-identity - vol| = 4.684e-11
+ Gauss: -tr<T>/(4piG) = 0.09921 Msun/pc3 ; <rho>_ball analytic = 0.09921 ; rho(0) = 0.12889
+        sky-mean of a_los/R = -1787.27 vs tr<T>/3 = -1787.27  (vs trT(0)/3 = -2322.01)
+ diag  T(0)      : [  866.17  -797.7  -7034.49]  Txz -51.91
+ diag  <T>_ball  : [  860.48  -795.97 -5426.32]  Txz -39.09
+ diag  M_LOS-fit : [  685.44  -968.01 -5079.24]  Txz -34.98
+
+R = 0.5 kpc   (quadrature convergence: vol 3.06e-10, surf 2.09e-11)
+ max|surf(rel) - vol| = 2.888e-10  max|surf(abs) - surf(rel)| = 9.942e-11  max|tangential-identity - vol| = 2.528e-10
+ Gauss: -tr<T>/(4piG) = 0.07033 Msun/pc3 ; <rho>_ball analytic = 0.07033 ; rho(0) = 0.12889
+        sky-mean of a_los/R = -1267.04 vs tr<T>/3 = -1267.04  (vs trT(0)/3 = -2322.01)
+ diag  T(0)      : [  866.17  -797.7  -7034.49]  Txz -51.91
+ diag  <T>_ball  : [  847.43  -792.   -3856.55]  Txz -26.83
+ diag  M_LOS-fit : [  612.36 -1017.94 -3395.54]  Txz -21.46
+
+R = 1.0 kpc   (quadrature convergence: vol 1.30e-10, surf 5.91e-12)
+ max|surf(rel) - vol| = 1.160e-10  max|surf(abs) - surf(rel)| = 4.577e-11  max|tangential-identity - vol| = 1.219e-10
+ Gauss: -tr<T>/(4piG) = 0.04490 Msun/pc3 ; <rho>_ball analytic = 0.04490 ; rho(0) = 0.12889
+        sky-mean of a_los/R = -808.97 vs tr<T>/3 = -808.97  (vs trT(0)/3 = -2322.01)
+ diag  T(0)      : [  866.17  -797.7  -7034.49]  Txz -51.91
+ diag  <T>_ball  : [  812.72  -781.33 -2458.31]  Txz -15.98
+ diag  M_LOS-fit : [  611.98  -958.37 -2080.53]  Txz -11.63
+
+R = 2.0 kpc   (quadrature convergence: vol 6.64e-11, surf 1.30e-11)
+ max|surf(rel) - vol| = 3.502e-11  max|surf(abs) - surf(rel)| = 8.868e-12  max|tangential-identity - vol| = 3.854e-11
+ Gauss: -tr<T>/(4piG) = 0.02909 Msun/pc3 ; <rho>_ball analytic = 0.02909 ; rho(0) = 0.12889
+        sky-mean of a_los/R = -524.06 vs tr<T>/3 = -524.06  (vs trT(0)/3 = -2322.01)
+ diag  T(0)      : [  866.17  -797.7  -7034.49]  Txz -51.91
+ diag  <T>_ball  : [  729.19  -755.13 -1546.25]  Txz -8.91
+ diag  M_LOS-fit : [  577.99  -849.54 -1300.64]  Txz -6.16
+
+slab (units 2piG Sigma/R): ball <T> = diag(0,0,-1.5000) ; LOS-fit M = diag[-0.19 -0.19 -1.12]  (analytic: -1.5 total; LOS gives xx=yy=-3/16, zz=-9/8)

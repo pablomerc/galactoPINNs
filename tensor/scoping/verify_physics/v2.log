@@ -1,0 +1,36 @@
+N rows after dropping J0737-3039B: 52  PB: 26
+S52 52 S47 47 S47 PB 26  dropped: ['J1721-2457', 'J1946+3417', 'J2229+2643', 'J2302+4442', 'J2322-2650']
+
+[S47] sigma(T) = [234, 332, 566, 157, 202, 332]  sigma(trT)=602 sigma(rho)=0.0111  cond(F)=171
+  (d/sigma)^2 weight top5: [('B1913+16', 4.17, 0.34, np.float64(0.44)), ('J1713+0747', 1.14, 0.118, np.float64(0.27)), ('J1910+1256', 2.78, 0.727, np.float64(0.043)), ('J2017+0603', 2.5, 0.745, np.float64(0.033)), ('J1853+1303', 1.89, 0.577, np.float64(0.031))]  top5 sum 0.817
+  zs=0.0: linear 6-par fit to exact MW2022 = [620, -970, -2794, -315, 135, -324] truth=[866, -798, -7133, 0, 0, 0] bias/sig=[-1.1, -0.5, 7.7, -2.0, 0.7, -1.0] rho_fit=0.0582 (true 0.1307)
+      sum((lin-exact)/s)^2=158  sum(exact/s)^2=164  median|lin-exact|=0.41
+      3-par diag fit = [338, -1270, -2272] sig=[172, 172, 438]  -> Om,A,B=(35.6,11.3,-24.4) rho=0.0593
+  zs=0.0208: linear 6-par fit to exact MW2022 = [641, -981, -2823, -318, 150, -272] truth=[866, -798, -7034, 0, -52, 0] bias/sig=[-1.0, -0.6, 7.4, -2.0, 1.0, -0.8] rho_fit=0.0585 (true 0.1289)
+      sum((lin-exact)/s)^2=153  sum(exact/s)^2=165  median|lin-exact|=0.43
+      3-par diag fit = [400, -1314, -2344] sig=[172, 172, 438]  -> Om,A,B=(36.2,11.8,-24.4) rho=0.0603
+  SIGN CHECK: chi2(data vs +model)=542  chi2(data vs -model)=1301  chi2(data vs 0)=756  N=47
+     PB-only: +model 188  -model 1020  zero 479  N=26
+     J1713+0747: a_obs=-0.608+-0.118  MW2022 exact=-0.592  ch=PB
+     J2145-0750: a_obs=-0.401+-0.326  MW2022 exact=-1.289  ch=PB
+     J2222-0137: a_obs=-0.743+-0.336  MW2022 exact=-0.913  ch=PB
+     top chi2 contributors: [('J0645+5158', 'PS', 135), ('B1913+16', 'PB', 133), ('J2017+0603', 'PS', 100), ('J0125-2327', 'PS', 63), ('J1012-4235', 'PS', 12)]
+  REAL naive 6-par fit = [154, -1804, -1715, -222, 1608, -2372] +- [234, 332, 566, 157, 202, 332] chi2/dof=357/41=8.7 rho=0.0622
+  d pct(10,50,90)=[0.44 1.17 2.73] |z| p50=0.39  sigma p50=1.51  frac|z|<0.2=0.30 N(|z|<0.2)=14
+
+[S52] sigma(T) = [207, 314, 533, 155, 200, 316]  sigma(trT)=575 sigma(rho)=0.0106  cond(F)=146
+  (d/sigma)^2 weight top5: [('B1913+16', 4.17, 0.34, np.float64(0.433)), ('J1713+0747', 1.14, 0.118, np.float64(0.265)), ('J1910+1256', 2.78, 0.727, np.float64(0.042)), ('J2017+0603', 2.5, 0.745, np.float64(0.032)), ('J1853+1303', 1.89, 0.577, np.float64(0.031))]  top5 sum 0.803
+  zs=0.0: linear 6-par fit to exact MW2022 = [92, -520, -1993, -367, 36, 150] truth=[866, -798, -7133, 0, 0, 0] bias/sig=[-3.7, 0.9, 9.6, -2.4, 0.2, 0.5] rho_fit=0.0448 (true 0.1307)
+      sum((lin-exact)/s)^2=197  sum(exact/s)^2=183  median|lin-exact|=0.45
+      3-par diag fit = [49, -1059, -1951] sig=[160, 165, 427]  -> Om,A,B=(32.5,8.5,-24.0) rho=0.0548
+  zs=0.0208: linear 6-par fit to exact MW2022 = [110, -528, -2023, -371, 52, 203] truth=[866, -798, -7034, 0, -52, 0] bias/sig=[-3.7, 0.9, 9.4, -2.4, 0.5, 0.6] rho_fit=0.0452 (true 0.1289)
+      sum((lin-exact)/s)^2=191  sum(exact/s)^2=184  median|lin-exact|=0.47
+      3-par diag fit = [105, -1097, -2018] sig=[160, 165, 427]  -> Om,A,B=(33.1,9.1,-24.0) rho=0.0557
+  SIGN CHECK: chi2(data vs +model)=565  chi2(data vs -model)=1320  chi2(data vs 0)=758  N=52
+     PB-only: +model 188  -model 1020  zero 479  N=26
+     J1713+0747: a_obs=-0.608+-0.118  MW2022 exact=-0.592  ch=PB
+     J2145-0750: a_obs=-0.401+-0.326  MW2022 exact=-1.289  ch=PB
+     J2222-0137: a_obs=-0.743+-0.336  MW2022 exact=-0.913  ch=PB
+     top chi2 contributors: [('J0645+5158', 'PS', 135), ('B1913+16', 'PB', 133), ('J2017+0603', 'PS', 100), ('J0125-2327', 'PS', 63), ('J1721-2457', 'PS', 17)]
+  REAL naive 6-par fit = [14, -1667, -1403, -247, 1567, -2242] +- [207, 314, 533, 155, 200, 316] chi2/dof=361/46=7.8 rho=0.0565
+  d pct(10,50,90)=[0.48 1.23 3.09] |z| p50=0.42  sigma p50=1.69  frac|z|<0.2=0.29 N(|z|<0.2)=15

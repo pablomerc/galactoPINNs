@@ -1,0 +1,153 @@
+param source: gala
+unit: 1 (km/s)^2/kpc = 3.24078e-14 m/s^2 = 1.02271e-03 mm/s/yr ; 1 mm/s/yr = 977.79 (km/s)^2/kpc
+max rel diff JAX vs gala: {'phi': np.float64(3.999023334699814e-13), 'acc': 4.018670681546869e-13, 'hess': 4.030665366907344e-13, 'rho': np.float64(1.887379141862766e-15)}
+
+=== Sun at R0=8.122, z=0.0 pc ===
+T (km/s/kpc)^2 [x->GC, y->rot, z->NGP]:
+ [[  866.3884    -0.        -0.    ]
+ [   -0.      -797.7671    -0.    ]
+ [   -0.        -0.     -7132.6009]]
+asymmetry max|T-T^T| = 0.0
+eigenvalues: [-7132.6009  -797.7671   866.3884]
+tr T = -7063.980; -trT/4piG = 1.307009e+08 Msun/kpc^3 = 0.13070 Msun/pc^3 ; analytic rho = 0.13070 Msun/pc^3 ; rel diff 2.00e-15
+midplane: vc=229.404 km/s dvc/dR=-1.2148 A=14.7298 B=-13.5150 Omega=A-B=28.2448 kappa^2=-4B(A-B)=1526.913
+gala+FD (independent): vc=229.4040 dvc=-1.21476 A=14.7298 B=-13.5150
+Heisler-Tremaine (A,B midplane):  {'Txx': 866.3884, 'Tyy': -797.7671, 'Tzz': -7132.6009}
+autodiff T diag:                  {'Txx': np.float64(866.3883936486409), 'Tyy': np.float64(-797.767092365737), 'Tzz': np.float64(-7132.600924673767)}
+Hill check T_xx + Omega^2 = 1664.1555 vs 4 A Omega = 1664.1555
+nu^2 = -T_zz = 7132.60; 4piG rho = 7063.98; 2(A^2-B^2) = 68.621
+inverse map from T: Omega=28.2448 A=14.7298 B=-13.5150
+in-plane: max|n^T T n - formula| = 1.705e-12; max|exact(d=1pc)/d - n^T T n| = 1.047e-01
+3D: max|n^T T n - axisym formula| = 1.455e-11 ; with T_xz,T_yz cross terms: 1.455e-11
+sky-average <n^T T n> = -3824.80 (grid, not equal-area) ; trT/3 = -2354.66
+
+=== Sun at R0=8.122, z=20.8 pc ===
+T (km/s/kpc)^2 [x->GC, y->rot, z->NGP]:
+ [[  866.1745    -0.       -51.9086]
+ [   -0.      -797.7005    -0.    ]
+ [  -51.9086    -0.     -7034.4942]]
+asymmetry max|T-T^T| = 4.263256414560601e-14
+eigenvalues: [-7034.8352  -797.7005   866.5155]
+tr T = -6966.020; -trT/4piG = 1.288884e+08 Msun/kpc^3 = 0.12889 Msun/pc^3 ; analytic rho = 0.12889 Msun/pc^3 ; rel diff -2.11e-15
+midplane: vc=229.404 km/s dvc/dR=-1.2148 A=14.7298 B=-13.5150 Omega=A-B=28.2448 kappa^2=-4B(A-B)=1526.913
+at z_sun: vc=229.394 A=14.7279 B=-13.5157
+Heisler-Tremaine (A,B midplane):  {'Txx': 866.3884, 'Tyy': -797.7671, 'Tzz': -7034.6415}
+autodiff T diag:                  {'Txx': np.float64(866.1744613138253), 'Tyy': np.float64(-797.700462346786), 'Tzz': np.float64(-7034.494183495131)}
+Heisler-Tremaine (A,B at z_sun):  {'Txx': 866.1745, 'Tyy': -797.7005, 'Tzz': -7034.4942}
+Hill check T_xx + Omega^2 = 1663.9416 vs 4 A Omega = 1664.1555
+nu^2 = -T_zz = 7034.49; 4piG rho = 6966.02; 2(A^2-B^2) = 68.621
+inverse map from T: Omega=28.2436 A=14.7279 B=-13.5157
+in-plane: max|n^T T n - formula| = 2.139e-01; max|exact(d=1pc)/d - n^T T n| = 1.047e-01
+3D: max|n^T T n - axisym formula| = 5.194e+01 ; with T_xz,T_yz cross terms: 2.139e-01
+sky-average <n^T T n> = -3772.00 (grid, not equal-area) ; trT/3 = -2322.01
+
+=== Taylor truncation: exact Sun-relative a_los vs d n^T T n (and + 2nd order) ===
+
+-- z_sun = 0.0 pc ; |T|_max-eig = 7132.6; columns: d, exact[mm/s/yr], lin, frac_err_lin, frac_err_2nd, |err_lin|[mm/s/yr]
+l=   0 b=   0 d=0.2: exact= +0.1807 lin= +0.1772 frac_lin=  -0.019 frac_2nd=  -0.000 |err|=0.0035  err/(|T|d)=0.0024
+l=   0 b=   0 d=0.5: exact= +0.4652 lin= +0.4430 frac_lin=  -0.048 frac_2nd=  -0.001 |err|=0.0222  err/(|T|d)=0.0061
+l=   0 b=   0 d=1.0: exact= +0.9768 lin= +0.8861 frac_lin=  -0.093 frac_2nd=  -0.005 |err|=0.0907  err/(|T|d)=0.0124
+l=   0 b=   0 d=2.0: exact= +2.1494 lin= +1.7721 frac_lin=  -0.176 frac_2nd=  -0.015 |err|=0.3773  err/(|T|d)=0.0259
+l=  30 b=   0 d=0.2: exact= +0.0916 lin= +0.0921 frac_lin=  +0.006 frac_2nd=  +0.001 |err|=0.0006  err/(|T|d)=0.0004
+l=  30 b=   0 d=0.5: exact= +0.2259 lin= +0.2303 frac_lin=  +0.019 frac_2nd=  +0.006 |err|=0.0044  err/(|T|d)=0.0012
+l=  30 b=   0 d=1.0: exact= +0.4365 lin= +0.4606 frac_lin=  +0.055 frac_2nd=  +0.028 |err|=0.0241  err/(|T|d)=0.0033
+l=  30 b=   0 d=2.0: exact= +0.7581 lin= +0.9212 frac_lin=  +0.215 frac_2nd=  +0.152 |err|=0.1631  err/(|T|d)=0.0112
+l=  90 b=   0 d=0.2: exact= -0.1631 lin= -0.1632 frac_lin=  +0.001 frac_2nd=  +0.001 |err|=0.0001  err/(|T|d)=0.0001
+l=  90 b=   0 d=0.5: exact= -0.4063 lin= -0.4079 frac_lin=  +0.004 frac_2nd=  +0.004 |err|=0.0016  err/(|T|d)=0.0004
+l=  90 b=   0 d=1.0: exact= -0.8032 lin= -0.8159 frac_lin=  +0.016 frac_2nd=  +0.016 |err|=0.0127  err/(|T|d)=0.0017
+l=  90 b=   0 d=2.0: exact= -1.5342 lin= -1.6318 frac_lin=  +0.064 frac_2nd=  +0.064 |err|=0.0975  err/(|T|d)=0.0067
+l= 180 b=   0 d=0.2: exact= +0.1738 lin= +0.1772 frac_lin=  +0.020 frac_2nd=  -0.000 |err|=0.0034  err/(|T|d)=0.0023
+l= 180 b=   0 d=0.5: exact= +0.4220 lin= +0.4430 frac_lin=  +0.050 frac_2nd=  -0.001 |err|=0.0210  err/(|T|d)=0.0058
+l= 180 b=   0 d=1.0: exact= +0.8045 lin= +0.8861 frac_lin=  +0.101 frac_2nd=  -0.006 |err|=0.0815  err/(|T|d)=0.0112
+l= 180 b=   0 d=2.0: exact= +1.4654 lin= +1.7721 frac_lin=  +0.209 frac_2nd=  -0.026 |err|=0.3067  err/(|T|d)=0.0210
+l=   0 b=  30 d=0.2: exact= -0.2282 lin= -0.2318 frac_lin=  +0.016 frac_2nd=  +0.152 |err|=0.0036  err/(|T|d)=0.0025
+l=   0 b=  30 d=0.5: exact= -0.4240 lin= -0.5795 frac_lin=  +0.367 frac_2nd=  +0.825 |err|=0.1556  err/(|T|d)=0.0427
+l=   0 b=  30 d=1.0: exact= -0.5437 lin= -1.1591 frac_lin=  +1.132 frac_2nd=  +2.561 |err|=0.6154  err/(|T|d)=0.0844
+l=   0 b=  30 d=2.0: exact= -0.7943 lin= -2.3182 frac_lin=  +1.919 frac_2nd=  +5.831 |err|=1.5239  err/(|T|d)=0.1045
+l=  90 b=  30 d=0.2: exact= -0.4532 lin= -0.4871 frac_lin=  +0.075 frac_2nd=  +0.075 |err|=0.0339  err/(|T|d)=0.0232
+l=  90 b=  30 d=0.5: exact= -0.9079 lin= -1.2178 frac_lin=  +0.341 frac_2nd=  +0.341 |err|=0.3098  err/(|T|d)=0.0849
+l=  90 b=  30 d=1.0: exact= -1.3636 lin= -2.4356 frac_lin=  +0.786 frac_2nd=  +0.786 |err|=1.0719  err/(|T|d)=0.1469
+l=  90 b=  30 d=2.0: exact= -1.9994 lin= -4.8711 frac_lin=  +1.436 frac_2nd=  +1.436 |err|=2.8718  err/(|T|d)=0.1968
+l=   0 b=  60 d=0.2: exact= -0.8628 lin= -1.0499 frac_lin=  +0.217 frac_2nd=  +0.283 |err|=0.1871  err/(|T|d)=0.1282
+l=   0 b=  60 d=0.5: exact= -1.3841 lin= -2.6247 frac_lin=  +0.896 frac_2nd=  +1.155 |err|=1.2406  err/(|T|d)=0.3401
+l=   0 b=  60 d=1.0: exact= -1.8496 lin= -5.2494 frac_lin=  +1.838 frac_2nd=  +2.612 |err|=3.3999  err/(|T|d)=0.4661
+l=   0 b=  60 d=2.0: exact= -2.6850 lin=-10.4989 frac_lin=  +2.910 frac_2nd=  +5.043 |err|=7.8138  err/(|T|d)=0.5356
+l=  90 b=  60 d=0.2: exact= -0.9002 lin= -1.1350 frac_lin=  +0.261 frac_2nd=  +0.261 |err|=0.2348  err/(|T|d)=0.1610
+l=  90 b=  60 d=0.5: exact= -1.4019 lin= -2.8375 frac_lin=  +1.024 frac_2nd=  +1.024 |err|=1.4355  err/(|T|d)=0.3936
+l=  90 b=  60 d=1.0: exact= -1.7763 lin= -5.6749 frac_lin=  +2.195 frac_2nd=  +2.195 |err|=3.8986  err/(|T|d)=0.5345
+l=  90 b=  60 d=2.0: exact= -2.2749 lin=-11.3498 frac_lin=  +3.989 frac_2nd=  +3.989 |err|=9.0749  err/(|T|d)=0.6220
+l=   0 b=  90 d=0.2: exact= -1.0823 lin= -1.4589 frac_lin=  +0.348 frac_2nd=  +0.348 |err|=0.3766  err/(|T|d)=0.2582
+l=   0 b=  90 d=0.5: exact= -1.5738 lin= -3.6473 frac_lin=  +1.317 frac_2nd=  +1.317 |err|=2.0735  err/(|T|d)=0.5685
+l=   0 b=  90 d=1.0: exact= -1.9151 lin= -7.2946 frac_lin=  +2.809 frac_2nd=  +2.809 |err|=5.3795  err/(|T|d)=0.7375
+l=   0 b=  90 d=2.0: exact= -2.3632 lin=-14.5892 frac_lin=  +5.173 frac_2nd=  +5.173 |err|=12.2260  err/(|T|d)=0.8380
+l=   0 b= -90 d=0.2: exact= -1.0823 lin= -1.4589 frac_lin=  +0.348 frac_2nd=  +0.348 |err|=0.3766  err/(|T|d)=0.2582
+l=   0 b= -90 d=0.5: exact= -1.5738 lin= -3.6473 frac_lin=  +1.317 frac_2nd=  +1.317 |err|=2.0735  err/(|T|d)=0.5685
+l=   0 b= -90 d=1.0: exact= -1.9151 lin= -7.2946 frac_lin=  +2.809 frac_2nd=  +2.809 |err|=5.3795  err/(|T|d)=0.7375
+l=   0 b= -90 d=2.0: exact= -2.3632 lin=-14.5892 frac_lin=  +5.173 frac_2nd=  +5.173 |err|=12.2260  err/(|T|d)=0.8380
+largest |d T_ij/dx_k| components [(km/s/kpc)^2/kpc]:
+  dT[22,0] = -2507.84
+  dT[20,2] = -2507.84
+  dT[02,2] = -2507.84
+  dT[10,1] = -204.89
+  dT[11,0] = -204.89
+  dT[01,1] = -204.89
+
+-- z_sun = 20.8 pc ; |T|_max-eig = 7034.8; columns: d, exact[mm/s/yr], lin, frac_err_lin, frac_err_2nd, |err_lin|[mm/s/yr]
+l=   0 b=   0 d=0.2: exact= +0.1807 lin= +0.1772 frac_lin=  -0.019 frac_2nd=  -0.000 |err|=0.0035  err/(|T|d)=0.0024
+l=   0 b=   0 d=0.5: exact= +0.4651 lin= +0.4429 frac_lin=  -0.048 frac_2nd=  -0.001 |err|=0.0221  err/(|T|d)=0.0062
+l=   0 b=   0 d=1.0: exact= +0.9765 lin= +0.8858 frac_lin=  -0.093 frac_2nd=  -0.005 |err|=0.0907  err/(|T|d)=0.0126
+l=   0 b=   0 d=2.0: exact= +2.1487 lin= +1.7717 frac_lin=  -0.175 frac_2nd=  -0.015 |err|=0.3770  err/(|T|d)=0.0262
+l=  30 b=   0 d=0.2: exact= +0.0915 lin= +0.0921 frac_lin=  +0.006 frac_2nd=  +0.001 |err|=0.0006  err/(|T|d)=0.0004
+l=  30 b=   0 d=0.5: exact= +0.2258 lin= +0.2302 frac_lin=  +0.019 frac_2nd=  +0.006 |err|=0.0044  err/(|T|d)=0.0012
+l=  30 b=   0 d=1.0: exact= +0.4363 lin= +0.4604 frac_lin=  +0.055 frac_2nd=  +0.028 |err|=0.0241  err/(|T|d)=0.0034
+l=  30 b=   0 d=2.0: exact= +0.7577 lin= +0.9209 frac_lin=  +0.215 frac_2nd=  +0.152 |err|=0.1631  err/(|T|d)=0.0113
+l=  90 b=   0 d=0.2: exact= -0.1631 lin= -0.1632 frac_lin=  +0.001 frac_2nd=  +0.001 |err|=0.0001  err/(|T|d)=0.0001
+l=  90 b=   0 d=0.5: exact= -0.4063 lin= -0.4079 frac_lin=  +0.004 frac_2nd=  +0.004 |err|=0.0016  err/(|T|d)=0.0004
+l=  90 b=   0 d=1.0: exact= -0.8031 lin= -0.8158 frac_lin=  +0.016 frac_2nd=  +0.016 |err|=0.0127  err/(|T|d)=0.0018
+l=  90 b=   0 d=2.0: exact= -1.5341 lin= -1.6316 frac_lin=  +0.064 frac_2nd=  +0.064 |err|=0.0975  err/(|T|d)=0.0068
+l= 180 b=   0 d=0.2: exact= +0.1738 lin= +0.1772 frac_lin=  +0.020 frac_2nd=  -0.000 |err|=0.0034  err/(|T|d)=0.0024
+l= 180 b=   0 d=0.5: exact= +0.4219 lin= +0.4429 frac_lin=  +0.050 frac_2nd=  -0.001 |err|=0.0210  err/(|T|d)=0.0058
+l= 180 b=   0 d=1.0: exact= +0.8044 lin= +0.8858 frac_lin=  +0.101 frac_2nd=  -0.006 |err|=0.0815  err/(|T|d)=0.0113
+l= 180 b=   0 d=2.0: exact= +1.4651 lin= +1.7717 frac_lin=  +0.209 frac_2nd=  -0.026 |err|=0.3066  err/(|T|d)=0.0213
+l=   0 b=  30 d=0.2: exact= -0.2144 lin= -0.2360 frac_lin=  +0.101 frac_2nd=  +0.135 |err|=0.0216  err/(|T|d)=0.0150
+l=   0 b=  30 d=0.5: exact= -0.3831 lin= -0.5901 frac_lin=  +0.540 frac_2nd=  +0.658 |err|=0.2069  err/(|T|d)=0.0575
+l=   0 b=  30 d=1.0: exact= -0.4919 lin= -1.1802 frac_lin=  +1.399 frac_2nd=  +1.767 |err|=0.6882  err/(|T|d)=0.0957
+l=   0 b=  30 d=2.0: exact= -0.7431 lin= -2.3603 frac_lin=  +2.176 frac_2nd=  +3.151 |err|=1.6172  err/(|T|d)=0.1124
+l=  90 b=  30 d=0.2: exact= -0.4316 lin= -0.4821 frac_lin=  +0.117 frac_2nd=  +0.061 |err|=0.0505  err/(|T|d)=0.0351
+l=  90 b=  30 d=0.5: exact= -0.8549 lin= -1.2052 frac_lin=  +0.410 frac_2nd=  +0.235 |err|=0.3503  err/(|T|d)=0.0974
+l=  90 b=  30 d=1.0: exact= -1.2966 lin= -2.4104 frac_lin=  +0.859 frac_2nd=  +0.397 |err|=1.1138  err/(|T|d)=0.1548
+l=  90 b=  30 d=2.0: exact= -1.9274 lin= -4.8209 frac_lin=  +1.501 frac_2nd=  +0.258 |err|=2.8934  err/(|T|d)=0.2011
+l=   0 b=  60 d=0.2: exact= -0.7988 lin= -1.0440 frac_lin=  +0.307 frac_2nd=  +0.223 |err|=0.2452  err/(|T|d)=0.1704
+l=   0 b=  60 d=0.5: exact= -1.2793 lin= -2.6101 frac_lin=  +1.040 frac_2nd=  +0.713 |err|=1.3308  err/(|T|d)=0.3699
+l=   0 b=  60 d=1.0: exact= -1.7367 lin= -5.2202 frac_lin=  +2.006 frac_2nd=  +1.041 |err|=3.4835  err/(|T|d)=0.4842
+l=   0 b=  60 d=2.0: exact= -2.5696 lin=-10.4404 frac_lin=  +3.063 frac_2nd=  +0.454 |err|=7.8709  err/(|T|d)=0.5470
+l=  90 b=  60 d=0.2: exact= -0.8305 lin= -1.1199 frac_lin=  +0.348 frac_2nd=  +0.199 |err|=0.2894  err/(|T|d)=0.2011
+l=  90 b=  60 d=0.5: exact= -1.2904 lin= -2.7998 frac_lin=  +1.170 frac_2nd=  +0.570 |err|=1.5095  err/(|T|d)=0.4196
+l=  90 b=  60 d=1.0: exact= -1.6558 lin= -5.5997 frac_lin=  +2.382 frac_2nd=  +0.512 |err|=3.9438  err/(|T|d)=0.5482
+l=  90 b=  60 d=2.0: exact= -2.1507 lin=-11.1993 frac_lin=  +4.207 frac_2nd=  -1.551 |err|=9.0486  err/(|T|d)=0.6288
+l=   0 b=  90 d=0.2: exact= -0.9917 lin= -1.4389 frac_lin=  +0.451 frac_2nd=  +0.259 |err|=0.4472  err/(|T|d)=0.3108
+l=   0 b=  90 d=0.5: exact= -1.4419 lin= -3.5971 frac_lin=  +1.495 frac_2nd=  +0.669 |err|=2.1553  err/(|T|d)=0.5991
+l=   0 b=  90 d=1.0: exact= -1.7754 lin= -7.1943 frac_lin=  +3.052 frac_2nd=  +0.369 |err|=5.4189  err/(|T|d)=0.7532
+l=   0 b=  90 d=2.0: exact= -2.2198 lin=-14.3885 frac_lin=  +5.482 frac_2nd=  -3.102 |err|=12.1687  err/(|T|d)=0.8457
+l=   0 b= -90 d=0.2: exact= -1.1651 lin= -1.4389 frac_lin=  +0.235 frac_2nd=  +0.399 |err|=0.2738  err/(|T|d)=0.1903
+l=   0 b= -90 d=0.5: exact= -1.7049 lin= -3.5971 frac_lin=  +1.110 frac_2nd=  +1.808 |err|=1.8923  err/(|T|d)=0.5260
+l=   0 b= -90 d=1.0: exact= -2.0546 lin= -7.1943 frac_lin=  +2.502 frac_2nd=  +4.820 |err|=5.1397  err/(|T|d)=0.7144
+l=   0 b= -90 d=2.0: exact= -2.5065 lin=-14.3885 frac_lin=  +4.740 frac_2nd= +12.342 |err|=11.8820  err/(|T|d)=0.8258
+largest |d T_ij/dx_k| components [(km/s/kpc)^2/kpc]:
+  dT[22,2] = +9315.34
+  dT[02,2] = -2471.32
+  dT[20,2] = -2471.32
+  dT[22,0] = -2471.32
+  dT[11,0] = -204.86
+  dT[10,1] = -204.86
+
+=== vertical profile (b=90 from z=0): exact a_z vs T_zz z ===
+z=0.05: exact=-0.355 mm/s/yr  lin=-0.365  lin/exact=1.026
+z=0.10: exact=-0.663 mm/s/yr  lin=-0.729  lin/exact=1.101
+z=0.20: exact=-1.082 mm/s/yr  lin=-1.459  lin/exact=1.348
+z=0.30: exact=-1.319 mm/s/yr  lin=-2.188  lin/exact=1.659
+z=0.50: exact=-1.574 mm/s/yr  lin=-3.647  lin/exact=2.317
+z=1.00: exact=-1.915 mm/s/yr  lin=-7.295  lin/exact=3.809
+z=2.00: exact=-2.363 mm/s/yr  lin=-14.589  lin/exact=6.173
+
+wrote check_tensor_out.json

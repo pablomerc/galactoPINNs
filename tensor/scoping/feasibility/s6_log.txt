@@ -1,0 +1,218 @@
+truth T_R=1.0: {'Txx': np.float64(1247.0), 'Tyy': np.float64(-950.0), 'Tzz': np.float64(-2270.0), 'Txy': np.float64(198.0), 'Txz': np.float64(165.0), 'Tyz': np.float64(51.0)} rho=0.0365 Om,A,B= [ 30.8  17.8 -13. ]
+truth T_R=2.0: {'Txx': np.float64(909.0), 'Tyy': np.float64(-934.0), 'Tzz': np.float64(-1929.0), 'Txy': np.float64(57.0), 'Txz': np.float64(75.0), 'Tyz': np.float64(10.0)} rho=0.0362 Om,A,B= [ 30.6  15.1 -15.5]
+
+===== clean n=50
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 310.0, 'Tyy': 60.0, 'Tzz': 98.0, 'Txy': 149.0, 'Txz': 99.0, 'Tyz': 51.0} bias={'Txx': -310.0, 'Tyy': 44.0, 'Tzz': 92.0, 'Txy': -149.0, 'Txz': -98.0, 'Tyz': -21.0}
+                                rho |err|=0.086 bias=0.084 OmAB MAE=[0.98, 2.47, 2.03] bias=[-0.72, -2.47, -1.92]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 104.0, 'Tyy': 69.0, 'Tzz': 77.0, 'Txy': 37.0, 'Txz': 50.0, 'Tyz': 37.0} bias={'Txx': -77.0, 'Tyy': 29.0, 'Tzz': -14.0, 'Txy': -13.0, 'Txz': 26.0, 'Tyz': 15.0}
+                                rho |err|=0.067 bias=0.033 OmAB MAE=[1.15, 0.84, 1.0] bias=[-0.48, -0.64, -0.04]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 317.0, 'Tyy': 59.0, 'Tzz': 103.0, 'Txy': 153.0, 'Txz': 98.0, 'Tyz': 49.0} bias={'Txx': -317.0, 'Tyy': 43.0, 'Tzz': 103.0, 'Txy': -153.0, 'Txz': -98.0, 'Tyz': -17.0}
+                                rho |err|=0.081 bias=0.081 OmAB MAE=[0.97, 2.54, 1.85] bias=[-0.71, -2.54, -1.85]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 108.0, 'Tyy': 57.0, 'Tzz': 71.0, 'Txy': 38.0, 'Txz': 53.0, 'Tyz': 29.0} bias={'Txx': -78.0, 'Tyy': 34.0, 'Tzz': -32.0, 'Txy': -22.0, 'Txz': 22.0, 'Tyz': 17.0}
+                                rho |err|=0.061 bias=0.03 OmAB MAE=[0.95, 0.91, 0.85] bias=[-0.56, -0.55, -0.19]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 230.0, 'Tyy': 80.0, 'Tzz': 231.0, 'Txy': 165.0, 'Txz': 146.0, 'Tyz': 118.0} bias={'Txx': -192.0, 'Tyy': -7.0, 'Tzz': 162.0, 'Txy': -151.0, 'Txz': -32.0, 'Tyz': -16.0}
+                                rho |err|=0.115 bias=0.012 OmAB MAE=[1.26, 1.88, 2.28] bias=[0.12, -1.53, -2.17]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 153.0, 'Tyy': 80.0, 'Tzz': 207.0, 'Txy': 60.0, 'Txz': 163.0, 'Tyz': 137.0} bias={'Txx': 146.0, 'Tyy': -24.0, 'Tzz': -179.0, 'Txy': -10.0, 'Txz': 58.0, 'Tyz': 26.0}
+                                rho |err|=0.11 bias=0.022 OmAB MAE=[1.31, 1.3, 1.73] bias=[0.38, 1.21, 0.32]
+
+===== clean n=100
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 309.0, 'Tyy': 47.0, 'Tzz': 89.0, 'Txy': 141.0, 'Txz': 107.0, 'Tyz': 30.0} bias={'Txx': -309.0, 'Tyy': 26.0, 'Tzz': 89.0, 'Txy': -141.0, 'Txz': -107.0, 'Tyz': -12.0}
+                                rho |err|=0.094 bias=0.094 OmAB MAE=[0.77, 2.49, 1.94] bias=[-0.42, -2.49, -1.94]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 46.0, 'Tyy': 30.0, 'Tzz': 43.0, 'Txy': 24.0, 'Txz': 35.0, 'Tyz': 25.0} bias={'Txx': -30.0, 'Tyy': 16.0, 'Tzz': 20.0, 'Txy': -18.0, 'Txz': -13.0, 'Tyz': -8.0}
+                                rho |err|=0.027 bias=0.002 OmAB MAE=[0.49, 0.38, 0.49] bias=[-0.26, -0.25, -0.03]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 302.0, 'Tyy': 43.0, 'Tzz': 85.0, 'Txy': 140.0, 'Txz': 108.0, 'Tyz': 23.0} bias={'Txx': -302.0, 'Tyy': 17.0, 'Tzz': 85.0, 'Txy': -140.0, 'Txz': -108.0, 'Tyz': -14.0}
+                                rho |err|=0.092 bias=0.092 OmAB MAE=[0.69, 2.45, 2.13] bias=[-0.28, -2.45, -2.13]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 36.0, 'Tyy': 23.0, 'Tzz': 40.0, 'Txy': 23.0, 'Txz': 35.0, 'Tyz': 23.0} bias={'Txx': -28.0, 'Tyy': 17.0, 'Tzz': 13.0, 'Txy': -20.0, 'Txz': -7.0, 'Tyz': -8.0}
+                                rho |err|=0.021 bias=-0.004 OmAB MAE=[0.38, 0.3, 0.43] bias=[-0.29, -0.23, -0.04]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 252.0, 'Tyy': 94.0, 'Tzz': 333.0, 'Txy': 172.0, 'Txz': 74.0, 'Tyz': 137.0} bias={'Txx': -252.0, 'Tyy': -68.0, 'Tzz': 333.0, 'Txy': -172.0, 'Txz': 5.0, 'Tyz': -81.0}
+                                rho |err|=0.094 bias=0.032 OmAB MAE=[1.51, 1.99, 2.87] bias=[1.08, -1.99, -2.87]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 111.0, 'Tyy': 100.0, 'Tzz': 154.0, 'Txy': 76.0, 'Txz': 106.0, 'Tyz': 109.0} bias={'Txx': 86.0, 'Tyy': -84.0, 'Tzz': -8.0, 'Txy': -31.0, 'Txz': 95.0, 'Tyz': -39.0}
+                                rho |err|=0.096 bias=0.042 OmAB MAE=[1.59, 0.94, 1.73] bias=[1.35, 0.76, -0.39]
+
+===== clean n=200
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 310.0, 'Tyy': 42.0, 'Tzz': 69.0, 'Txy': 137.0, 'Txz': 104.0, 'Tyz': 35.0} bias={'Txx': -310.0, 'Tyy': 23.0, 'Tzz': 65.0, 'Txy': -137.0, 'Txz': -104.0, 'Tyz': -28.0}
+                                rho |err|=0.107 bias=0.107 OmAB MAE=[0.69, 2.51, 2.06] bias=[-0.37, -2.51, -2.06]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 31.0, 'Tyy': 28.0, 'Tzz': 28.0, 'Txy': 31.0, 'Txz': 22.0, 'Tyz': 15.0} bias={'Txx': -15.0, 'Tyy': 8.0, 'Tzz': 20.0, 'Txy': -31.0, 'Txz': -14.0, 'Tyz': -10.0}
+                                rho |err|=0.02 bias=-0.007 OmAB MAE=[0.46, 0.26, 0.45] bias=[-0.13, -0.12, -0.05]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 309.0, 'Tyy': 36.0, 'Tzz': 54.0, 'Txy': 137.0, 'Txz': 106.0, 'Tyz': 39.0} bias={'Txx': -309.0, 'Tyy': 17.0, 'Tzz': 54.0, 'Txy': -137.0, 'Txz': -106.0, 'Tyz': -31.0}
+                                rho |err|=0.108 bias=0.108 OmAB MAE=[0.58, 2.5, 2.03] bias=[-0.28, -2.5, -2.03]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 28.0, 'Tyy': 26.0, 'Tzz': 20.0, 'Txy': 28.0, 'Txz': 21.0, 'Tyz': 14.0} bias={'Txx': -18.0, 'Tyy': 6.0, 'Tzz': 19.0, 'Txy': -28.0, 'Txz': -15.0, 'Tyz': -13.0}
+                                rho |err|=0.015 bias=-0.007 OmAB MAE=[0.43, 0.23, 0.35] bias=[-0.1, -0.15, -0.04]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 245.0, 'Tyy': 60.0, 'Tzz': 189.0, 'Txy': 204.0, 'Txz': 86.0, 'Tyz': 87.0} bias={'Txx': -245.0, 'Tyy': -53.0, 'Tzz': 189.0, 'Txy': -204.0, 'Txz': -60.0, 'Tyz': -71.0}
+                                rho |err|=0.068 bias=0.028 OmAB MAE=[0.98, 1.99, 2.87] bias=[0.85, -1.99, -2.87]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 93.0, 'Tyy': 70.0, 'Tzz': 188.0, 'Txy': 72.0, 'Txz': 55.0, 'Tyz': 59.0} bias={'Txx': 93.0, 'Tyy': -70.0, 'Tzz': -152.0, 'Txy': -63.0, 'Txz': 30.0, 'Tyz': -29.0}
+                                rho |err|=0.078 bias=0.038 OmAB MAE=[1.12, 0.75, 0.57] bias=[1.12, 0.75, -0.39]
+
+===== clean n=500
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 270.0, 'Tyy': 43.0, 'Tzz': 42.0, 'Txy': 81.0, 'Txz': 62.0, 'Tyz': 22.0} bias={'Txx': -270.0, 'Tyy': 36.0, 'Tzz': 39.0, 'Txy': -81.0, 'Txz': -61.0, 'Tyz': -8.0}
+                                rho |err|=0.088 bias=0.088 OmAB MAE=[0.7, 2.18, 1.41] bias=[-0.59, -2.18, -1.41]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 25.0, 'Tyy': 18.0, 'Tzz': 19.0, 'Txy': 21.0, 'Txz': 15.0, 'Tyz': 11.0} bias={'Txx': -14.0, 'Tyy': 13.0, 'Tzz': 13.0, 'Txy': -19.0, 'Txz': -9.0, 'Tyz': -6.0}
+                                rho |err|=0.017 bias=-0.009 OmAB MAE=[0.29, 0.21, 0.29] bias=[-0.21, -0.11, 0.11]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 277.0, 'Tyy': 36.0, 'Tzz': 42.0, 'Txy': 81.0, 'Txz': 67.0, 'Tyz': 19.0} bias={'Txx': -277.0, 'Tyy': 33.0, 'Tzz': 42.0, 'Txy': -81.0, 'Txz': -67.0, 'Tyz': -10.0}
+                                rho |err|=0.09 bias=0.09 OmAB MAE=[0.59, 2.23, 1.31] bias=[-0.54, -2.23, -1.31]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 17.0, 'Tyy': 16.0, 'Tzz': 16.0, 'Txy': 21.0, 'Txz': 14.0, 'Tyz': 9.0} bias={'Txx': -12.0, 'Tyy': 14.0, 'Tzz': 16.0, 'Txy': -18.0, 'Txz': -10.0, 'Tyz': -7.0}
+                                rho |err|=0.011 bias=-0.01 OmAB MAE=[0.26, 0.15, 0.22] bias=[-0.23, -0.1, 0.17]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 229.0, 'Tyy': 70.0, 'Tzz': 327.0, 'Txy': 181.0, 'Txz': 58.0, 'Tyz': 69.0} bias={'Txx': -229.0, 'Tyy': -70.0, 'Tzz': 327.0, 'Txy': -181.0, 'Txz': -58.0, 'Tyz': -62.0}
+                                rho |err|=0.034 bias=0.011 OmAB MAE=[1.11, 1.87, 3.12] bias=[1.11, -1.87, -3.12]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 109.0, 'Tyy': 86.0, 'Tzz': 77.0, 'Txy': 40.0, 'Txz': 50.0, 'Tyz': 48.0} bias={'Txx': 109.0, 'Tyy': -86.0, 'Tzz': -14.0, 'Txy': -40.0, 'Txz': 33.0, 'Tyz': -21.0}
+                                rho |err|=0.036 bias=0.02 OmAB MAE=[1.38, 0.88, 0.66] bias=[1.38, 0.88, -0.64]
+
+===== clean n=1000
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 230.0, 'Tyy': 35.0, 'Tzz': 36.0, 'Txy': 64.0, 'Txz': 42.0, 'Tyz': 16.0} bias={'Txx': -230.0, 'Tyy': 34.0, 'Tzz': 32.0, 'Txy': -64.0, 'Txz': -41.0, 'Tyz': -1.0}
+                                rho |err|=0.081 bias=0.081 OmAB MAE=[0.58, 1.86, 1.26] bias=[-0.56, -1.86, -1.26]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 24.0, 'Tyy': 16.0, 'Tzz': 17.0, 'Txy': 17.0, 'Txz': 10.0, 'Tyz': 8.0} bias={'Txx': -11.0, 'Tyy': 14.0, 'Tzz': 11.0, 'Txy': -17.0, 'Txz': -4.0, 'Tyz': -6.0}
+                                rho |err|=0.016 bias=-0.008 OmAB MAE=[0.27, 0.19, 0.26] bias=[-0.23, -0.1, 0.14]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 222.0, 'Tyy': 33.0, 'Tzz': 35.0, 'Txy': 74.0, 'Txz': 36.0, 'Tyz': 8.0} bias={'Txx': -222.0, 'Tyy': 33.0, 'Tzz': 35.0, 'Txy': -74.0, 'Txz': -36.0, 'Tyz': 1.0}
+                                rho |err|=0.081 bias=0.081 OmAB MAE=[0.53, 1.79, 1.33] bias=[-0.53, -1.79, -1.33]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 15.0, 'Tyy': 13.0, 'Tzz': 11.0, 'Txy': 18.0, 'Txz': 7.0, 'Tyz': 5.0} bias={'Txx': -12.0, 'Tyy': 13.0, 'Tzz': 11.0, 'Txy': -18.0, 'Txz': -4.0, 'Tyz': -5.0}
+                                rho |err|=0.01 bias=-0.008 OmAB MAE=[0.21, 0.12, 0.17] bias=[-0.21, -0.1, 0.14]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 219.0, 'Tyy': 63.0, 'Tzz': 278.0, 'Txy': 192.0, 'Txz': 45.0, 'Tyz': 53.0} bias={'Txx': -219.0, 'Tyy': -63.0, 'Tzz': 278.0, 'Txy': -192.0, 'Txz': -36.0, 'Tyz': -48.0}
+                                rho |err|=0.027 bias=0.019 OmAB MAE=[1.0, 1.79, 2.96] bias=[1.0, -1.79, -2.96]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 119.0, 'Tyy': 79.0, 'Tzz': 70.0, 'Txy': 51.0, 'Txz': 54.0, 'Tyz': 33.0} bias={'Txx': 119.0, 'Tyy': -79.0, 'Tzz': -63.0, 'Txy': -51.0, 'Txz': 54.0, 'Tyz': -7.0}
+                                rho |err|=0.037 bias=0.029 OmAB MAE=[1.27, 0.96, 0.52] bias=[1.27, 0.96, -0.48]
+
+===== clean n=2000
+  bub_a vs T_R=1.0             N= 300 MAE={'Txx': 167.0, 'Tyy': 20.0, 'Tzz': 26.0, 'Txy': 61.0, 'Txz': 24.0, 'Tyz': 10.0} bias={'Txx': -167.0, 'Tyy': 10.0, 'Tzz': 16.0, 'Txy': -61.0, 'Txz': -18.0, 'Tyz': -3.0}
+                                rho |err|=0.075 bias=0.075 OmAB MAE=[0.33, 1.35, 1.21] bias=[-0.17, -1.35, -1.21]
+  bub_a vs T_R=2.0             N= 300 MAE={'Txx': 19.0, 'Tyy': 12.0, 'Tzz': 15.0, 'Txy': 14.0, 'Txz': 8.0, 'Tyz': 6.0} bias={'Txx': -6.0, 'Tyy': 11.0, 'Tzz': 7.0, 'Txy': -13.0, 'Txz': -3.0, 'Tyz': -5.0}
+                                rho |err|=0.014 bias=-0.007 OmAB MAE=[0.2, 0.16, 0.24] bias=[-0.17, -0.05, 0.15]
+  bub_a_ens10 vs T_R=1.0       N=  30 MAE={'Txx': 184.0, 'Tyy': 18.0, 'Tzz': 16.0, 'Txy': 60.0, 'Txz': 22.0, 'Tyz': 7.0} bias={'Txx': -184.0, 'Tyy': 17.0, 'Tzz': 16.0, 'Txy': -60.0, 'Txz': -22.0, 'Tyz': -1.0}
+                                rho |err|=0.077 bias=0.077 OmAB MAE=[0.29, 1.48, 1.28] bias=[-0.28, -1.48, -1.28]
+  bub_a_ens10 vs T_R=2.0       N=  30 MAE={'Txx': 6.0, 'Tyy': 11.0, 'Tzz': 5.0, 'Txy': 14.0, 'Txz': 5.0, 'Tyz': 4.0} bias={'Txx': -3.0, 'Tyy': 11.0, 'Tzz': 5.0, 'Txy': -14.0, 'Txz': -4.0, 'Tyz': -4.0}
+                                rho |err|=0.006 bias=-0.006 OmAB MAE=[0.18, 0.05, 0.13] bias=[-0.18, -0.03, 0.13]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 235.0, 'Tyy': 79.0, 'Tzz': 278.0, 'Txy': 186.0, 'Txz': 33.0, 'Tyz': 56.0} bias={'Txx': -235.0, 'Tyy': -79.0, 'Tzz': 278.0, 'Txy': -186.0, 'Txz': -33.0, 'Tyz': -56.0}
+                                rho |err|=0.023 bias=0.017 OmAB MAE=[1.25, 1.92, 3.19] bias=[1.25, -1.92, -3.19]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 103.0, 'Tyy': 95.0, 'Tzz': 67.0, 'Txy': 45.0, 'Txz': 57.0, 'Tyz': 21.0} bias={'Txx': 103.0, 'Tyy': -95.0, 'Tzz': -63.0, 'Txy': -45.0, 'Txz': 57.0, 'Tyz': -14.0}
+                                rho |err|=0.028 bias=0.026 OmAB MAE=[1.52, 0.83, 0.71] bias=[1.52, 0.83, -0.71]
+
+===== noisy n=50
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 515.0, 'Tyy': 159.0, 'Tzz': 572.0, 'Txy': 214.0, 'Txz': 261.0, 'Tyz': 155.0} bias={'Txx': -515.0, 'Tyy': -82.0, 'Tzz': 537.0, 'Txy': -210.0, 'Txz': -249.0, 'Tyz': -56.0}
+                                rho |err|=0.197 bias=0.029 OmAB MAE=[2.64, 4.27, 5.48] bias=[1.31, -4.14, -5.26]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 277.0, 'Tyy': 153.0, 'Tzz': 362.0, 'Txy': 109.0, 'Txz': 142.0, 'Tyz': 149.0} bias={'Txx': -235.0, 'Tyy': -76.0, 'Tzz': 233.0, 'Txy': -73.0, 'Txz': -116.0, 'Tyz': -14.0}
+                                rho |err|=0.178 bias=0.033 OmAB MAE=[2.52, 2.29, 3.54] bias=[1.22, -1.84, -2.94]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 446.0, 'Tyy': 398.0, 'Tzz': 461.0, 'Txy': 335.0, 'Txz': 414.0, 'Tyz': 367.0} bias={'Txx': -354.0, 'Tyy': -172.0, 'Tzz': 73.0, 'Txy': -152.0, 'Txz': -312.0, 'Tyz': -29.0}
+                                rho |err|=0.378 bias=0.241 OmAB MAE=[6.17, 3.64, 7.96] bias=[2.67, -1.91, -5.94]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 268.0, 'Tyy': 269.0, 'Tzz': 328.0, 'Txy': 226.0, 'Txz': 303.0, 'Tyz': 294.0} bias={'Txx': -57.0, 'Tyy': -71.0, 'Tzz': -102.0, 'Txy': 0.0, 'Txz': -63.0, 'Tyz': -49.0}
+                                rho |err|=0.257 bias=0.089 OmAB MAE=[4.42, 2.07, 3.85] bias=[1.14, 0.24, -0.48]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 528.0, 'Tyy': 121.0, 'Tzz': 565.0, 'Txy': 193.0, 'Txz': 243.0, 'Tyz': 154.0} bias={'Txx': -528.0, 'Tyy': -61.0, 'Tzz': 545.0, 'Txy': -193.0, 'Txz': -233.0, 'Tyz': -67.0}
+                                rho |err|=0.196 bias=-0.003 OmAB MAE=[1.92, 4.33, 5.57] bias=[0.97, -4.21, -5.07]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 260.0, 'Tyy': 129.0, 'Tzz': 321.0, 'Txy': 107.0, 'Txz': 150.0, 'Tyz': 162.0} bias={'Txx': -239.0, 'Tyy': -59.0, 'Tzz': 243.0, 'Txy': -57.0, 'Txz': -99.0, 'Tyz': -25.0}
+                                rho |err|=0.185 bias=-0.003 OmAB MAE=[2.04, 2.38, 3.3] bias=[0.96, -1.91, -2.8]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 432.0, 'Tyy': 428.0, 'Tzz': 395.0, 'Txy': 356.0, 'Txz': 413.0, 'Tyz': 327.0} bias={'Txx': -396.0, 'Tyy': -217.0, 'Tzz': 92.0, 'Txy': -209.0, 'Txz': -317.0, 'Tyz': 28.0}
+                                rho |err|=0.377 bias=0.346 OmAB MAE=[6.34, 3.43, 8.28] bias=[3.34, -1.63, -4.58]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 283.0, 'Tyy': 279.0, 'Tzz': 337.0, 'Txy': 233.0, 'Txz': 272.0, 'Tyz': 227.0} bias={'Txx': -65.0, 'Tyy': -30.0, 'Tzz': -128.0, 'Txy': -24.0, 'Txz': -83.0, 'Tyz': -69.0}
+                                rho |err|=0.226 bias=0.122 OmAB MAE=[4.26, 1.89, 2.69] bias=[0.49, -0.16, -0.21]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 279.0, 'Tyy': 256.0, 'Tzz': 246.0, 'Txy': 218.0, 'Txz': 187.0, 'Tyz': 255.0} bias={'Txx': -279.0, 'Tyy': -15.0, 'Tzz': 92.0, 'Txy': -177.0, 'Txz': -61.0, 'Tyz': -170.0}
+                                rho |err|=0.197 bias=0.145 OmAB MAE=[3.9, 2.29, 4.7] bias=[0.24, -2.19, -2.84]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 220.0, 'Tyy': 263.0, 'Tzz': 331.0, 'Txy': 170.0, 'Txz': 178.0, 'Tyz': 240.0} bias={'Txx': 59.0, 'Tyy': -31.0, 'Tzz': -249.0, 'Txy': -36.0, 'Txz': 29.0, 'Tyz': -128.0}
+                                rho |err|=0.208 bias=0.156 OmAB MAE=[4.16, 1.94, 3.73] bias=[0.51, 0.56, -0.36]
+
+===== noisy n=100
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 278.0, 'Tyy': 125.0, 'Tzz': 423.0, 'Txy': 191.0, 'Txz': 205.0, 'Tyz': 146.0} bias={'Txx': -278.0, 'Tyy': -5.0, 'Tzz': 423.0, 'Txy': -182.0, 'Txz': -172.0, 'Tyz': 2.0}
+                                rho |err|=0.087 bias=-0.051 OmAB MAE=[2.0, 2.04, 3.45] bias=[0.07, -2.04, -2.16]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 105.0, 'Tyy': 118.0, 'Tzz': 211.0, 'Txy': 90.0, 'Txz': 106.0, 'Tyz': 131.0} bias={'Txx': -8.0, 'Tyy': -13.0, 'Tzz': 138.0, 'Txy': -39.0, 'Txz': -21.0, 'Tyz': 39.0}
+                                rho |err|=0.094 bias=-0.032 OmAB MAE=[1.9, 0.88, 2.93] bias=[0.21, 0.2, -0.15]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 295.0, 'Tyy': 301.0, 'Tzz': 417.0, 'Txy': 220.0, 'Txz': 276.0, 'Tyz': 259.0} bias={'Txx': -258.0, 'Tyy': -21.0, 'Tzz': 213.0, 'Txy': -153.0, 'Txz': -199.0, 'Tyz': -86.0}
+                                rho |err|=0.17 bias=0.098 OmAB MAE=[4.71, 2.38, 6.09] bias=[0.34, -1.83, -3.41]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 141.0, 'Tyy': 198.0, 'Tzz': 240.0, 'Txy': 175.0, 'Txz': 168.0, 'Tyz': 185.0} bias={'Txx': -2.0, 'Tyy': 39.0, 'Tzz': 41.0, 'Txy': -68.0, 'Txz': -1.0, 'Tyz': 15.0}
+                                rho |err|=0.111 bias=0.021 OmAB MAE=[3.2, 1.41, 3.01] bias=[-0.64, 0.14, -0.18]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 285.0, 'Tyy': 107.0, 'Tzz': 417.0, 'Txy': 187.0, 'Txz': 216.0, 'Tyz': 148.0} bias={'Txx': -285.0, 'Tyy': -17.0, 'Tzz': 417.0, 'Txy': -179.0, 'Txz': -188.0, 'Tyz': 11.0}
+                                rho |err|=0.067 bias=-0.046 OmAB MAE=[1.73, 2.03, 2.66] bias=[0.28, -2.03, -2.19]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 108.0, 'Tyy': 99.0, 'Tzz': 203.0, 'Txy': 74.0, 'Txz': 104.0, 'Tyz': 114.0} bias={'Txx': -0.0, 'Tyy': -30.0, 'Tzz': 134.0, 'Txy': -37.0, 'Txz': -10.0, 'Tyz': 48.0}
+                                rho |err|=0.082 bias=-0.027 OmAB MAE=[1.62, 0.88, 2.83] bias=[0.48, 0.15, -0.07]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 309.0, 'Tyy': 282.0, 'Tzz': 370.0, 'Txy': 218.0, 'Txz': 284.0, 'Tyz': 247.0} bias={'Txx': -271.0, 'Tyy': -63.0, 'Tzz': 225.0, 'Txy': -125.0, 'Txz': -203.0, 'Tyz': -81.0}
+                                rho |err|=0.2 bias=0.09 OmAB MAE=[4.45, 2.35, 5.68] bias=[1.0, -1.82, -3.7]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 114.0, 'Tyy': 151.0, 'Tzz': 196.0, 'Txy': 174.0, 'Txz': 158.0, 'Tyz': 182.0} bias={'Txx': -3.0, 'Tyy': 20.0, 'Tzz': 55.0, 'Txy': -54.0, 'Txz': -12.0, 'Tyz': 8.0}
+                                rho |err|=0.088 bias=-0.012 OmAB MAE=[2.52, 1.3, 3.0] bias=[-0.32, 0.15, -0.48]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 261.0, 'Tyy': 227.0, 'Tzz': 466.0, 'Txy': 191.0, 'Txz': 161.0, 'Tyz': 149.0} bias={'Txx': -261.0, 'Tyy': -100.0, 'Tzz': 347.0, 'Txy': -184.0, 'Txz': 23.0, 'Tyz': -29.0}
+                                rho |err|=0.174 bias=0.004 OmAB MAE=[3.49, 1.96, 4.55] bias=[1.58, -1.96, -4.17]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 209.0, 'Tyy': 244.0, 'Tzz': 335.0, 'Txy': 147.0, 'Txz': 194.0, 'Tyz': 143.0} bias={'Txx': 77.0, 'Tyy': -116.0, 'Tzz': 6.0, 'Txy': -43.0, 'Txz': 113.0, 'Tyz': 12.0}
+                                rho |err|=0.185 bias=0.014 OmAB MAE=[3.76, 1.66, 3.56] bias=[1.85, 0.79, -1.69]
+
+===== noisy n=200
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 199.0, 'Tyy': 90.0, 'Tzz': 325.0, 'Txy': 222.0, 'Txz': 179.0, 'Tyz': 105.0} bias={'Txx': -199.0, 'Tyy': 30.0, 'Tzz': 314.0, 'Txy': -222.0, 'Txz': -179.0, 'Tyz': -58.0}
+                                rho |err|=0.116 bias=-0.051 OmAB MAE=[1.46, 1.55, 1.68] bias=[-0.5, -1.55, -1.11]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 81.0, 'Tyy': 79.0, 'Tzz': 112.0, 'Txy': 88.0, 'Txz': 84.0, 'Tyz': 83.0} bias={'Txx': 56.0, 'Tyy': 19.0, 'Tzz': 39.0, 'Txy': -68.0, 'Txz': -20.0, 'Tyz': -13.0}
+                                rho |err|=0.091 bias=-0.071 OmAB MAE=[1.3, 0.69, 1.53] bias=[-0.32, 0.49, 0.94]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 189.0, 'Tyy': 154.0, 'Tzz': 224.0, 'Txy': 248.0, 'Txz': 216.0, 'Tyz': 149.0} bias={'Txx': -181.0, 'Tyy': -36.0, 'Tzz': 81.0, 'Txy': -203.0, 'Txz': -118.0, 'Tyz': -13.0}
+                                rho |err|=0.148 bias=0.081 OmAB MAE=[2.49, 1.4, 3.53] bias=[0.58, -1.25, -2.21]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 102.0, 'Tyy': 97.0, 'Tzz': 122.0, 'Txy': 123.0, 'Txz': 170.0, 'Tyz': 107.0} bias={'Txx': 31.0, 'Tyy': -10.0, 'Tzz': 45.0, 'Txy': -10.0, 'Txz': 3.0, 'Tyz': 30.0}
+                                rho |err|=0.094 bias=-0.032 OmAB MAE=[1.57, 0.86, 1.76] bias=[0.17, 0.39, -0.19]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 193.0, 'Tyy': 81.0, 'Tzz': 338.0, 'Txy': 222.0, 'Txz': 179.0, 'Tyz': 107.0} bias={'Txx': -193.0, 'Tyy': 39.0, 'Tzz': 324.0, 'Txy': -222.0, 'Txz': -179.0, 'Tyz': -57.0}
+                                rho |err|=0.126 bias=-0.062 OmAB MAE=[1.31, 1.53, 1.44] bias=[-0.65, -1.53, -1.22]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 69.0, 'Tyy': 68.0, 'Tzz': 109.0, 'Txy': 97.0, 'Txz': 86.0, 'Tyz': 89.0} bias={'Txx': 57.0, 'Tyy': 29.0, 'Tzz': 37.0, 'Txy': -68.0, 'Txz': -23.0, 'Tyz': -16.0}
+                                rho |err|=0.086 bias=-0.069 OmAB MAE=[1.12, 0.61, 1.63] bias=[-0.48, 0.52, 0.86]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 172.0, 'Tyy': 129.0, 'Tzz': 189.0, 'Txy': 247.0, 'Txz': 183.0, 'Tyz': 130.0} bias={'Txx': -172.0, 'Tyy': -34.0, 'Tzz': 72.0, 'Txy': -211.0, 'Txz': -123.0, 'Tyz': -7.0}
+                                rho |err|=0.133 bias=0.082 OmAB MAE=[2.16, 1.25, 3.11] bias=[0.55, -1.18, -2.32]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 94.0, 'Tyy': 86.0, 'Tzz': 110.0, 'Txy': 138.0, 'Txz': 163.0, 'Tyz': 97.0} bias={'Txx': 22.0, 'Tyy': -28.0, 'Tzz': 58.0, 'Txy': 1.0, 'Txz': 8.0, 'Tyz': 52.0}
+                                rho |err|=0.096 bias=-0.009 OmAB MAE=[1.38, 0.78, 1.8] bias=[0.46, 0.22, -0.13]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 273.0, 'Tyy': 143.0, 'Tzz': 223.0, 'Txy': 195.0, 'Txz': 169.0, 'Tyz': 161.0} bias={'Txx': -246.0, 'Tyy': -47.0, 'Tzz': 152.0, 'Txy': -191.0, 'Txz': -55.0, 'Tyz': -83.0}
+                                rho |err|=0.112 bias=0.061 OmAB MAE=[2.27, 2.1, 2.02] bias=[0.75, -1.95, -2.02]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 131.0, 'Tyy': 152.0, 'Tzz': 265.0, 'Txy': 84.0, 'Txz': 173.0, 'Tyz': 137.0} bias={'Txx': 93.0, 'Tyy': -63.0, 'Tzz': -189.0, 'Txy': -50.0, 'Txz': 35.0, 'Tyz': -42.0}
+                                rho |err|=0.113 bias=0.072 OmAB MAE=[2.51, 1.15, 2.06] bias=[1.02, 0.79, 0.46]
+
+===== noisy n=500
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 266.0, 'Tyy': 93.0, 'Tzz': 130.0, 'Txy': 154.0, 'Txz': 161.0, 'Tyz': 101.0} bias={'Txx': -266.0, 'Tyy': 17.0, 'Tzz': 65.0, 'Txy': -154.0, 'Txz': -161.0, 'Tyz': -76.0}
+                                rho |err|=0.088 bias=0.088 OmAB MAE=[1.52, 2.13, 2.48] bias=[-0.28, -2.13, -2.38]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 56.0, 'Tyy': 57.0, 'Tzz': 67.0, 'Txy': 52.0, 'Txz': 60.0, 'Tyz': 48.0} bias={'Txx': -10.0, 'Tyy': 10.0, 'Tzz': -23.0, 'Txy': -15.0, 'Txz': -41.0, 'Tyz': -24.0}
+                                rho |err|=0.035 bias=0.01 OmAB MAE=[0.94, 0.47, 1.13] bias=[-0.17, -0.08, -0.12]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 304.0, 'Tyy': 128.0, 'Tzz': 179.0, 'Txy': 126.0, 'Txz': 138.0, 'Tyz': 97.0} bias={'Txx': -302.0, 'Tyy': 12.0, 'Tzz': 91.0, 'Txy': -125.0, 'Txz': -116.0, 'Tyz': -54.0}
+                                rho |err|=0.119 bias=0.116 OmAB MAE=[2.13, 2.43, 2.91] bias=[-0.19, -2.42, -2.66]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 64.0, 'Tyy': 84.0, 'Tzz': 79.0, 'Txy': 51.0, 'Txz': 61.0, 'Tyz': 56.0} bias={'Txx': -26.0, 'Tyy': 2.0, 'Tzz': -17.0, 'Txy': -8.0, 'Txz': -35.0, 'Tyz': -15.0}
+                                rho |err|=0.054 bias=0.022 OmAB MAE=[1.38, 0.48, 1.43] bias=[-0.02, -0.19, -0.27]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 264.0, 'Tyy': 98.0, 'Tzz': 110.0, 'Txy': 158.0, 'Txz': 159.0, 'Tyz': 106.0} bias={'Txx': -264.0, 'Tyy': 27.0, 'Tzz': 64.0, 'Txy': -158.0, 'Txz': -159.0, 'Tyz': -83.0}
+                                rho |err|=0.079 bias=0.079 OmAB MAE=[1.56, 2.06, 2.41] bias=[-0.44, -2.06, -2.41]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 56.0, 'Tyy': 49.0, 'Tzz': 70.0, 'Txy': 52.0, 'Txz': 59.0, 'Tyz': 46.0} bias={'Txx': -5.0, 'Tyy': 12.0, 'Tzz': -20.0, 'Txy': -11.0, 'Txz': -39.0, 'Tyz': -23.0}
+                                rho |err|=0.031 bias=0.008 OmAB MAE=[0.8, 0.45, 1.08] bias=[-0.2, -0.04, -0.14]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 290.0, 'Tyy': 110.0, 'Tzz': 187.0, 'Txy': 108.0, 'Txz': 125.0, 'Tyz': 85.0} bias={'Txx': -290.0, 'Tyy': 8.0, 'Tzz': 120.0, 'Txy': -108.0, 'Txz': -116.0, 'Tyz': -42.0}
+                                rho |err|=0.109 bias=0.109 OmAB MAE=[1.78, 2.31, 2.83] bias=[-0.12, -2.31, -2.68]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 49.0, 'Tyy': 70.0, 'Tzz': 69.0, 'Txy': 30.0, 'Txz': 66.0, 'Tyz': 48.0} bias={'Txx': -22.0, 'Tyy': 13.0, 'Tzz': -29.0, 'Txy': -10.0, 'Txz': -31.0, 'Tyz': -15.0}
+                                rho |err|=0.035 bias=0.025 OmAB MAE=[1.15, 0.4, 1.06] bias=[-0.22, -0.18, -0.24]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 306.0, 'Tyy': 151.0, 'Tzz': 389.0, 'Txy': 155.0, 'Txz': 101.0, 'Tyz': 89.0} bias={'Txx': -294.0, 'Tyy': -141.0, 'Tzz': 389.0, 'Txy': -155.0, 'Txz': -81.0, 'Tyz': -40.0}
+                                rho |err|=0.11 bias=0.013 OmAB MAE=[2.36, 2.44, 3.9] bias=[2.21, -2.38, -3.9]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 105.0, 'Tyy': 163.0, 'Tzz': 132.0, 'Txy': 76.0, 'Txz': 104.0, 'Tyz': 86.0} bias={'Txx': 44.0, 'Tyy': -157.0, 'Tzz': 48.0, 'Txy': -13.0, 'Txz': 9.0, 'Tyz': 2.0}
+                                rho |err|=0.111 bias=0.023 OmAB MAE=[2.62, 0.8, 2.05] bias=[2.47, 0.36, -1.42]
+
+===== noisy n=1000
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 291.0, 'Tyy': 79.0, 'Tzz': 100.0, 'Txy': 145.0, 'Txz': 106.0, 'Tyz': 88.0} bias={'Txx': -291.0, 'Tyy': 39.0, 'Tzz': 49.0, 'Txy': -145.0, 'Txz': -101.0, 'Tyz': -47.0}
+                                rho |err|=0.092 bias=0.092 OmAB MAE=[1.3, 2.27, 1.7] bias=[-0.64, -2.27, -1.58]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 55.0, 'Tyy': 55.0, 'Tzz': 58.0, 'Txy': 41.0, 'Txz': 38.0, 'Tyz': 44.0} bias={'Txx': -18.0, 'Tyy': 37.0, 'Tzz': -9.0, 'Txy': -30.0, 'Txz': -5.0, 'Tyz': -5.0}
+                                rho |err|=0.033 bias=-0.011 OmAB MAE=[0.9, 0.45, 0.78] bias=[-0.61, -0.14, 0.4]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 291.0, 'Tyy': 91.0, 'Tzz': 114.0, 'Txy': 127.0, 'Txz': 105.0, 'Tyz': 98.0} bias={'Txx': -291.0, 'Tyy': 21.0, 'Tzz': 56.0, 'Txy': -114.0, 'Txz': -88.0, 'Tyz': -37.0}
+                                rho |err|=0.088 bias=0.083 OmAB MAE=[1.46, 2.24, 2.38] bias=[-0.35, -2.24, -1.88]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 65.0, 'Tyy': 50.0, 'Tzz': 58.0, 'Txy': 43.0, 'Txz': 45.0, 'Tyz': 43.0} bias={'Txx': -27.0, 'Tyy': 27.0, 'Tzz': -3.0, 'Txy': -33.0, 'Txz': -13.0, 'Tyz': -11.0}
+                                rho |err|=0.038 bias=-0.004 OmAB MAE=[0.81, 0.53, 0.78] bias=[-0.45, -0.2, 0.16]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 287.0, 'Tyy': 73.0, 'Tzz': 108.0, 'Txy': 139.0, 'Txz': 101.0, 'Tyz': 82.0} bias={'Txx': -287.0, 'Tyy': 36.0, 'Tzz': 54.0, 'Txy': -139.0, 'Txz': -101.0, 'Tyz': -56.0}
+                                rho |err|=0.092 bias=0.092 OmAB MAE=[1.19, 2.31, 1.7] bias=[-0.58, -2.31, -1.66]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 51.0, 'Tyy': 50.0, 'Tzz': 45.0, 'Txy': 41.0, 'Txz': 34.0, 'Tyz': 46.0} bias={'Txx': -26.0, 'Tyy': 40.0, 'Tzz': -8.0, 'Txy': -30.0, 'Txz': -4.0, 'Tyz': -7.0}
+                                rho |err|=0.035 bias=-0.012 OmAB MAE=[0.83, 0.42, 0.64] bias=[-0.66, -0.22, 0.34]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 286.0, 'Tyy': 79.0, 'Tzz': 120.0, 'Txy': 116.0, 'Txz': 95.0, 'Tyz': 93.0} bias={'Txx': -286.0, 'Tyy': 15.0, 'Tzz': 58.0, 'Txy': -111.0, 'Txz': -78.0, 'Tyz': -38.0}
+                                rho |err|=0.089 bias=0.089 OmAB MAE=[1.27, 2.29, 2.43] bias=[-0.24, -2.29, -2.12]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 53.0, 'Tyy': 39.0, 'Tzz': 42.0, 'Txy': 40.0, 'Txz': 37.0, 'Tyz': 43.0} bias={'Txx': -24.0, 'Tyy': 25.0, 'Tzz': -6.0, 'Txy': -33.0, 'Txz': -20.0, 'Tyz': -13.0}
+                                rho |err|=0.026 bias=-0.003 OmAB MAE=[0.65, 0.44, 0.53] bias=[-0.41, -0.2, -0.02]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 241.0, 'Tyy': 87.0, 'Tzz': 284.0, 'Txy': 196.0, 'Txz': 93.0, 'Tyz': 93.0} bias={'Txx': -241.0, 'Tyy': -66.0, 'Tzz': 284.0, 'Txy': -196.0, 'Txz': -71.0, 'Tyz': -23.0}
+                                rho |err|=0.105 bias=-0.007 OmAB MAE=[1.42, 1.93, 3.14] bias=[1.05, -1.93, -3.14]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 99.0, 'Tyy': 98.0, 'Tzz': 235.0, 'Txy': 63.0, 'Txz': 63.0, 'Tyz': 66.0} bias={'Txx': 97.0, 'Tyy': -82.0, 'Tzz': -57.0, 'Txy': -54.0, 'Txz': 19.0, 'Tyz': 19.0}
+                                rho |err|=0.104 bias=0.003 OmAB MAE=[1.56, 0.84, 1.21] bias=[1.32, 0.82, -0.66]
+
+===== noisy n=2000
+  bub_a_chi vs T_R=1.0         N= 300 MAE={'Txx': 280.0, 'Tyy': 87.0, 'Tzz': 108.0, 'Txy': 96.0, 'Txz': 124.0, 'Tyz': 56.0} bias={'Txx': -280.0, 'Tyy': 32.0, 'Tzz': 101.0, 'Txy': -96.0, 'Txz': -117.0, 'Tyz': -15.0}
+                                rho |err|=0.086 bias=0.086 OmAB MAE=[1.42, 2.24, 1.9] bias=[-0.52, -2.24, -1.82]
+  bub_a_chi vs T_R=2.0         N= 300 MAE={'Txx': 37.0, 'Tyy': 39.0, 'Tzz': 45.0, 'Txy': 28.0, 'Txz': 39.0, 'Tyz': 31.0} bias={'Txx': -12.0, 'Tyy': 18.0, 'Tzz': 16.0, 'Txy': -16.0, 'Txz': -22.0, 'Tyz': -7.0}
+                                rho |err|=0.026 bias=-0.011 OmAB MAE=[0.64, 0.3, 0.59] bias=[-0.29, -0.1, 0.25]
+  bub_a_end vs T_R=1.0         N= 300 MAE={'Txx': 270.0, 'Tyy': 94.0, 'Tzz': 108.0, 'Txy': 87.0, 'Txz': 113.0, 'Tyz': 54.0} bias={'Txx': -270.0, 'Tyy': 39.0, 'Tzz': 95.0, 'Txy': -85.0, 'Txz': -100.0, 'Tyz': 1.0}
+                                rho |err|=0.08 bias=0.079 OmAB MAE=[1.5, 2.15, 1.71] bias=[-0.63, -2.15, -1.58]
+  bub_a_end vs T_R=2.0         N= 300 MAE={'Txx': 38.0, 'Tyy': 45.0, 'Tzz': 45.0, 'Txy': 29.0, 'Txz': 40.0, 'Tyz': 33.0} bias={'Txx': -10.0, 'Tyy': 25.0, 'Tzz': 12.0, 'Txy': -15.0, 'Txz': -20.0, 'Tyz': -8.0}
+                                rho |err|=0.025 bias=-0.01 OmAB MAE=[0.74, 0.31, 0.61] bias=[-0.41, -0.08, 0.28]
+  bub_a_chi_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 277.0, 'Tyy': 90.0, 'Tzz': 101.0, 'Txy': 85.0, 'Txz': 121.0, 'Tyz': 50.0} bias={'Txx': -277.0, 'Tyy': 33.0, 'Tzz': 97.0, 'Txy': -85.0, 'Txz': -121.0, 'Tyz': -3.0}
+                                rho |err|=0.087 bias=0.087 OmAB MAE=[1.49, 2.24, 1.91] bias=[-0.54, -2.24, -1.79]
+  bub_a_chi_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 33.0, 'Tyy': 32.0, 'Tzz': 41.0, 'Txy': 23.0, 'Txz': 35.0, 'Tyz': 35.0} bias={'Txx': -7.0, 'Tyy': 21.0, 'Tzz': 23.0, 'Txy': -12.0, 'Txz': -22.0, 'Tyz': -7.0}
+                                rho |err|=0.022 bias=-0.01 OmAB MAE=[0.53, 0.28, 0.57] bias=[-0.34, -0.05, 0.21]
+  bub_a_end_ens10 vs T_R=1.0   N=  30 MAE={'Txx': 267.0, 'Tyy': 97.0, 'Tzz': 100.0, 'Txy': 83.0, 'Txz': 106.0, 'Tyz': 45.0} bias={'Txx': -267.0, 'Tyy': 38.0, 'Tzz': 92.0, 'Txy': -83.0, 'Txz': -105.0, 'Tyz': -0.0}
+                                rho |err|=0.077 bias=0.077 OmAB MAE=[1.57, 2.1, 1.79] bias=[-0.62, -2.1, -1.7]
+  bub_a_end_ens10 vs T_R=2.0   N=  30 MAE={'Txx': 32.0, 'Tyy': 42.0, 'Tzz': 43.0, 'Txy': 17.0, 'Txz': 32.0, 'Tyz': 36.0} bias={'Txx': -6.0, 'Tyy': 23.0, 'Tzz': 16.0, 'Txy': -10.0, 'Txz': -17.0, 'Tyz': -9.0}
+                                rho |err|=0.019 bias=-0.012 OmAB MAE=[0.69, 0.26, 0.52] bias=[-0.37, -0.05, 0.28]
+  taylor vs T_R=1.0            N=  30 MAE={'Txx': 280.0, 'Tyy': 75.0, 'Tzz': 237.0, 'Txy': 176.0, 'Txz': 56.0, 'Tyz': 58.0} bias={'Txx': -280.0, 'Tyy': -50.0, 'Tzz': 237.0, 'Txy': -176.0, 'Txz': -18.0, 'Tyz': -49.0}
+                                rho |err|=0.054 bias=0.034 OmAB MAE=[1.22, 2.24, 2.92] bias=[0.8, -2.24, -2.92]
+  taylor vs T_R=2.0            N=  30 MAE={'Txx': 91.0, 'Tyy': 83.0, 'Tzz': 138.0, 'Txy': 59.0, 'Txz': 81.0, 'Tyz': 60.0} bias={'Txx': 58.0, 'Tyy': -67.0, 'Tzz': -104.0, 'Txy': -34.0, 'Txz': 72.0, 'Tyz': -8.0}
+                                rho |err|=0.059 bias=0.044 OmAB MAE=[1.33, 0.75, 0.75] bias=[1.07, 0.51, -0.44]

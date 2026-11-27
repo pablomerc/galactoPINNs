@@ -1,0 +1,466 @@
+{
+ "MW2022 (MN3 h_z=0.3)": {
+  "true(Om,A,B)": [
+   28.24,
+   14.73,
+   -13.52
+  ],
+  "axisym3": {
+   "fit": [
+    400.0,
+    -1314.0,
+    -2344.0
+   ],
+   "true": [
+    866.0,
+    -798.0,
+    -7034.0
+   ],
+   "bias/sigma": [
+    -2.71,
+    -3.0,
+    10.7
+   ],
+   "derived(Om,A,B)": [
+    36.24,
+    11.82,
+    -24.42
+   ]
+  },
+  "hybrid": {
+   "h=0.15": {
+    "Txx,Tyy,Txy fit": [
+     661.0,
+     -1012.0,
+     -310.0
+    ],
+    "sigma": [
+     188.0,
+     253.0,
+     136.0
+    ],
+    "bias/sigma (in-plane)": [
+     -1.1,
+     -0.85,
+     -2.29
+    ],
+    "derived(Om,A,B)": [
+     31.81,
+     13.14,
+     -18.66
+    ],
+    "Tzz(z=0) implied": -7784.0,
+    "sigma_Tzz": 2498.0,
+    "Tzz_true": -7034.0,
+    "rho_implied": 0.151,
+    "sigma_rho": 0.047,
+    "rho_true": 0.129,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.077,
+    "chi2 noise-free": 6.72
+   },
+   "h=0.3": {
+    "Txx,Tyy,Txy fit": [
+     696.0,
+     -1066.0,
+     -294.0
+    ],
+    "sigma": [
+     193.0,
+     262.0,
+     137.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.88,
+     -1.02,
+     -2.14
+    ],
+    "derived(Om,A,B)": [
+     32.65,
+     13.49,
+     -19.16
+    ],
+    "Tzz(z=0) implied": -5231.0,
+    "sigma_Tzz": 1375.0,
+    "Tzz_true": -7034.0,
+    "rho_implied": 0.104,
+    "sigma_rho": 0.026,
+    "rho_true": 0.129,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.521,
+    "chi2 noise-free": 6.95
+   },
+   "h=0.5": {
+    "Txx,Tyy,Txy fit": [
+     707.0,
+     -1079.0,
+     -290.0
+    ],
+    "sigma": [
+     197.0,
+     269.0,
+     139.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.81,
+     -1.05,
+     -2.09
+    ],
+    "derived(Om,A,B)": [
+     32.85,
+     13.59,
+     -19.25
+    ],
+    "Tzz(z=0) implied": -4236.0,
+    "sigma_Tzz": 993.0,
+    "Tzz_true": -7034.0,
+    "rho_implied": 0.085,
+    "sigma_rho": 0.019,
+    "rho_true": 0.129,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -2.37,
+    "chi2 noise-free": 7.56
+   }
+  },
+  "axisym3_forecast_draws(Om,A,B) p16/50/84": [
+   [
+    25.04,
+    13.22,
+    -15.66
+   ],
+   [
+    28.26,
+    14.77,
+    -13.54
+   ],
+   [
+    31.04,
+    16.18,
+    -11.17
+   ]
+  ],
+  "axisym3_frac_draws_Tyy<0": 1.0
+ },
+ "MW2015 (MN b=0.28)": {
+  "true(Om,A,B)": [
+   28.5,
+   15.26,
+   -13.24
+  ],
+  "axisym3": {
+   "fit": [
+    507.0,
+    -1386.0,
+    -2125.0
+   ],
+   "true": [
+    927.0,
+    -812.0,
+    -5435.0
+   ],
+   "bias/sigma": [
+    -2.44,
+    -3.34,
+    7.55
+   ],
+   "derived(Om,A,B)": [
+    37.23,
+    12.71,
+    -24.52
+   ]
+  },
+  "hybrid": {
+   "h=0.15": {
+    "Txx,Tyy,Txy fit": [
+     734.0,
+     -1090.0,
+     -291.0
+    ],
+    "sigma": [
+     188.0,
+     253.0,
+     136.0
+    ],
+    "bias/sigma (in-plane)": [
+     -1.03,
+     -1.1,
+     -2.15
+    ],
+    "derived(Om,A,B)": [
+     33.01,
+     13.81,
+     -19.2
+    ],
+    "Tzz(z=0) implied": -6467.0,
+    "sigma_Tzz": 2498.0,
+    "Tzz_true": -5435.0,
+    "rho_implied": 0.126,
+    "sigma_rho": 0.047,
+    "rho_true": 0.098,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -0.856,
+    "chi2 noise-free": 6.26
+   },
+   "h=0.3": {
+    "Txx,Tyy,Txy fit": [
+     763.0,
+     -1135.0,
+     -277.0
+    ],
+    "sigma": [
+     193.0,
+     262.0,
+     137.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.85,
+     -1.23,
+     -2.02
+    ],
+    "derived(Om,A,B)": [
+     33.69,
+     14.09,
+     -19.61
+    ],
+    "Tzz(z=0) implied": -4469.0,
+    "sigma_Tzz": 1375.0,
+    "Tzz_true": -5435.0,
+    "rho_implied": 0.09,
+    "sigma_rho": 0.026,
+    "rho_true": 0.098,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.225,
+    "chi2 noise-free": 6.34
+   },
+   "h=0.5": {
+    "Txx,Tyy,Txy fit": [
+     772.0,
+     -1146.0,
+     -274.0
+    ],
+    "sigma": [
+     197.0,
+     269.0,
+     139.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.79,
+     -1.24,
+     -1.98
+    ],
+    "derived(Om,A,B)": [
+     33.86,
+     14.17,
+     -19.69
+    ],
+    "Tzz(z=0) implied": -3672.0,
+    "sigma_Tzz": 993.0,
+    "Tzz_true": -5435.0,
+    "rho_implied": 0.075,
+    "sigma_rho": 0.019,
+    "rho_true": 0.098,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.915,
+    "chi2 noise-free": 6.71
+   }
+  },
+  "axisym3_forecast_draws(Om,A,B) p16/50/84": [
+   [
+    25.33,
+    13.79,
+    -15.4
+   ],
+   [
+    28.52,
+    15.31,
+    -13.28
+   ],
+   [
+    31.28,
+    16.68,
+    -10.88
+   ]
+  ],
+  "axisym3_frac_draws_Tyy<0": 1.0
+ },
+ "MW2022 thin-layer stress (30% h_z=0.1)": {
+  "true(Om,A,B)": [
+   28.29,
+   14.79,
+   -13.5
+  ],
+  "axisym3": {
+   "fit": [
+    437.0,
+    -1343.0,
+    -2483.0
+   ],
+   "true": [
+    873.0,
+    -800.0,
+    -10425.0
+   ],
+   "bias/sigma": [
+    -2.54,
+    -3.15,
+    18.12
+   ],
+   "derived(Om,A,B)": [
+    36.65,
+    12.14,
+    -24.51
+   ]
+  },
+  "hybrid": {
+   "h=0.15": {
+    "Txx,Tyy,Txy fit": [
+     717.0,
+     -1073.0,
+     -299.0
+    ],
+    "sigma": [
+     188.0,
+     253.0,
+     136.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.83,
+     -1.08,
+     -2.21
+    ],
+    "derived(Om,A,B)": [
+     32.76,
+     13.66,
+     -19.1
+    ],
+    "Tzz(z=0) implied": -8988.0,
+    "sigma_Tzz": 2498.0,
+    "Tzz_true": -10425.0,
+    "rho_implied": 0.173,
+    "sigma_rho": 0.047,
+    "rho_true": 0.192,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.295,
+    "chi2 noise-free": 7.5
+   },
+   "h=0.3": {
+    "Txx,Tyy,Txy fit": [
+     756.0,
+     -1132.0,
+     -282.0
+    ],
+    "sigma": [
+     193.0,
+     262.0,
+     137.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.61,
+     -1.26,
+     -2.05
+    ],
+    "derived(Om,A,B)": [
+     33.64,
+     14.03,
+     -19.61
+    ],
+    "Tzz(z=0) implied": -5836.0,
+    "sigma_Tzz": 1375.0,
+    "Tzz_true": -10425.0,
+    "rho_implied": 0.115,
+    "sigma_rho": 0.026,
+    "rho_true": 0.192,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -1.782,
+    "chi2 noise-free": 8.16
+   },
+   "h=0.5": {
+    "Txx,Tyy,Txy fit": [
+     765.0,
+     -1142.0,
+     -279.0
+    ],
+    "sigma": [
+     197.0,
+     269.0,
+     139.0
+    ],
+    "bias/sigma (in-plane)": [
+     -0.55,
+     -1.27,
+     -2.01
+    ],
+    "derived(Om,A,B)": [
+     33.8,
+     14.11,
+     -19.68
+    ],
+    "Tzz(z=0) implied": -4635.0,
+    "sigma_Tzz": 993.0,
+    "Tzz_true": -10425.0,
+    "rho_implied": 0.093,
+    "sigma_rho": 0.019,
+    "rho_true": 0.192,
+    "c1 (mm/s/yr) -> 2piG Sigma_eff": -2.727,
+    "chi2 noise-free": 9.17
+   }
+  },
+  "axisym3_forecast_draws(Om,A,B) p16/50/84": [
+   [
+    25.09,
+    13.29,
+    -15.65
+   ],
+   [
+    28.31,
+    14.84,
+    -13.53
+   ],
+   [
+    31.08,
+    16.24,
+    -11.15
+   ]
+  ],
+  "axisym3_frac_draws_Tyy<0": 1.0
+ },
+ "real": {
+  "chi2/dof": 8.71,
+  "sig_int": 2.39,
+  "fit_with_sig_int": {
+   "Txx": 6.0,
+   "Tyy": -99.0,
+   "Tzz": 3112.0,
+   "Txy": -691.0,
+   "Txz": 1267.0,
+   "Tyz": 301.0
+  },
+  "sigma_with_sig_int": {
+   "Txx": 668.0,
+   "Tyy": 873.0,
+   "Tzz": 1892.0,
+   "Txy": 384.0,
+   "Txz": 688.0,
+   "Tyz": 816.0
+  },
+  "rho_eff_with_sig_int": -0.056,
+  "top_outliers": [
+   [
+    "J2017+0603",
+    10.4
+   ],
+   [
+    "J0125-2327",
+    7.2
+   ],
+   [
+    "J0645+5158",
+    -5.8
+   ],
+   [
+    "J1853+1303",
+    4.8
+   ],
+   [
+    "B1913+16",
+    -4.1
+   ],
+   [
+    "J2129-5721",
+    3.7
+   ]
+  ]
+ }
+}

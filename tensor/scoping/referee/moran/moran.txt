@@ -1,0 +1,1209 @@
+=== PAGE 1 ===
+APS/123-QED
+A Pulsar-Based Map of Galactic Acceleration
+Abigail Moran, 1, 2,∗ Chiara M. F. Mingarelli, 3, 2, 4Ken Van Tilburg, 4, 5 and Deborah Good 6, 2, 4
+1Department of Astronomy, Columbia University, New York, NY 10027, USA
+2Department of Physics, University of Connecticut,
+196 Auditorium Road, U-3046, Storrs, CT 06269-3046, USA
+3Department of Physics, Yale University, New Haven, CT 06520, USA
+4Center for Computational Astrophysics, Flatiron Institute, 162 Fifth Ave, New York, NY 10010, USA
+5Center for Cosmology and Particle Physics, Department of Physics,
+New York University, New York, NY 10003, USA
+6Department of Physics and Astronomy, University of Montana, 32 Campus Drive, Missoula, MT, 59812 USA
+(Dated: June 12, 2024)
+Binary pulsars can be used to probe Galactic potential gradients through calculating their line-of-
+sight accelerations. We present the first data release of direct line-of-sight acceleration measurements
+for 29 binary pulsars. We validate these data with a local acceleration model, and compare our results
+to those from earlier works. We find evidence for an acceleration gradient in agreement with these
+values, with our results indicating a local disk density of ρd = 0.040+0.020−0.020 M⊙pc−3. We also find
+evidence for unmodeled noise of unknown origin in our data set.
+I. INTRODUCTION
+Characterizing the distribution of matter in the Milky
+Way (MW) is crucial for determining the microphysics
+of dark matter and the dynamical history of our Galaxy.
+The MW’s mass distribution has been partially con-
+strained by its circular rotation curve [1, 2]. These mea-
+surements, in conjunction with baryonic mass models,
+can determine the dark matter distribution [3]. Several
+analyses [4–8] of velocity-distance data have estimated
+the midplane density assuming the MW is in dynamic
+equilibrium, an assumption now known not to hold [9–
+12].
+Stellar velocities from future spectroscopic surveys may
+serve as a sensitive, direct probe of Galactic acceler-
+ation [13–17]. Other model-independent dark matter
+measurements with transverse angular accelerations [18]
+are possible using Gaia astrometry [19]. Even the fine-
+grained substructure in the MW may be detectable with
+pulsar timing arrays (PTAs) [20, 21], through gravita-
+tional lensing of stellar motions [22], and via observations
+of eclipsing binaries [23].
+The ultra-stable millisecond pulsars (MSPs) used in
+PTA experiments are normally used to search for grav-
+itational waves (GWs) [17, 24–28] and to test general
+relativity [29–32]. Most of these pulsars have binary com-
+panions [33], and secular changes in their orbital periods
+Pb are measurable for a select few of these. There are
+also a few precise standard binary pulsars (not MSPs)
+which have measured orbital period derivatives, ˙Pb.
+Measurements of ˙Pb have been used to estimate pulsar
+distances through the Shklovskii effect [34, 35] assuming a
+fixed Galactic acceleration model. One can also evaluate
+the predictions of modified gravity theories by studying
+˙Pb [36], as well as search for GWs with frequencies below
+∗ abigail.moran@columbia.edu
+10−9 Hz [37, 38]. Recently, there has been interest to
+use well-timed binary pulsars to directly measure line-of-
+sight accelerations [39–41]. This acceleration is a direct
+probe of the relative gradient of the MW’s gravitational
+potential at the pulsars’ locations.
+Previously, Ref. [41] reported this acceleration for PSR
+J1713+0747. Refs. [39, 40] also measured Galactic ac-
+celerations using 13 and 14 binary pulsars, respectively.
+However, Refs. [39, 40] did not directly report individual
+accelerations nor their associated uncertainties, which we
+do here for the first time.
+Our main result is an open data release of directly
+measured Galactic accelerations, uncertainties, and other
+supplementary observables for 29 pulsars – the largest
+catalog of these accelerations to date. We also perform
+parameter estimation for the local acceleration gradients
+and density of the Galactic disk’s midplane as in [40],
+and include for the first time a model that includes spu-
+rious acceleration noise to accommodate the existence of
+several outliers.
+The paper is laid out as follows: in Sec. II, we describe
+how to directly infer line-of-sight acceleration from the
+pulsar data, and a simple model for Galactic acceleration.
+In Sec. III, we detail our pulsar selection criteria. We
+benchmark our catalog in Sec. IV with a Markov Chain
+Monte Carlo (MCMC) analysis to estimate the parame-
+ters of this Galactic acceleration model. A summary of
+our catalog can be found in Tab. III of App. A, and an
+accompanying .csv file is available with this paper [42].
+II. GALACTIC ACCELERATION
+The observed time derivative of a binary pulsar’s orbit,
+˙P Obsb , is a combination of several factors [43]:
+˙P Obsb = ˙P Kinb + ˙P GWb + ˙P Galb + ˙P nb , (1)
+where ˙P Kinb arises from kinematic effects [34], ˙P GWb from
+GW emission [44], and ˙P Galb from Galactic acceleration.
+arXiv:2306.13137v4  [astro-ph.GA]  10 Jun 2024
+=== PAGE 2 ===
+2
+Due to the presence of several large outliers (see Section
+IV), we introduce ˙P nb , a noise term encapsulating hidden
+nuisance effects on the binary period due to undetected
+companions [45–48], accretion, or other unknowns (e.g.
+baryon loss [49, 50]).
+The kinematic term is also called the Shklovskii ef-
+fect [34]:
+˙P Kinb = µ2r Pbc , (2)
+where µ is the proper motion of the pulsar, r is its dis-
+tance, and c is the speed of light. The GW emission
+term [51] is:
+˙P GWb = − 192πG
+5
+3
+5c5 F (e)
+ Pb
+2π
+− 53 Mpmc
+(Mp + mc)
+1
+3
+, (3)
+where e is the eccentricity of the binary orbit, F (e) =
+(1 − e2)− 72 (1 + 73e224 + 37e496 ) which is unity for circular
+orbits, and Mp and mc are the masses of the pulsar and
+companion, respectively. For PSR J1455-3330, which has
+no pulsar or companion mass measurement, we approxi-
+mate ˙P GWb = 0. This pulsar is in a 76 day, nearly circular
+orbit (e ∼ 10−4), and this term is thus expected to be
+subdominant to ˙P Kinb [52].
+We can compute ˙P Galb as in Ref. [40] by subtracting
+the kinematic and GW terms from ˙P Obsb and marginal-
+izing over the noise contribution ˙P nb in Eq. 1. We can
+furthermore write the differential Galactic line-of-sight
+acceleration as
+aGal · ˆr = c
+˙P Galb
+Pb
+= −
+
+∇Φ(rb) − ∇Φ(r⊙)
+
+· ˆr, (4)
+where ˆr ≡ r/|r|, the distance to the pulsar is r = rb − r⊙,
+and Φ is the gravitational potential. The difference in
+gradient of the gravitational potential between the Earth
+(r⊙) and the binary pulsar (rb) can be directly measured
+with Pb and ˙P Galb .
+We estimate the parameters of the following model for
+the Galactic acceleration:
+aGal(r) = a′x ˆx(ˆx · r) + a′z ˆz(ˆz · r), (5)
+where ˆx and ˆz are unit vectors in galactocentric coor-
+dinates, pointing away from the Galactic Center and
+towards the Galactic North Pole (perpendicular to the
+disk), respectively. The fit parameters in Eq. 5 are
+the Taylor expansion coefficients of the local accelera-
+tion field, with a′x directly related to the slope of the
+MW’s rotation curve, and the vertical acceleration gra-
+dient a′z (primarily) to the density of the Galactic disk
+ρd through Poisson’s equation for Newtonian gravity:
+∇ · a = −4πGρ. Locally, we can model the galactic disk
+as a slab of nearly uniform density ρd and essentially in-
+finite extent, which translates to a vertical acceleration
+gradient:
+a′z ≃ 4πGρd . (6)
+This local Taylor expansion should be a good approxi-
+mation since the pulsars in our sample populate the local
+Galactic neighborhood and are predominantly inside the
+galactic disk (more in Sec. III).
+III. PULSAR CATALOG CONSTRUCTION
+We search the Australia Telescope National Facil-
+ity’s (ATNF) pulsar catalog [53] for all pulsars with Pb
+and ˙P Obsb measurements. We select pulsars with mea-
+sured proper motion, and distance based on astrometric
+parallax or timing parallax, necessary to calculate the
+Shklovskii effect in Eq. 2. If a pulsar is missing a par-
+allax measurement, we try to obtain the distance to the
+companion (and thus the binary) using techniques from
+Ref. [54]. We use the combined distances for J0437-4715
+and J1012+5307 from Ref. [54]. We also identify Gaia
+DR3 3273288485744249344 as PSR J0348+0432’s com-
+panion, with a detection significance of 4.5σ. This object
+has a parallax of −0.035 ± 0.784 mas, which translates to
+a distance of 1600 ± 900 pc using the distance prior from
+Ref. [55]. Since the parallax is negative, the resulting
+distance is heavily dependent on the choice of distance
+prior. However, this is the first parallax measurement
+to the system ever, and future Gaia data releases may
+improve this measurement.
+We exclude pulsars in globular clusters since these have
+accelerations that are not expected to conform to our sim-
+ple model in Eq. 5. We further exclude pulsars which are
+accreting mass from their companions (so-called “spider
+pulsars” ) since this can cause the binary period to de-
+crease [56]. This selection returns 29 pulsars, see Figs. 6
+and 7 in the App. A for their distribution in the Galactic
+plane.
+Recently Ref. [57] used a slightly modified version
+of our catalog to measure galactic acceleration and con-
+strain the parameters of several models of gravitational
+potential. They omitted five pulsars from our origi-
+nal catalog, citing concerns over possible mass transfer
+between the pulsars and their companions. To ensure
+a robust catalog, we keep all pulsars which have not
+been definitively identified as undergoing mass transfer
+or as spider systems. We explore how removing potential
+(though unconfirmed) pulsars undergoing mass transfer
+sources would affect our analysis in Sec. IV A.
+IV. RESULTS
+We directly compute the line-of-sight acceleration for
+the 29 pulsars in our catalog—the largest of its kind, via
+Eq. 1 and the first equality in Eq. 4 to obtain:
+ai = cP −1b,i
+h
+˙P Obsb,i − ˙P Kinb,i − ˙P GWb,i
+i
+. (7)
+The observational uncertainties on ai, denoted by σa,i,
+are the quadrature sums of the uncertainties for each of
+=== PAGE 3 ===
+3
+6.5 7.0 7.5 8.0 8.5 9.0 9.5
+Distance from Galactic Center (kpc)
+−10−9
+−10−10
+0
+10−10
+10−9
+10−8
+10−7
+ai [m/s2]
+FIG. 1. Line-of-sight acceleration of each binary pulsar as a
+function of distance from the Galactic Center. Error bars in-
+clude uncertainties propagated from measurements of proper
+motion, distance, and timing parameters only, and do not in-
+clude the additional acceleration noise parameter, ˙P nb .
+the terms in Eq. 7. In Fig. 1, we show ai and σa,i as
+a function of distance from the Galactic Center. Figs. 6
+and 7 in App. A show maps of these data.
+To assess the quality and sensitivity of our pulsar accel-
+eration catalog, we perform an MCMC analysis of the pa-
+rameters of the simple local acceleration model of Eq. 5.
+We find that the sum of kinematic, GW, and Galactic ac-
+celeration contributions does not adequately explain the
+data: a small (but larger than expected) subset of binary
+period derivatives are outliers, with accelerations larger
+than expected in physically plausible large-scale models
+of the MW, (and are several standard deviations from
+the best fit predictions of Eq. 5). Under the assumption
+of Gaussian errors, these pulsars skew the fit parameters
+of Eq. 5 as well as any goodness of fit calculations.
+Motivated by the presence of these large outliers, we
+postulate that, with a probability pn, any binary pulsar
+is subject to an additional, unknown acceleration noise
+an = an ˆRn as a nuisance parameter in a random direc-
+tion ˆRn. The probability density function (PDF) for the
+angle θn ≡ arccos(ˆan · ˆri), where 0 ≤ θn ≤ π, is thus
+sin(θn)/2. The magnitude of the acceleration is taken
+to have the normalized PDF Ca −ζn with normalization
+coefficient C = (ζ − 1)/[(aminn )−ζ+1 − (amaxn )−ζ+1]. The
+minimum noise acceleration is aminn ≈ 1.77 × 10−12 m s−2
+(less than the smallest inferred acceleration error), cor-
+responding to the constant acceleration from a grav-
+itational perturber of mass 1 M⊕ and semimajor axis
+100 AU in a circumbinary orbit. The maximum noise
+acceleration is amaxn = 2.94 × 10−6 m s−2, corresponding
+to a third body with 0 .2 M⊙ mass and 20 AU semimajor
+axis. We are not claiming to have detected triple sys-
+tems, but this is a physical and plausible example of a
+model which can generate additional acceleration noise.
+The addition of this nuisance acceleration term an
+leads to the following likelihood function L for the ob-
+10-11 10-10 10-9 10-8
+|ai − aGal, i| [m/s2]
+-8
+-6
+-4
+-2
+0
+lnL [arbitraryoffset]
+pn = 1, ζ = 0.5
+pn = 0.71, ζ = 1
+pn = 0.71, ζ = 1.32
+pn = 0.71, ζ = 2
+pn = 0.1, ζ = 2
+Gaussian
+FIG. 2. Log likelihood ln L from Eq. 8 (with a fixed global
+offset) for a single pulsar with (observational) acceleration un-
+certainty of σa,i = 10−11 m/s2, as function of |ai − aGal,i|, the
+difference from the acceleration model prediction. The blue
+curve represents the best-fit model from Fig. 3, which is essen-
+tially a Gaussian likelihood for small acceleration deviations,
+but one with fatter tails whose height and slope are controlled
+by the nuisance parameters pn (the probability of additional
+noise) and ζ (the spectral index). We also plot the log like-
+lihoods for other reference values of pn and ζ for a set amaxn
+and aminn , as well as that of a Gaussian distribution (dotted
+curve).
+served acceleration:
+L ({ai}|a′x, a′z, pn, ζ) =
+Z π
+0
+dθn
+sin θn
+2
+Z amaxn
+aminn
+dan Ca −ζn
+NY
+i=1
+
+(1 − pn)f (∆ai, σa,i) + pnf (∆ai − an cos θn, σa,i)
+
+.
+(8)
+The likelihood function takes as input the line-of-sight
+acceleration estimates {ai} for each pulsar i = 1, . . . , N.
+The function f (a, σ) is a normal distribution in a with
+standard deviation σ. In Eq. 8, we have abbreviated
+∆ai ≡ ai − aGal,i and aGal,i ≡ aGal(ri) · ˆri from Eq. 5
+defined in terms of a′x and a′z.
+We emphasize that this nuisance acceleration parame-
+terized by pn and ζ may be due to accretion, other accel-
+eration (from e.g. a third body), or any other unknown
+factor in the pulsar system. By introducing these param-
+eters we produce a model which accounts for nuisance
+acceleration measurements without removing apparent
+outliers or making any assumptions about the cause of
+the these nuisance measurements. pn and ζ parameter-
+ize modifications to a Gaussian distribution, and do not
+specify the particular source of any detected noise. This
+modified distribution better reflects the spread in the ac-
+celeration data, due to its heavier tail than that of a
+Gaussian distribution (see e.g. Fig. 2).
+In Fig. 2, we show the resulting likelihood function L
+for a single pulsar with uncertainty σa = 10−11 m/s2 as
+a function of |ai − aGali |. In the limit of pn → 0 or
+=== PAGE 4 ===
+4
+ζ → ∞, it reduces to a normal distribution. For non-
+zero pn and finite ζ, the distribution has fatter tails with
+height proportional to pn and logarithmic slope controlled
+by ζ. As long as ζ >1, the variance of the distribution is
+essentially independent from the choice of amaxn , and will
+not dramatically alter the typical posterior widths (only
+the tails).
+In Fig. 3, we show the posteriors on these four pa-
+rameters, which are all detected at moderate to high sig-
+nificance. The MCMC analysis assumes flat priors on
+all parameters a′x, a′z, pn, and ζ, with 0 < pn < 1 and
+0 < ζ < 2. The null hypothesis with a′x = a′z = 0 is
+excluded at 2 .6σ and 2 .0σ significance respectively, and
+as expected, we find that a′x > 0 and a′z < 0. We also
+find ζ = 1.38+0.11−0.09; such a strong preference for the nui-
+sance acceleration spectral index (and large pn) indicates
+the existence of additional noise in the data. The best-fit
+values ζ = 1.38 and pn = 0.71 from Fig. 3 are shown in
+Fig. 2. Note that the preferred spectral index is signifi-
+cantly larger than unity. In addition, the noise probabil-
+ity is pushing up close to the physically sensible boundary
+of pn = 1, but since aminn is so small, this effectively still
+corresponds to a small probability of significant excess
+noise for all pulsars. The errors on all derived parame-
+ters thus reflect the reality of this excess noise. Future
+timing data may identify its physical origin, e.g. accre-
+tion in these binary systems.
+We summarize the results for the radial and vertical
+acceleration gradients and the corresponding midplane
+Galactic disk density (via Eq. 6) in Tab. I. We com-
+pare them to the corresponding parameters estimated
+in Ref. [58] using the orbital arc method [60], and in
+Refs. [5, 59] using Jeans analyses methods based on Hip-
+parcos data. The latter analyses need to assume dynam-
+ical equilibrium in the MW, and arrive at values some-
+what higher than ours for the disk density, within 3.1
+and 1.8σ of our results, respectively. Ref. [40] similarly
+uses binary pulsars to estimate the parameters of a local
+acceleration model, but includes an additional a′ϕ term.
+Furthermore, Ref. [40] does not include a nuisance pa-
+Parameter a′x a′z ρd
+Units 10 −10 ms2 kpc 10−10 ms2 kpc 10−2 M⊙pc3
+This Work 0 .39+0.15−0.15 −0.70+0.36−0.35 4.0+2.0−2.0
+Ref. [58] 0 .16+0.54−0.50 −0.98+0.54−0.55 5.6+3.1−3.1
+Ref. [5] — −1.78+0.18−0.18 10.2+1.0−1.0
+Ref. [59] — −1.3+0.3−0.3 7.6+1.5−1.5
+Ref. [40] 0 .35+0.12−0.16 −1.52+0.83−0.37 8+5−2
+TABLE I. Best-fit parameters for the Galactic acceleration
+gradients a′x and a′z in the radial and vertical directions
+(cfr. Eq. 5), respectively, and corresponding density ρd in the
+midplane of the MW disk via Eq. 6. For Refs. [5, 59], we
+calculate a′z from the reported value of ρd and Eq. 6.
+rameter; given that we include all pulsars used in this
+earlier work and find a high probability of noise in the
+data, the errors on the derived parameters they report
+may be underestimated. Our radial and vertical accel-
+eration gradient measurements are 0 .3σ and 2 .3σ from
+their values, respectively. The derived densities differ by
+2.0σ. Due to the our conservative method of handling
+noise via the acceleration noise parameter, we see only
+a marginal improvement in the parameter uncertainties
+despite the use of nearly double the number of sources.
+We introduce a modified chi-squared distribution ( eχ2)
+to evaluate the model’s goodness of fit:
+eχ2 = 2  erfc−1 [2(1 − L(δai, σa,i, pn, ζ))] , (9)
+where erfc −1 is the inverse complementary error func-
+tion. This modified distribution is constructed such that
+eχ2 = n2 has the same p-value under the likelihood of
+Eq. 8 for finite pn and ζ (see Fig. 2) as χ2 = n2 (an
+n-sigma deviation) for the standard chi-square distribu-
+tion under a Gaussian likelihood. In particular, Eq. 9
+approaches the standard χ2 value in the limit pn → 0
+or ζ → ∞. In Tab. II, we show measurements of good-
+ness of fit for the null hypothesis ( aGal ≡ 0) and Eq. 5
+using the best fit parameters shown in Table I. We find
+that Eq. 5 is a better fit to the acceleration data, both
+when assuming Gaussian errors ( χ2) and when using the
+a′x = 0.386+0.153−0.150
+−1.6
+−0.8
+0.0
+a′z
+a′z = −0.700+0.359−0.352
+0.2
+0.4
+0.6
+0.8
+pn
+pn = 0.707+0.210−0.307
+−0.4 0.0 0.4 0.8 1.2
+a′x
+1.2
+1.4
+1.6
+1.8
+ζ
+−1.6 −0.8 0.0
+a′z
+0.2 0.4 0.6 0.8
+pn
+1.20 1.35 1.50 1.65 1.80
+ζ
+ζ = 1.375+0.107−0.089
+FIG. 3. Posterior distributions for galactic acceleration gradi-
+ents in the radial (a′x) and vertical (a′z) directions (see Eq. 5),
+the probability (pn) that a pulsar has an additional accelera-
+tion in a random direction, and the spectral index ( ζ) for the
+magnitude of this additional acceleration noise. The acceler-
+ation gradients are quoted in units of [10 −10 m/s2/kpc]. Red
+vertical and horizontal lines indicate a′x = a′z = 0, and dashed
+black lines delineate the 16th, 50th, and 84th percentiles.
+=== PAGE 5 ===
+5
+modified distribution eχ2, which effectively always yields
+a good fit by construction.
+The results in Tab. II strongly suggest the presence of
+additional noise sources which have not previously been
+taken into account. We handle this excess noise with two
+nuisance parameters (pn and ζ), and show that the direct
+evidence for acceleration gradients previously suggested
+in Refs. [39–41] survives under this more robust model.
+Our more comprehensive, non-Gaussian errors establish
+statistical concordance with the data, as evidenced by the
+last column of Tab. II. The physical origin of this excess
+acceleration noise is unknown, and will be explored in
+future work.
+A. Modified Catalog
+To validate our selection criteria and analysis methods
+we have conducted our analysis on the same dataset as in
+Ref. [57], i.e. our current dataset without PSRs B1259-
+63, J2339-0533, and J0348+0432.
+We find no significant improvement in accuracy (rel-
+ative to previous indirect measurements) or precision of
+the derived parameters of our model, as summarized in
+Tab. IV and shown in Fig. 4. We also see no change
+in either pn or ζ, indicating that there is still noise in
+this dataset. This suggests that without our nuisance
+parameter, the errors on any parameters derived from
+this catalog will be artificially low. This is further sup-
+ported by the high χ2 and significantly lower eχ2 that
+we find. The same 5 pulsars (B1913+16, J1713+0747,
+J1741+1351, J1933-6211, and J2129-5721) remain signif-
+icant outliers in this modified catalog, deviating from the
+model by 35 , 8.2, 3.6, 3.2, and 10.2σ as before.
+We thus find that our more complete catalog does not
+sacrifice any precision. Furthermore, our robust statisti-
+cal analysis is indeed necessary even when being more
+conservative with the selection of pulsars; all possible
+sources of noise cannot be accounted for in source se-
+lection, and this must be accounted for statistically as
+we have done here.
+V. DISCUSSION
+We present a direct map of Galactic acceleration mea-
+surements based on a comprehensive catalog constructed
+Model χ2 eχ2
+No acceleration (null) 1181 41.79
+Galactic acceleration (Eq. 5) 1491 38.55
+TABLE II. Goodness of fit for the null hypothesis (aGal,i = 0)
+and the Galactic acceleration model of Eq. 5. We report the
+standard χ2 values, as well as a modified statistic eχ2 from
+Eq. 9 based on the likelihood from Eq. 8.
+a′x = 0.388+0.154−0.150
+−1.6
+−0.8
+0.0
+a′z
+a′z = −0.711+0.359−0.354
+0.2
+0.4
+0.6
+0.8
+pn
+pn = 0.707+0.209−0.307
+−0.4 0.0 0.4 0.8 1.2
+a′x
+1.2
+1.4
+1.6
+1.8
+ζ
+−1.6 −0.8 0.0
+a′z
+0.2 0.4 0.6 0.8
+pn
+1.20 1.35 1.50 1.65 1.80
+ζ
+ζ = 1.371+0.107−0.090
+FIG. 4. Posterior distributions using the modified catalog
+described Sec. IV A. Shown are the parameters of Eq. 5,
+pn the probability of additional acceleration on a pulsar in a
+random direction and ζ the spectral index of this noise. The
+gradients are in units of [10 −10m/s2/kpc]. Red vertical and
+horizontal lines indicate a′x = a′z = 0 and black dashed lines
+delineate the 16th, 50th and 84 percentiles.
+from ATNF. These data can be fit to models of the Galac-
+tic potential or matter density [40]. For the purposes of
+data validation, we perform parameter estimation for the
+simple galactic model given in Eq. 5. We constrain the
+Galactic midplane density to 0 .040+0.020−0.020M⊙ pc−3 which
+is within ∼ 3σ of results from Refs. [40, 58, 59]. Using
+stellar astrometry from Gaia, Ref. [61] reports a local
+baryon density of 0 .0889 ± 0.0071 M⊙ pc−3. Since our
+estimate of the total local density is below this baryonic
+density, and our uncertainties are still relatively large,
+we cannot meaningfully constrain the subdominant con-
+tribution from the dark matter density, but are hopeful
+that in future data releases we will be able to do so.
+Our 29 pulsars with 4 fit parameters, reported in Ta-
+ble II, “match” the model of Galactic acceleration given in
+Eq. 5 with a high Gaussian chi-square value ofχ2 = 1491.
+Refs. [39, 40] use a similar Gaussian-based method to
+report their accelerations. We find five outlier ( ≳ 3σ)
+acceleration measurements: those from PSRs B1913+16
+(35σ), J1713+0747 (8 .1σ), J1741+1351 (3 .6σ), J1933-
+6211 (3 .2σ), and J2129-5721 (10 .3σ). Of these, PSR
+B1913+16 lies inside of the thin disk, and the rest are
+outside of the thin disk, but well inside the thick disk.
+The expansion from Eq. 5 thus mildly overestimates the
+acceleration magnitude for these pulsars, but this mis-
+modeling is not nearly enough to account for the large
+discrepancies. We therefore reject the Gaussian noise
+=== PAGE 6 ===
+6
+hypothesis, and explore the possibility of an additional
+spurious noise term contributing to ˙P Obsb .
+We model this with the nuisance parameteran in Eq. 9.
+We find a significant improvement in the subsequent
+modified eχ2 ≈ 39 (see Tab. II) and tight constraints on
+ζ (see Fig. 3). Moreover, under this modified distribu-
+tion, there are no > 3σ outliers, providing further sup-
+port for this modified distribution. This indeed indicates
+that several of the outliers discussed above are the re-
+sult of data quality issues (though we eliminated known
+systematic effects), intrinsic physical processes such as
+undetected accretion in the pulsar binary, or rare occur-
+rences of significant acceleration caused by a third body
+in a wide circumbinary orbit [62].
+The error associated with Pb improves as T −3/2 with
+integration time T , so ˙P Obsb improves as T −5/2 [63]. Fur-
+thermore, parallax errors, used in the computation of
+˙P Kinb , also improve as T −1/2 [64]. Of the 29 pulsar accel-
+eration measurements in our catalog, 16 are limited by
+˙P Obsb errors, and 7 are dominated by uncertainties on the˙P Kinb determination (primarily parallax error), and 6 are
+limited by ˙P GWb . We are therefore hopeful that our few-
+sigma measurement of acceleration gradients will turn
+into a precision probe of Galactic structure with future
+pulsar timing data releases and correspondingly improved
+line-of-sight acceleration catalogs.
+ACKNOWLEDGMENTS
+We thank Sukanya Chakrabarti, William DeRocco,
+Susan Gardner, Matthew Kerr, Mariangela Lisanti,
+Katelin Schutz, and Oren Slone for helpful conversations
+and feedback. The Center for Computational Astro-
+physics is a division of the Flatiron Institute in New York
+City, which is supported by the Simons Foundation.
+This research was supported in part by the National Sci-
+ence Foundation under Grants No. NSF PHY-1748958,
+PHY-2020265, AST-2106552, and PHY-2210551 and by
+the NASA CT Space Grant Consortium under P-1935,
+Undergraduate Research Grant. This work has made use
+of data from the European Space Agency (ESA) mission
+Gaia (https://www.cosmos.esa.int/gaia), processed by
+the Gaia Data Processing and Analysis Consortium
+(DPAC, https://www.cosmos.esa.int/web/gaia/dpac/
+consortium). Funding for the DPAC has been provided
+by national institutions, in particular the institutions
+participating in the Gaia Multilateral Agreement.
+Appendix A: Catalog summary
+In Tab. III of this appendix we present the data for
+each pulsar in our catalog. This includes position and
+orbital measurements as well as intermediate calculations
+of ˙P Kinb and final calculations of aGal. Complete data are
+available in an appended .csv file.
+We also present maps of the pulsars and acceleration
+data in Figs. 5, 6, and 7. In addition to sky position,
+Fig. 5 shows the portion of pulsars in our catalog which
+are monitored by the International Pulsar Timing Array
+(IPTA) or are millisecond pulsars (MSPs). The pulsars
+are all within 5 kpc of Earth (see Fig. 5). Furthermore,
+all but two of the pulsars are in the galactic disk, Fig.
+7. This distribution is consistent with the assumptions
+of the radial gradient expansion we use to model galactic
+acceleration (Eq. 5).
+.
+[1] A.-C. Eilers, D. W. Hogg, H.-W. Rix, and M. K. Ness,
+The Circular Velocity Curve of the Milky Way from 5 to
+25 kpc, Astrophys. J. 871, 120 (2019), arXiv:1810.09466
+[astro-ph.GA].
+[2] M. Benito, F. Iocco, and A. Cuoco, Uncertainties in the
+Galactic Dark Matter distribution: An update, Physics
+of the Dark Universe 32, 100826 (2021), arXiv:2009.13523
+[astro-ph.GA].
+[3] E. Pouliasis, P. Di Matteo, and M. Haywood, A Milky
+Way with a massive, centrally concentrated thick disc:
+new Galactic mass models for orbit computations, A&A
+598, A66 (2017), arXiv:1611.07979 [astro-ph.GA].
+[4] K. Kuijken and G. Gilmore, The mass distribution in
+the galactic disc -II. Determination of the surface mass
+density of the galactic disc near the Sun., MNRAS 239,
+605 (1989).
+[5] J. Holmberg and C. Flynn, The local density of mat-
+ter mapped by Hipparcos, MNRAS 313, 209 (2000),
+arXiv:astro-ph/9812404 [astro-ph].
+[6] J. Bovy and S. Tremaine, On the Local Dark Matter
+Density, Astrophys. J. 756, 89 (2012), arXiv:1205.4033
+[astro-ph.GA].
+[7] A. Widmark, Measuring the local matter density us-
+ing Gaia DR2, A&A 623, A30 (2019), arXiv:1811.07911
+[astro-ph.GA].
+[8] C. F. McKee, A. Parravano, and D. J. Hollenbach, Stars,
+Gas, and Dark Matter in the Solar Neighborhood, Astro-
+phys. J. 814, 13 (2015), arXiv:1509.05334 [astro-ph.GA].
+[9] M. Bennett and J. Bovy, Vertical waves in the solar
+neighbourhood in Gaia DR2, MNRAS 482, 1417 (2019),
+arXiv:1809.03507 [astro-ph.GA].
+[10] T. Antoja, A. Helmi, M. Romero-G´ omez, D. Katz,
+C. Babusiaux, R. Drimmel, D. W. Evans, F. Figueras,
+E. Poggio, C. Reyl´ e, A. C. Robin, G. Seabroke,
+and C. Soubiran, A dynamically young and perturbed
+Milky Way disk, Nature (London) 561, 360 (2018),
+arXiv:1804.10196 [astro-ph.GA].
+[11] A. P. Naik, J. An, C. Burrage, and N. W. Evans, Charting
+=== PAGE 7 ===
+7
+galactic accelerations - II. How to ‘learn’ accelerations
+in the solar neighbourhood, MNRAS 511, 1609 (2022),
+arXiv:2112.07657 [astro-ph.GA].
+[12] T. Haines, E. D’Onghia, B. Famaey, C. Laporte, and
+L. Hernquist, Implications of a Time-varying Galactic
+Potential for Determinations of the Dynamical Surface
+Density, ApJL 879, L15 (2019), arXiv:1903.00607 [astro-
+ph.GA].
+[13] C. Quercellini, L. Amendola, and A. Balbi, Mapping the
+galactic gravitational potential with peculiar accelera-
+tion, MNRAS 391, 1308 (2008), arXiv:0807.3237 [astro-
+ph].
+[14] H. Silverwood and R. Easther, Stellar accelerations and
+the galactic gravitational field, PASA 36, e038 (2019),
+arXiv:1812.07581 [astro-ph.GA].
+[15] S. Chakrabarti, J. Wright, P. Chang, A. Quillen, P. Craig,
+J. Territo, E. D’Onghia, K. V. Johnston, R. J. De Rosa,
+D. Huber, K. L. Rhode, and E. Nielsen, Toward a Di-
+rect Measure of the Galactic Acceleration, ApJL902, L28
+(2020), arXiv:2007.15097 [astro-ph.GA].
+[16] A. Ravi, N. Langellier, D. F. Phillips, M. Buschmann,
+B. R. Safdi, and R. L. Walsworth, Probing Dark Matter
+Using Precision Measurements of Stellar Accelerations,
+Phys. Rev. Lett. 123, 091101 (2019), arXiv:1812.07578
+[astro-ph.GA].
+[17] A. D. Johnson, P. M. Meyers, P. T. Baker, N. J.
+Cornish, J. S. Hazboun, T. B. Littenberg, J. D. Ro-
+mano, S. R. Taylor, M. Vallisneri, S. J. Vigeland,
+K. D. Olum, X. Siemens, J. A. Ellis, R. van Haasteren,
+S. Hourihane, G. Agazie, A. Anumarlapudi, A. M.
+Archibald, Z. Arzoumanian, L. Blecha, A. Brazier, P. R.
+Brook, S. Burke-Spolaor, B. B´ ecsy, J. A. Casey-Clyde,
+M. Charisi, S. Chatterjee, K. Chatziioannou, T. Cohen,
+J. M. Cordes, F. Crawford, H. T. Cromartie, K. Crowter,
+M. E. DeCesar, P. B. Demorest, T. Dolch, B. Drach-
+ler, E. C. Ferrara, W. Fiore, E. Fonseca, G. E. Freed-
+man, N. Garver-Daniels, P. A. Gentile, J. Glaser, D. C.
+Good, K. G ¨ultekin, R. J. Jennings, M. L. Jones, A. R.
+Kaiser, D. L. Kaplan, L. Z. Kelley, M. Kerr, J. S.
+Key, N. Laal, M. T. Lam, W. G. Lamb, T. J. W.
+Lazio, N. Lewandowska, T. Liu, D. R. Lorimer, R. S.
+Lynch, C.-P. Ma, D. R. Madison, A. McEwen, J. W.
+McKee, M. A. McLaughlin, N. McMann, B. W. Mey-
+ers, C. M. F. Mingarelli, A. Mitridate, C. Ng, D. J.
+Nice, S. K. Ocker, T. T. Pennucci, B. B. P. Perera,
+N. S. Pol, H. A. Radovan, S. M. Ransom, P. S. Ray,
+S. C. Sardesai, C. Schmiedekamp, A. Schmiedekamp,
+K. Schmitz, B. J. Shapiro-Albert, J. Simon, M. S. Siwek,
+I. H. Stairs, D. R. Stinebring, K. Stovall, A. Susobhanan,
+J. K. Swiggum, J. E. Turner, C. Unal, H. M. Wahl,
+C. A. Witt, and O. Young, The NANOGrav 15-year
+Gravitational-Wave Background Analysis Pipeline, arXiv
+e-prints , arXiv:2306.16223 (2023), arXiv:2306.16223
+[astro-ph.HE].
+[18] M. Buschmann, B. R. Safdi, and K. Schutz, Galactic
+Potential and Dark Matter Density from Angular Stel-
+lar Accelerations, Phys. Rev. Lett. 127, 241104 (2021),
+arXiv:2103.05000 [astro-ph.GA].
+[19] Gaia Collaboration, A. G. A. Brown, A. Vallenari,
+T. Prusti, J. H. J. de Bruijne, C. Babusiaux, M. Bier-
+mann, O. L. Creevey, D. W. Evans, L. Eyer, A. Hutton,
+F. Jansen, C. Jordi, S. A. Klioner, U. Lammers, L. Lin-
+degren, X. Luri, F. Mignard, C. Panem, D. Pourbaix,
+S. Randich, P. Sartoretti, C. Soubiran, N. A. Walton,
+F. Arenou, C. A. L. Bailer-Jones, U. Bastian, M. Crop-
+per, R. Drimmel, D. Katz, M. G. Lattanzi, F. van
+Leeuwen, J. Bakker, C. Cacciari, J. Casta˜ neda, F. De An-
+geli, C. Ducourant, C. Fabricius, M. Fouesneau, Y. Fr´ e-
+mat, R. Guerra, et al., Gaia Early Data Release 3. Sum-
+mary of the contents and survey properties (Corrigen-
+dum), A&A 650, C3 (2021).
+[20] J. A. Dror, H. Ramani, T. Trickle, and K. M. Zurek,
+Pulsar timing probes of primordial black holes and sub-
+halos, Phys. Rev. D 100, 023003 (2019), arXiv:1901.04490
+[astro-ph.CO].
+[21] H. Ramani, T. Trickle, and K. M. Zurek, Observability
+of dark matter substructure with pulsar timing correla-
+tions, Journal of Cosmology and Astroparticle Physics
+2020 (12), 033, arXiv:2005.03030 [astro-ph.CO].
+[22] K. Van Tilburg, A.-M. Taki, and N. Weiner, Halometry
+from astrometry, Journal of Cosmology and Astroparticle
+Physics 2018 (7), 041, arXiv:1804.01991 [astro-ph.CO].
+[23] S. Chakrabarti, D. J. Stevens, J. Wright, R. R. Rafikov,
+P. Chang, T. Beatty, and D. Huber, Eclipse Timing
+the Milky Way’s Gravitational Potential, ApJL 928, L17
+(2022), arXiv:2112.08231 [astro-ph.GA].
+[24] M. V. Sazhin, Opportunities for detecting ultralong grav-
+itational waves, Soviet Astronomy 22, 36 (1978).
+[25] S. Detweiler, Pulsar timing measurements and the search
+for gravitational waves, Astrophys. J. 234, 1100 (1979).
+[26] R. W. Hellings and G. S. Downs, Upper limits on the
+isotropic gravitational radiation background from pulsar
+timing analysis., ApJL 265, L39 (1983).
+[27] C. M. F. Mingarelli and J. A. Casey-Clyde, Seeing the
+gravitational wave universe, Science 378, 592 (2022),
+arXiv:2211.05148 [gr-qc].
+[28] G. Agazie, A. Anumarlapudi, A. M. Archibald, Z. Ar-
+zoumanian, P. T. Baker, B. B´ ecsy, L. Blecha, A. Brazier,
+P. R. Brook, S. Burke-Spolaor, R. Burnette, R. Case,
+M. Charisi, S. Chatterjee, K. Chatziioannou, B. D.
+Cheeseboro, S. Chen, T. Cohen, J. M. Cordes, N. J.
+Cornish, F. Crawford, H. T. Cromartie, K. Crowter,
+C. J. Cutler, M. E. Decesar, D. Degan, P. B. Demorest,
+H. Deng, T. Dolch, B. Drachler, J. A. Ellis, E. C. Fer-
+rara, W. Fiore, E. Fonseca, G. E. Freedman, N. Garver-
+Daniels, P. A. Gentile, K. A. Gersbach, J. Glaser, D. C.
+Good, K. G¨ultekin, J. S. Hazboun, S. Hourihane, K. Islo,
+R. J. Jennings, A. D. Johnson, M. L. Jones, A. R. Kaiser,
+D. L. Kaplan, L. Z. Kelley, M. Kerr, J. S. Key, T. C.
+Klein, N. Laal, M. T. Lam, W. G. Lamb, T. J. W. Lazio,
+N. Lewandowska, T. B. Littenberg, T. Liu, A. Lommen,
+D. R. Lorimer, J. Luo, R. S. Lynch, C.-P. Ma, D. R.
+Madison, M. A. Mattson, A. McEwen, J. W. McKee,
+M. A. McLaughlin, N. McMann, B. W. Meyers, P. M.
+Meyers, C. M. F. Mingarelli, A. Mitridate, P. Natara-
+jan, C. Ng, D. J. Nice, S. K. Ocker, K. D. Olum, T. T.
+Pennucci, B. B. P. Perera, P. Petrov, N. S. Pol, H. A.
+Radovan, S. M. Ransom, P. S. Ray, J. D. Romano,
+S. C. Sardesai, A. Schmiedekamp, C. Schmiedekamp,
+K. Schmitz, L. Schult, B. J. Shapiro-Albert, X. Siemens,
+J. Simon, M. S. Siwek, I. H. Stairs, D. R. Stinebring,
+K. Stovall, J. P. Sun, A. Susobhanan, J. K. Swiggum,
+J. Taylor, S. R. Taylor, J. E. Turner, C. Unal, M. Val-
+lisneri, R. van Haasteren, S. J. Vigeland, H. M. Wahl,
+Q. Wang, C. A. Witt, O. Young, and Nanograv Collab-
+oration, The NANOGrav 15 yr Data Set: Evidence for
+a Gravitational-wave Background, ApJL 951, L8 (2023),
+arXiv:2306.16213 [astro-ph.HE].
+=== PAGE 8 ===
+8
+[29] K. Lazaridis, N. Wex, A. Jessner, M. Kramer, B. W.
+Stappers, G. H. Janssen, G. Desvignes, M. B. Purver,
+I. Cognard, G. Theureau, A. G. Lyne, C. A. Jor-
+dan, and J. A. Zensus, Generic tests of the existence
+of the gravitational dipole radiation and the variation
+of the gravitational constant, MNRAS 400, 805 (2009),
+arXiv:0908.0285 [astro-ph.GA].
+[30] Z. Hu, X. Miao, and L. Shao, Tests of Classical Grav-
+ity with Radio Pulsars, arXiv e-prints , arXiv:2303.17185
+(2023), arXiv:2303.17185 [astro-ph.HE].
+[31] J. Zhao, P. C. C. Freire, M. Kramer, L. Shao, and N. Wex,
+Closing a spontaneous-scalarization window with binary
+pulsars, Classical and Quantum Gravity 39, 11LT01
+(2022), arXiv:2201.03771 [astro-ph.HE].
+[32] M. Kramer, I. H. Stairs, R. N. Manchester, N. Wex,
+A. T. Deller, W. A. Coles, M. Ali, M. Burgay, F. Camilo,
+I. Cognard, T. Damour, G. Desvignes, R. D. Ferdman,
+P. C. C. Freire, S. Grondin, L. Guillemot, G. B. Hobbs,
+G. Janssen, R. Karuppusamy, D. R. Lorimer, A. G. Lyne,
+J. W. McKee, M. McLaughlin, L. E. M ¨unch, B. B. P.
+Perera, N. Pol, A. Possenti, J. Sarkissian, B. W. Stap-
+pers, and G. Theureau, Strong-Field Gravity Tests with
+the Double Pulsar, Physical Review X 11, 041050 (2021),
+arXiv:2112.06795 [astro-ph.HE].
+[33] D. R. Lorimer, Binary and Millisecond Pulsars, Liv-
+ing Reviews in Relativity 8, 7 (2005), arXiv:astro-
+ph/0511258 [astro-ph].
+[34] I. S. Shklovskii, Possible Causes of the Secular Increase
+in Pulsar Periods., Soviet Astronomy 13, 562 (1970).
+[35] J. P. W. Verbiest, M. Bailes, W. van Straten, G. B.
+Hobbs, R. T. Edwards, R. N. Manchester, N. D. R. Bhat,
+J. M. Sarkissian, B. A. Jacoby, and S. R. Kulkarni, Pre-
+cision Timing of PSR J0437-4715: An Accurate Pulsar
+Distance, a High Pulsar Mass, and a Limit on the Vari-
+ation of Newton’s Gravitational Constant, Astrophys. J.
+679, 675 (2008), arXiv:0801.2589 [astro-ph].
+[36] H. Ding, A. T. Deller, B. W. Stappers, T. J. W. Lazio,
+D. Kaplan, S. Chatterjee, W. Brisken, J. Cordes, P. C. C.
+Freire, E. Fonseca, I. Stairs, L. Guillemot, A. Lyne,
+I. Cognard, D. J. Reardon, and G. Theureau, The
+MSPSRπ catalogue: VLBA astrometry of 18 millisec-
+ond pulsars, MNRAS 519, 4982 (2023), arXiv:2212.06351
+[astro-ph.HE].
+[37] W. DeRocco and J. A. Dror, Using Pulsar Pa-
+rameter Drifts to Detect Sub-Nanohertz Gravita-
+tional Waves, arXiv e-prints , arXiv:2212.09751 (2022),
+arXiv:2212.09751 [astro-ph.HE].
+[38] W. DeRocco and J. A. Dror, Searching For Stochas-
+tic Gravitational Waves Below a Nanohertz, arXiv
+e-prints , arXiv:2304.13042 (2023), arXiv:2304.13042
+[astro-ph.HE].
+[39] D. F. Phillips, A. Ravi, R. Ebadi, and R. L. Walsworth,
+Milky Way Accelerometry via Millisecond Pulsar Timing,
+Phys. Rev. Lett. 126, 141103 (2021), arXiv:2008.13052
+[astro-ph.GA].
+[40] S. Chakrabarti, P. Chang, M. T. Lam, S. J. Vigeland,
+and A. C. Quillen, A Measurement of the Galactic Plane
+Mass Density from Binary Pulsar Accelerations, ApJL
+907, L26 (2021), arXiv:2010.04018 [astro-ph.GA].
+[41] K. Heflin and R. Lieu, Galactic orbital effects on pul-
+sar timing, MNRAS 504, 166 (2021), arXiv:2103.15314
+[astro-ph.GA].
+[42] See Supplemental Material at http://link.aps.org/
+supplemental/10.1103/PhysRevD.109.123015 for a .csv
+file with more complete data for each pulsar system.
+[43] J. F. Bell and M. Bailes, New Method for Obtaining Bi-
+nary Pulsar Distances and Its Implications for Tests of
+General Relativity, ApJL 456, L33 (1996), arXiv:astro-
+ph/9510060 [astro-ph].
+[44] J. M. Weisberg and Y. Huang, Relativistic Measurements
+from Timing the Binary Pulsar PSR B1913+16, Astro-
+phys. J. 829, 55 (2016), arXiv:1606.02744 [astro-ph.HE].
+[45] I. C. Ni¸ tu, M. J. Keith, B. W. Stappers, A. G. Lyne,
+and M. B. Mickaliger, A search for planetary companions
+around 800 pulsars from the Jodrell Bank pulsar timing
+programme, MNRAS 512, 2446 (2022), arXiv:2203.01136
+[astro-ph.EP].
+[46] R. G. Martin, M. Livio, and D. Palaniswamy, Why
+are Pulsar Planets Rare?, ApJ 832, 122 (2016),
+arXiv:1609.06409 [astro-ph.EP].
+[47] M. L. Jones, D. L. Kaplan, M. A. McLaughlin,
+and D. R. Lorimer, Constraints on Undetected Long-
+Period Binaries in the Known Pulsar Population, arXiv
+e-prints , arXiv:2305.03561 (2023), arXiv:2305.03561
+[astro-ph.HE].
+[48] E. van der Wateren, C. G. Bassa, G. H. Janssen,
+I. V. Yanes-Rizo, J. Casares, G. Nelemans, B. W.
+Stappers, and C. M. Tan, PSR J0210+5845; An ul-
+tra wide binary pulsar with a B6V main-sequence star
+companion, arXiv e-prints , arXiv:2312.01892 (2023),
+arXiv:2312.01892 [astro-ph.HE].
+[49] J. M. Berryman, S. Gardner, and M. Zakeri, How
+Macroscopic Limits on Neutron Star Baryon Loss
+Yield Microscopic Limits on Non-Standard-Model
+Baryon Decay, arXiv e-prints , arXiv:2305.13377 (2023),
+arXiv:2305.13377 [hep-ph].
+[50] J. M. Berryman, S. Gardner, and M. Zakeri, Neutron
+Stars with Baryon Number Violation, Probing Dark Sec-
+tors, Symmetry 14, 518 (2022), arXiv:2201.02637 [hep-
+ph].
+[51] I. I. Shapiro, Fourth Test of General Relativity, Phys.
+Rev. Lett. 13, 789 (1964).
+[52] EPTA Collaboration, J. Antoniadis, S. Babak, A. S.
+Bak Nielsen, C. G. Bassa, A. Berthereau, M. Bonetti,
+E. Bortolas, P. R. Brook, M. Burgay, R. N. Caballero,
+A. Chalumeau, D. J. Champion, S. Chanlaridis, S. Chen,
+I. Cognard, G. Desvignes, M. Falxa, R. D. Ferdman,
+A. Franchini, J. R. Gair, B. Goncharov, E. Graikou, J. M.
+Grießmeier, L. Guillemot, Y. J. Guo, H. Hu, F. Iraci,
+D. Izquierdo-Villalba, J. Jang, J. Jawor, G. H. Janssen,
+A. Jessner, R. Karuppusamy, E. F. Keane, M. J. Keith,
+M. Kramer, M. A. Krishnakumar, K. Lackeos, K. J.
+Lee, K. Liu, Y. Liu, A. G. Lyne, J. W. McKee, R. A.
+Main, M. B. Mickaliger, I. C. Ni¸ tu, A. Parthasarathy,
+B. B. P. Perera, D. Perrodin, A. Petiteau, N. K. Porayko,
+A. Possenti, H. Quelquejay Leclere, A. Samajdar, S. A.
+Sanidas, A. Sesana, G. Shaifullah, L. Speri, R. Spiewak,
+B. W. Stappers, S. C. Susarla, G. Theureau, C. Tiburzi,
+E. van der Wateren, A. Vecchio, V. Venkatraman Krish-
+nan, J. P. W. Verbiest, J. Wang, L. Wang, and Z. Wu,
+The second data release from the European Pulsar Tim-
+ing Array. I. The dataset and timing analysis, A&A 678,
+A48 (2023), arXiv:2306.16224 [astro-ph.HE].
+[53] R. N. Manchester, G. B. Hobbs, A. Teoh, and M. Hobbs,
+The Australia Telescope National Facility Pulsar Cat-
+alogue, AJ 129, 1993 (2005), arXiv:astro-ph/0412641
+[astro-ph].
+[54] A. Moran, C. M. F. Mingarelli, M. Bedell, D. Good,
+=== PAGE 9 ===
+9
+and D. N. Spergel, Improving Distances to Binary Mil-
+lisecond Pulsars with Gaia, Astrophys. J. 954, 89 (2023),
+arXiv:2210.10816 [astro-ph.IM].
+[55] C. A. L. Bailer-Jones, J. Rybizki, M. Fouesneau, M. Dem-
+leitner, and R. Andrae, Estimating Distances from Par-
+allaxes. V. Geometric and Photogeometric Distances to
+1.47 Billion Stars in Gaia Early Data Release 3, aj 161,
+147 (2021), arXiv:2012.05220 [astro-ph.SR].
+[56] L. A. Rawley, J. H. Taylor, and M. M. Davis, Pe-
+riod derivative and orbital eccentricity of binary pulsar
+1953+29, Nature (London) 319, 383 (1986).
+[57] I. Donlon, Thomas, S. Chakrabarti, L. M. Widrow,
+M. T. Lam, P. Chang, and A. C. Quillen, Galac-
+tic Structure From Binary Pulsar Accelerations: Be-
+yond Smooth Models, arXiv e-prints , arXiv:2401.15808
+(2024), arXiv:2401.15808 [astro-ph.GA].
+[58] R. Kipper, P. Tenjes, E. Tempel, and R. de Propris, Non-
+equilibrium in the solar neighbourhood using dynamical
+modelling with Gaia DR2, MNRAS 506, 5559 (2021),
+arXiv:2106.07076 [astro-ph.GA].
+[59] M. Creze, E. Chereul, O. Bienayme, and C. Pichon,
+The distribution of nearby stars in phase space mapped
+by Hipparcos. I. The potential well and local dynami-
+cal mass, A&A 329, 920 (1998), arXiv:astro-ph/9709022
+[astro-ph].
+[60] R. Kipper, E. Tempel, and P. Tenjes, A method to cal-
+culate gravitational accelerations within discrete local-
+ized regions in the Milky Way, MNRAS482, 1724 (2019),
+arXiv:1809.06616 [astro-ph.GA].
+[61] K. Schutz, T. Lin, B. R. Safdi, and C.-L. Wu, Con-
+straining a Thin Dark Matter Disk with G a i a, Phys.
+Rev. Lett. 121, 081101 (2018), arXiv:1711.03103 [astro-
+ph.GA].
+[62] S. M. Ransom, I. H. Stairs, A. M. Archibald, J. W. T.
+Hessels, D. L. Kaplan, M. H. van Kerkwijk, J. Boyles,
+A. T. Deller, S. Chatterjee, A. Schechtman-Rook,
+A. Berndsen, R. S. Lynch, D. R. Lorimer, C. Karako-
+Argaman, V. M. Kaspi, V. I. Kondratiev, M. A.
+McLaughlin, J. van Leeuwen, R. Rosen, M. S. E. Roberts,
+and K. Stovall, A millisecond pulsar in a stellar triple sys-
+tem, Nature (London) 505, 520 (2014), arXiv:1401.0535
+[astro-ph.SR].
+[63] T. Damour and J. H. Taylor, Strong-field tests of rela-
+tivistic gravity and binary pulsars, Phys. Rev. D 45, 1840
+(1992).
+[64] R. J. Jennings, D. L. Kaplan, S. Chatterjee, J. M. Cordes,
+and A. T. Deller, Binary Pulsar Distances and Velocities
+from Gaia Data Release 2, Astrophys. J. 864, 26 (2018),
+arXiv:1806.06076 [astro-ph.SR].
+[65] J. C. A. Miller-Jones, A. T. Deller, R. M. Shannon,
+R. Dodson, J. Mold´ on, M. Rib´ o, G. Dubus, S. Johnston,
+J. M. Paredes, S. M. Ransom, and J. A. Tomsick, The ge-
+ometric distance and binary orbit of PSR B1259-63, MN-
+RAS 479, 4849 (2018), arXiv:1804.08402 [astro-ph.HE].
+[66] H. Ding, A. T. Deller, B. W. Stappers, T. J. W. Lazio,
+D. Kaplan, S. Chatterjee, W. Brisken, J. Cordes, P. C. C.
+Freire, E. Fonseca, I. Stairs, L. Guillemot, A. Lyne,
+I. Cognard, D. J. Reardon, and G. Theureau, The
+MSPSRπ catalogue: VLBA astrometry of 18 millisec-
+ond pulsars, MNRAS 519, 4982 (2023), arXiv:2212.06351
+[astro-ph.HE].
+[67] A. T. Deller, J. M. Weisberg, D. J. Nice, and
+S. Chatterjee, A VLBI Distance and Transverse Veloc-
+ity for PSR B1913+16, Astrophys. J. 862, 139 (2018),
+arXiv:1806.10265 [astro-ph.SR].
+[68] B. B. P. Perera, M. E. DeCesar, P. B. Demorest, M. Kerr,
+L. Lentati, D. J. Nice, S. Os lowski, S. M. Ransom, M. J.
+Keith, Z. Arzoumanian, M. Bailes, P. T. Baker, C. G.
+Bassa, N. D. R. Bhat, A. Brazier, M. Burgay, S. Burke-
+Spolaor, R. N. Caballero, D. J. Champion, S. Chatter-
+jee, S. Chen, I. Cognard, J. M. Cordes, K. Crowter,
+S. Dai, G. Desvignes, T. Dolch, R. D. Ferdman, E. C.
+Ferrara, and E. Fonseca, The International Pulsar Tim-
+ing Array: second data release, MNRAS 490, 4666 (2019),
+arXiv:1909.04534 [astro-ph.HE].
+[69] M. Kramer, I. H. Stairs, R. N. Manchester, N. Wex,
+A. T. Deller, W. A. Coles, M. Ali, M. Burgay, F. Camilo,
+I. Cognard, T. Damour, G. Desvignes, R. D. Ferdman,
+P. C. C. Freire, S. Grondin, L. Guillemot, G. B. Hobbs,
+G. Janssen, R. Karuppusamy, D. R. Lorimer, A. G. Lyne,
+J. W. McKee, M. McLaughlin, L. E. M ¨unch, B. B. P.
+Perera, N. Pol, A. Possenti, J. Sarkissian, B. W. Stap-
+pers, and G. Theureau, Strong-Field Gravity Tests with
+the Double Pulsar, Physical Review X 11, 041050 (2021),
+arXiv:2112.06795 [astro-ph.HE].
+[70] E. Fonseca, H. T. Cromartie, T. T. Pennucci, P. S. Ray,
+A. Y. Kirichenko, S. M. Ransom, P. B. Demorest, I. H.
+Stairs, Z. Arzoumanian, L. Guillemot, A. Parthasarathy,
+M. Kerr, I. Cognard, P. T. Baker, H. Blumer, P. R.
+Brook, M. DeCesar, T. Dolch, F. A. Dong, E. C. Ferrara,
+W. Fiore, N. Garver-Daniels, D. C. Good, R. Jennings,
+M. L. Jones, V. M. Kaspi, M. T. Lam, D. R. Lorimer,
+J. Luo, A. McEwen, J. W. McKee, M. A. McLaugh-
+lin, N. McMann, B. W. Meyers, A. Naidu, C. Ng, D. J.
+Nice, N. Pol, H. A. Radovan, B. Shapiro-Albert, C. M.
+Tan, S. P. Tendulkar, J. K. Swiggum, H. M. Wahl,
+and W. W. Zhu, Refined Mass and Geometric Measure-
+ments of the High-mass PSR J0740+6620, ApJL915, L12
+(2021), arXiv:2104.00880 [astro-ph.HE].
+[71] D. J. Reardon, G. Hobbs, W. Coles, Y. Levin, M. J.
+Keith, M. Bailes, N. D. R. Bhat, S. Burke-Spolaor, S. Dai,
+M. Kerr, P. D. Lasky, R. N. Manchester, S. Os lowski,
+V. Ravi, R. M. Shannon, W. van Straten, L. Toomey,
+J. Wang, L. Wen, X. P. You, and X. J. Zhu, Timing anal-
+ysis for 20 millisecond pulsars in the Parkes Pulsar Tim-
+ing Array, MNRAS 455, 1751 (2016), arXiv:1510.04434
+[astro-ph.HE].
+[72] D. J. Reardon, R. M. Shannon, A. D. Cameron, B. Gon-
+charov, G. B. Hobbs, H. Middleton, M. Shamoham-
+madi, N. Thyagarajan, M. Bailes, N. D. R. Bhat, S. Dai,
+M. Kerr, R. N. Manchester, C. J. Russell, R. Spiewak,
+J. B. Wang, and X. J. Zhu, The Parkes pulsar timing
+array second data release: timing analysis, MNRAS 507,
+2137 (2021), arXiv:2107.04609 [astro-ph.HE].
+[73] Z. Arzoumanian, A. Brazier, S. Burke-Spolaor, S. Cham-
+berlin, S. Chatterjee, B. Christy, J. M. Cordes, N. J. Cor-
+nish, F. Crawford, H. Thankful Cromartie, K. Crowter,
+M. E. DeCesar, P. B. Demorest, T. Dolch, J. A. Ellis,
+R. D. Ferdman, E. C. Ferrara, E. Fonseca, N. Garver-
+Daniels, P. A. Gentile, D. Halmrast, E. A. Huerta, F. A.
+Jenet, and NANOGrav Collaboration, The NANOGrav
+11-year Data Set: High-precision Timing of 45 Mil-
+lisecond Pulsars, ApJS 235, 37 (2018), arXiv:1801.01837
+[astro-ph.HE].
+[74] M. Geyer, V. Venkatraman Krishnan, P. C. C. Freire,
+M. Kramer, J. Antoniadis, M. Bailes, M. C. i.
+Bernadich, S. Buchner, A. D. Cameron, D. J. Champion,
+A. Karastergiou, M. J. Keith, M. E. Lower, S. Os lowski,
+=== PAGE 10 ===
+10
+A. Possenti, A. Parthasarathy, D. J. Reardon, M. Sery-
+lak, R. M. Shannon, R. Spiewak, W. van Straten, and
+J. P. W. Verbiest, Mass measurements and 3D orbital
+geometry of PSR J1933-6211, A & A 674, A169 (2023),
+arXiv:2304.09060 [astro-ph.HE].
+[75] G. Agazie, M. F. Alam, A. Anumarlapudi, A. M.
+Archibald, Z. Arzoumanian, P. T. Baker, L. Blecha,
+V. Bonidie, A. Brazier, P. R. Brook, S. Burke-Spolaor,
+B. B´ ecsy, C. Chapman, M. Charisi, S. Chatterjee, T. Co-
+hen, J. M. Cordes, N. J. Cornish, F. Crawford, H. T.
+Cromartie, K. Crowter, M. E. Decesar, P. B. Demorest,
+T. Dolch, B. Drachler, E. C. Ferrara, W. Fiore, E. Fon-
+seca, G. E. Freedman, N. Garver-Daniels, P. A. Gen-
+tile, J. Glaser, D. C. Good, K. G ¨ultekin, J. S. Hazboun,
+R. J. Jennings, C. Jessup, A. D. Johnson, M. L. Jones,
+A. R. Kaiser, D. L. Kaplan, L. Z. Kelley, M. Kerr, J. S.
+Key, A. Kuske, N. Laal, M. T. Lam, W. G. Lamb,
+T. J. W. Lazio, N. Lewandowska, Y. Lin, T. Liu, D. R.
+Lorimer, J. Luo, R. S. Lynch, C.-P. Ma, D. R. Madi-
+son, K. Maraccini, A. McEwen, J. W. McKee, M. A.
+McLaughlin, N. McMann, B. W. Meyers, C. M. F. Min-
+garelli, A. Mitridate, C. Ng, D. J. Nice, S. K. Ocker,
+K. D. Olum, E. Panciu, T. T. Pennucci, B. B. P. Per-
+era, N. S. Pol, H. A. Radovan, S. M. Ransom, P. S. Ray,
+J. D. Romano, L. Salo, S. C. Sardesai, C. Schmiedekamp,
+A. Schmiedekamp, K. Schmitz, B. J. Shapiro-Albert,
+X. Siemens, J. Simon, M. S. Siwek, I. H. Stairs, D. R.
+Stinebring, K. Stovall, A. Susobhanan, J. K. Swiggum,
+S. R. Taylor, J. E. Turner, C. Unal, M. Vallisneri, S. J.
+Vigeland, H. M. Wahl, Q. Wang, C. A. Witt, O. Young,
+and Nanograv Collaboration, The NANOGrav 15 yr Data
+Set: Observations and Timing of 68 Millisecond Pulsars,
+ApJL 951, L9 (2023), arXiv:2306.16217 [astro-ph.HE].
+[76] Y. J. Guo, P. C. C. Freire, L. Guillemot, M. Kramer,
+W. W. Zhu, N. Wex, J. W. McKee, A. Deller, H. Ding,
+D. L. Kaplan, B. Stappers, I. Cognard, X. Miao,
+L. Haase, M. Keith, S. M. Ransom, and G. Theureau,
+PSR J2222 −0137. I. Improved physical parameters for
+the system, A&A 654, A16 (2021), arXiv:2107.09474
+[astro-ph.HE].
+[77] K. Stovall, P. C. C. Freire, J. Antoniadis, M. Bagchi,
+J. S. Deneva, N. Garver-Daniels, J. G. Martinez, M. A.
+McLaughlin, Z. Arzoumanian, H. Blumer, P. R. Brook,
+H. T. Cromartie, P. B. Demorest, M. E. DeCesar,
+T. Dolch, J. A. Ellis, R. D. Ferdman, E. C. Ferrara,
+E. Fonseca, P. A. Gentile, M. L. Jones, M. T. Lam, D. R.
+Lorimer, R. S. Lynch, C. Ng, D. J. Nice, T. T. Pennucci,
+S. M. Ransom, R. Spiewak, I. H. Stairs, J. K. Swiggum,
+S. J. Vigeland, and W. W. Zhu, PSR J2234+0611: A
+New Laboratory for Stellar Evolution, Astrophys. J. 870,
+74 (2019), arXiv:1809.05064 [astro-ph.HE].
+[78] R. W. Romani and M. S. Shaw, The Orbit and Compan-
+ion of Probable γ-Ray Pulsar J2339-0533, ApJL 743, L26
+(2011), arXiv:1111.3074 [astro-ph.HE].
+=== PAGE 11 ===
+11
+TABLE III. Data for each pulsar: the galactocentric coordinates x, y, z, observed binary period Pb and its first time derivative˙P Obsb , predicted binary period derivative ˙P Kinb from kinematic effects, our inferred line-of-sight acceleration aGal, and the
+reference used for the distance measurement. A star ‘*’ next to log 10| ˙P Obsb | values indicates that ˙P Obsb is negative. A dagger ‘ †’
+next to a pulsar’s name indicates that aGal is calculated with the approximation ˙P GWb ≈ 0 due to missing mass measurements.
+Pulsar x [pc] y [pc] z [pc] Pb [104 s] log 10 ˙P Obsb  ˙P Kinb [10−14] aGal [10−10m s−2] Ref.
+B1259-63 6661 .5 −2150.5 −27.9 10 700 .00 −7.85 ( −8.15) 3340 ± 450 391 ± 196 [65]
+B1534+12 7532 .5 212 .1 721 .6 3 .64 −12.9 * (−15.5 ) 5.33 ± 0.37 0 .106 ± 0.313 [66]
+B1913+16 5486 .2 3137 .1 165 .9 2 .79 −11.6* (−15.0 ) 0 .0145 ± 0.0086 −4.74 ± 0.15 [67]
+J0348+0432 9403.9 −74.6 −933.8 0 .89 −12.6 * (−13.3 ) 0.0984 ± 0.060 −5.4 ± 18.2 [54]
+J0437-4715 8155.4 −111.16 −83.4 49 .60 −11.4 ( −14.2 ) 373.2 ± 2.6 −0.122 ± 0.164 [54]
+J0613-0200 9067 .1 −554.5 −156.3 10 .40 −13.7 ( −14.1 ) 3 .10 ± 0.14 −0.141 ± 0.532 [68]
+J0737-3039A/B 8429.1 −665.3 −36.1 0 .88 −11.9 * (−13.8 ) 0.0302 ± 0.0095 −1.54 ± 11.3 [69]
+J0740+6620 8984 .1 504 .0 591 .0 41 .20 −11.9 ( −12.7 ) 122 ± 17 0 .14 ± 1.91 [70]
+J0751+1807 9325 .5 −504.7 527 .6 2 .27 −13.5 * (−14.6 ) 1 .45 ± 0.37 −0.80 ± 2.90 [68]
+J1012+5307 8622.6 179.4 677.4 5 .22 −13.2 ( −14.0 ) 7.06 ± 0.12 0.224 ± 0.685 [54]
+J1017-7156 7620 .6 −1270.9 −284.8 56 .30 −12.4 ( −12.7 ) 19 .6 ± 25.1 1 .09 ± 1.71 [71]
+J1022+1001 8450.4 −419.4 683.2 67 .40 −12.7 ( −13.2 ) 35.3 ± 2.29 −0.643 ± 0.320 [52]
+J1125-6014 7547 .9 −1385.6 42 .7 75 .60 −12.2 ( −13.0 ) 80 .8 ± 43.1 −0.43 ± 1.75 [71]
+J1455-3330† 7509.1 −343.2 310 .8 658 .15 −11.3 ( −11.7 ) 80 .7 ± 6.5 1 .72 ± 1.01 [52]
+J1600-3053 6838.9 −365.4 411.2 124 .00 −12.3 ( −13.0 ) 20.7 ± 0.62 0.708 ± 0.242 [52]
+J1603-7202 7749 .3 −352.4 −112.8 5 .45 −12.7 ( −13.4 ) 4 .2 ± 2.2 0 .815 ± 0.252 [71]
+J1614-2230 7479 .1 −83.0 257 .3 75 .10 −11.8 ( −12.9 ) 132 ± 10 0 .984 ± 0.653 [68]
+J1640+2224 7480 .8 556 .8 688 .1 1515 .00 −11.0 ( −11.7 ) 529 ± 118 0 .833 ± 0.448 [52]
+J1713+0747 7081.5 570.0 576.4 586 .00 −12.7 ( −13.0 ) 73.8 ± 2.3 −0.275 ± 0.052 [72]
+J1738+0333 6653.6 770.9 547.3 3 .07 −13.8 * (−14.5 ) 0.976 ± 0.079 0.062 ± 1.03 [66]
+J1741+1351 6799 .8 1027 .4 681 .2 5 .88 −11.9 ( −12.4 ) 3 .49 ± 0.77 67 .5 ± 18.8 [73]
+J1909-3744 7049 .0 −5.0 −364.3 13 .20 −12.3 ( −15.2 ) 50 .1 ± 0.4 0 .246 ± 0.101 [68]
+J1933-6211 7173 .3 −454.6 −556.6 111 .00 −20.4 ( −24.7 ) 46 .9 ± 15.7 −1.27 ± 0.425 [74]
+J2043+1711 7396 .6 1361 .5 −403.6 0 .53 −13.0 ( −13.9 ) 0 .311 ± 0.039 323 ± 194 [75]
+J2129-5721 7720 .0 −162.8 −393.8 57 .20 −11.8 ( −13.1 ) 14 .8 ± 9.9 7 .14 ± 0.70 [72]
+J2145-0750 7813 .8 340 .8 −395.5 59 .10 −12.9 ( −13.7 ) 15 .4 ± 0.52 −0.117 ± 0.105 [68]
+J2222-0137 8035.2 164.2 −172.5 21 .10 −12.6 ( −14.1 ) 27.9 ± 0.2 −0.294 ± 0.125 [76]
+J2234+0611 7920 .4 664 .3 −627.7 27 .60 −11.5 ( −11.6 ) 468 ± 20 −1.71 ± 2.72 [77]
+J2339-0533 8025 .1 657 .9 −1256.5 1 .67 −19.7 * (−21.7 ) 0 .722 ± 0.167 23 .2 ± 15.7 [78]
+−60◦
+−30◦
+0◦
++30◦
++60◦
+−120◦−60◦0◦+60◦+120◦
+Pulsars
+6.5 7.0 7.5 8.0 8.5 9.0 9.5
+Distance from Gal Center (kpc)
+0
+1
+2
+3
+4
+5Distance from Earth (kpc)
+Earth
+FIG. 5. Left: Locations of the 29 pulsars included in this data release (see Table III). IPTA and other MSPs are shown in blue,
+with star and circle markers respectively. Green squares are not MSPs, however they do have measured binary orbital period
+derivatives. Right: Distances to the 29 pulsars in this data release.
+=== PAGE 12 ===
+12
+5.5 6.0 6.5 7.0 7.5 8.0 8.5 9.0 9.5
+X (kpc)
+−2
+−1
+0
+1
+2
+3
+Y (kpc)
+5.5 6.0 6.5 7.0 7.5 8.0 8.5 9.0 9.5
+X (kpc)
+−2
+−1
+0
+1
+2
+3
+Y (kpc)
+−11
+−10
+−9
+−8
+log(acceleration (m/s2))
+FIG. 6. The acceleration data mapped as a function of position in galactocentric coordinates (see Table III), from a top-down
+view of the Milky Way. In both panels, the orange “X” is the Earth. The left panel shows the log of the absolute value of
+the accelerations as a function of position. Square points indicate negative accelerations, while circular ones are positive. The
+right panel shows the log of the acceleration data with relative uncertainty indicated by opacity; more faint points have higher
+values of uncertainty relative to calculated acceleration.
+6 7 8 9
+X (kpc)
+−1.0
+−0.5
+0.0
+0.5
+1.0
+Z (kpc)
+Thin Disk
+Thick Disk
+−11
+−10
+−9
+−8
+log(acceleration (m/s2))
+FIG. 7. Acceleration data mapped over an edge on view of the Milky Way in galactocentric coordinates (see Table III), where
+the orange X is the Earth. As in Fig. 6, more faded points represent acceleration values with higher relative uncertainties. All
+but two of the pulsars are within the galactic disk, and 11 of the 29 are in the thin disk.
+Parameter a′x a′z ρd pn ζ χ 2 eχ2
+Units 10 −10 ms2 kpc 10−10 ms2 kpc 10−2 M⊙pc3
+Full catalog 0 .39+0.15−0.15 −0.71+0.36−0.35 4.0+2.0−2.0 0.71+0.2−0.3 1.38+0.1−0.1 1491 38.55
+Modified catalog 0 .39+0.15−0.15 −0.70+0.36−0.35 4.1+2.0−2.0 0.71+0.2−0.3 1.37+0.1−0.1 1486 32.34
+TABLE IV. Best-fit model parameters, distribution shape parameters, and goodness of fit values for the full dataset, and
+the modified dataset as in Ref. [57]. The omission of the three pulsars did not improve our resolution on any of the model
+parameters, did not decrease the probability of noise in the dataset, and resulted in only a minor improvement in the goodness
+of fit values.

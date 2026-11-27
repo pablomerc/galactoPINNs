@@ -1,0 +1,124 @@
+/home/pablomer/venvs/galactopinns/lib/python3.12/site-packages/gala/potential/potential/builtin/special.py:257: GalaFutureWarning: The MilkyWayPotential2022 class will be deprecated soon. Instead, use: MilkyWayPotential(version="v2") to get what is currently the MilkyWayPotential2022 class. Or, to always use the latest Milky Way model in Gala, you can call the class with no arguments MilkyWayPotential() or specify MilkyWayPotential(version="latest")
+  warnings.warn(
+disk MN3ExponentialDiskPotential {'m': 47717000000.0, 'h_R': 2.6, 'h_z': 0.3}
+bulge HernquistPotential {'m': 5000000000.0, 'c': 1.0}
+nucleus HernquistPotential {'m': 1814200000.0, 'c': 0.0688867}
+halo NFWPotential {'m': 554270000000.0, 'r_s': 15.626, 'a': 1.0, 'b': 1.0, 'c': 1.0}
+Myr^-2 -> (km/s/kpc)^2 956077.6287794535  kpc/Myr^2 -> mm/s/yr 977.7922216807892  4piG per Msun/pc3 54046.920396517875
+{
+ "R0": 8.122,
+ "zs": 0.0,
+ "T": [
+  [
+   866.388,
+   -0.0,
+   -0.0
+  ],
+  [
+   -0.0,
+   -797.767,
+   -0.0
+  ],
+  [
+   -0.0,
+   -0.0,
+   -7132.601
+  ]
+ ],
+ "maxdiff_fd": 0.0007654433438801789,
+ "asym": 0.0,
+ "vc": 229.40403056852927,
+ "dvdR": -1.2147610514858798,
+ "A": 14.729766056925484,
+ "B": -13.515005005439605,
+ "Omega": 28.24477106236509,
+ "HT_pred": [
+  866.388,
+  -797.767,
+  -7132.601
+ ],
+ "rho": 0.13070087197389238,
+ "rho_from_trace": 0.13070087197499478,
+ "inverse_map": [
+  28.24477106236509,
+  14.729766107319616,
+  -13.515004955045473
+ ],
+ "hill_xx": 1664.1554860137087,
+ "fourAOm": 1664.1554803202257,
+ "inplane_const": 34.310647794696564,
+ "inplane_cos2l": 832.0777401601129,
+ "sun_centripetal_mmsyr": 6.626625917922959
+}
+{
+ "R0": 8.122,
+ "zs": 0.0208,
+ "T": [
+  [
+   866.174,
+   -0.0,
+   -51.909
+  ],
+  [
+   -0.0,
+   -797.7,
+   -0.0
+  ],
+  [
+   -51.909,
+   -0.0,
+   -7034.494
+  ]
+ ],
+ "maxdiff_fd": 0.0007090431736287428,
+ "asym": 0.0,
+ "vc": 229.39445038264498,
+ "dvdR": -1.2122040712654325,
+ "A": 14.727897799154324,
+ "B": -13.515693727888891,
+ "Omega": 28.243591527043215,
+ "HT_pred": [
+  866.174,
+  -797.7,
+  -7034.494
+ ],
+ "rho": 0.12888838315596937,
+ "rho_from_trace": 0.12888838315705645,
+ "inverse_map": [
+  28.243591527043215,
+  14.727897849559856,
+  -13.515693677483359
+ ],
+ "hill_xx": 1663.8749236599467,
+ "fourAOm": 1663.874917965414,
+ "inplane_const": 34.23699663623967,
+ "inplane_cos2l": 831.937458982707,
+ "sun_centripetal_mmsyr": 6.62607245787841
+}
+
+linear/exact a_z ratio at Sun column:
+  z=0.05  lin/exact =  1.026
+  z=0.10  lin/exact =  1.101
+  z=0.20  lin/exact =  1.348
+  z=0.30  lin/exact =  1.659
+  z=0.50  lin/exact =  2.317
+  z=1.00  lin/exact =  3.809
+  z=2.00  lin/exact =  6.173
+
+Ball averages, z_sun=0.0
+  R=0.25: <T> diag=(860.6,-796.0,-5452.1) Txz=-0.0 conv=2.79e-03 rho_ball=0.0997 A,B=(14.68,-13.53) | LOS-fit diag=(681,-973,-5095) A,B=(13.25,-17.94) | skymean f/R*3 vs tr<T>: -5387.45 -5387.45
+  R=0.5: <T> diag=(847.5,-792.0,-3862.2) Txz=-0.0 conv=1.80e-03 rho_ball=0.0704 A,B=(14.56,-13.58) | LOS-fit diag=(610,-1020,-3397) A,B=(12.76,-19.18) | skymean f/R*3 vs tr<T>: -3806.68 -3806.68
+  R=1.0: <T> diag=(812.8,-781.4,-2459.2) Txz=-0.0 conv=1.10e-03 rho_ball=0.0449 A,B=(14.26,-13.70) | LOS-fit diag=(612,-959,-2080) A,B=(12.68,-18.29) | skymean f/R*3 vs tr<T>: -2427.77 -2427.77
+  R=2.0: <T> diag=(729.2,-755.1,-1546.4) Txz=-0.0 conv=6.74e-04 rho_ball=0.0291 A,B=(13.50,-13.98) | LOS-fit diag=(578,-850,-1301) A,B=(12.24,-16.90) | skymean f/R*3 vs tr<T>: -1572.31 -1572.31
+
+Ball averages, z_sun=0.0208
+  R=0.25: <T> diag=(860.5,-796.0,-5426.3) Txz=-39.1 conv=2.90e-03 rho_ball=0.0992 A,B=(14.68,-13.53) | LOS-fit diag=(685,-968,-5079) A,B=(13.29,-17.83) | skymean f/R*3 vs tr<T>: -5361.82 -5361.82
+  R=0.5: <T> diag=(847.4,-792.0,-3856.5) Txz=-26.8 conv=1.88e-03 rho_ball=0.0703 A,B=(14.56,-13.58) | LOS-fit diag=(612,-1018,-3396) A,B=(12.77,-19.13) | skymean f/R*3 vs tr<T>: -3801.12 -3801.12
+  R=1.0: <T> diag=(812.7,-781.3,-2458.3) Txz=-16.0 conv=1.13e-03 rho_ball=0.0449 A,B=(14.26,-13.70) | LOS-fit diag=(612,-958,-2081) A,B=(12.68,-18.28) | skymean f/R*3 vs tr<T>: -2426.92 -2426.92
+  R=2.0: <T> diag=(729.2,-755.1,-1546.3) Txz=-8.9 conv=6.93e-04 rho_ball=0.0291 A,B=(13.50,-13.98) | LOS-fit diag=(578,-850,-1301) A,B=(12.24,-16.90) | skymean f/R*3 vs tr<T>: -1572.19 -1572.19
+
+Direct density quadrature (MC 400k pts, z_sun=0):
+  R=0.25: <rho>_uniform=0.0997 +- 0.0000  <rho>_(R2-r2)=0.1063
+  R=0.5: <rho>_uniform=0.0705 +- 0.0001  <rho>_(R2-r2)=0.0790
+  R=1.0: <rho>_uniform=0.0448 +- 0.0001  <rho>_(R2-r2)=0.0516
+  R=2.0: <rho>_uniform=0.0291 +- 0.0001  <rho>_(R2-r2)=0.0330

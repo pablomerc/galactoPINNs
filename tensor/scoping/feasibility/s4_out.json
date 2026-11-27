@@ -1,0 +1,1599 @@
+{
+ "uniform bubble, true": {
+  "R=0.5 lin": {
+   "npts": 25,
+   "T_sym": {
+    "Txx": 1199.0,
+    "Tyy": -679.0,
+    "Tzz": -2425.0,
+    "Txy": 355.0,
+    "Txz": 382.0,
+    "Tyz": 206.0
+   },
+   "boot_sigma": {
+    "Txx": 91.0,
+    "Tyy": 93.0,
+    "Tzz": 135.0,
+    "Txy": 51.0,
+    "Txz": 65.0,
+    "Tyz": 74.0
+   },
+   "eig": [
+    -2481.0,
+    -734.0,
+    1309.0
+   ],
+   "rho_trace": 0.0352,
+   "rho_boot_sigma": 0.0033,
+   "|asym|/|sym| (Frobenius)": 0.037,
+   "asym(xy,xz,yz)": [
+    24.0,
+    41.0,
+    60.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.053,
+    0.063,
+    -0.057
+   ],
+   "resid_rms_mmsyr": 0.088,
+   "dyn(Om,A,B) if axisym": [
+    26.1,
+    18.0,
+    -8.0
+   ]
+  },
+  "R=0.75 lin": {
+   "npts": 99,
+   "T_sym": {
+    "Txx": 1346.0,
+    "Tyy": -829.0,
+    "Tzz": -2415.0,
+    "Txy": 296.0,
+    "Txz": 317.0,
+    "Tyz": 140.0
+   },
+   "boot_sigma": {
+    "Txx": 67.0,
+    "Tyy": 32.0,
+    "Tzz": 89.0,
+    "Txy": 30.0,
+    "Txz": 44.0,
+    "Tyz": 31.0
+   },
+   "eig": [
+    -2450.0,
+    -862.0,
+    1415.0
+   ],
+   "rho_trace": 0.0351,
+   "rho_boot_sigma": 0.0021,
+   "|asym|/|sym| (Frobenius)": 0.03,
+   "asym(xy,xz,yz)": [
+    -56.0,
+    -24.0,
+    14.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.064,
+    0.086,
+    -0.011
+   ],
+   "resid_rms_mmsyr": 0.182,
+   "dyn(Om,A,B) if axisym": [
+    28.8,
+    18.9,
+    -9.9
+   ]
+  },
+  "R=0.75 lin+quad": {
+   "npts": 99,
+   "T_sym": {
+    "Txx": 1331.0,
+    "Tyy": -847.0,
+    "Tzz": -2338.0,
+    "Txy": 306.0,
+    "Txz": 273.0,
+    "Tyz": 160.0
+   },
+   "boot_sigma": {
+    "Txx": 44.0,
+    "Tyy": 25.0,
+    "Tzz": 50.0,
+    "Txy": 27.0,
+    "Txz": 31.0,
+    "Tyz": 29.0
+   },
+   "eig": [
+    -2371.0,
+    -879.0,
+    1396.0
+   ],
+   "rho_trace": 0.0343,
+   "rho_boot_sigma": 0.0015,
+   "|asym|/|sym| (Frobenius)": 0.015,
+   "asym(xy,xz,yz)": [
+    3.0,
+    20.0,
+    22.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.085,
+    0.029,
+    -0.082
+   ],
+   "resid_rms_mmsyr": 0.118,
+   "dyn(Om,A,B) if axisym": [
+    29.1,
+    18.7,
+    -10.4
+   ]
+  },
+  "R=1.0 lin": {
+   "npts": 245,
+   "T_sym": {
+    "Txx": 1247.0,
+    "Tyy": -950.0,
+    "Tzz": -2270.0,
+    "Txy": 198.0,
+    "Txz": 165.0,
+    "Tyz": 51.0
+   },
+   "boot_sigma": {
+    "Txx": 40.0,
+    "Tyy": 20.0,
+    "Tzz": 50.0,
+    "Txy": 20.0,
+    "Txz": 30.0,
+    "Tyz": 18.0
+   },
+   "eig": [
+    -2279.0,
+    -967.0,
+    1273.0
+   ],
+   "rho_trace": 0.0365,
+   "rho_boot_sigma": 0.0012,
+   "|asym|/|sym| (Frobenius)": 0.01,
+   "asym(xy,xz,yz)": [
+    17.0,
+    -7.0,
+    6.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.075,
+    0.129,
+    0.046
+   ],
+   "resid_rms_mmsyr": 0.247,
+   "dyn(Om,A,B) if axisym": [
+    30.8,
+    17.8,
+    -13.0
+   ]
+  },
+  "R=1.0 lin+quad": {
+   "npts": 245,
+   "T_sym": {
+    "Txx": 1187.0,
+    "Tyy": -948.0,
+    "Tzz": -2256.0,
+    "Txy": 184.0,
+    "Txz": 205.0,
+    "Tyz": 61.0
+   },
+   "boot_sigma": {
+    "Txx": 28.0,
+    "Tyy": 22.0,
+    "Tzz": 27.0,
+    "Txy": 20.0,
+    "Txz": 17.0,
+    "Tyz": 17.0
+   },
+   "eig": [
+    -2271.0,
+    -962.0,
+    1215.0
+   ],
+   "rho_trace": 0.0373,
+   "rho_boot_sigma": 0.0009,
+   "|asym|/|sym| (Frobenius)": 0.02,
+   "asym(xy,xz,yz)": [
+    26.0,
+    -28.0,
+    -8.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.088,
+    0.017,
+    -0.086
+   ],
+   "resid_rms_mmsyr": 0.164,
+   "dyn(Om,A,B) if axisym": [
+    30.8,
+    17.3,
+    -13.5
+   ]
+  },
+  "R=1.5 lin": {
+   "npts": 890,
+   "T_sym": {
+    "Txx": 907.0,
+    "Tyy": -993.0,
+    "Tzz": -2153.0,
+    "Txy": 68.0,
+    "Txz": 87.0,
+    "Tyz": 9.0
+   },
+   "boot_sigma": {
+    "Txx": 15.0,
+    "Tyy": 8.0,
+    "Tzz": 24.0,
+    "Txy": 9.0,
+    "Txz": 15.0,
+    "Tyz": 10.0
+   },
+   "eig": [
+    -2155.0,
+    -995.0,
+    912.0
+   ],
+   "rho_trace": 0.0414,
+   "rho_boot_sigma": 0.0005,
+   "|asym|/|sym| (Frobenius)": 0.011,
+   "asym(xy,xz,yz)": [
+    0.0,
+    18.0,
+    -7.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.087,
+    0.198,
+    0.21
+   ],
+   "resid_rms_mmsyr": 0.313,
+   "dyn(Om,A,B) if axisym": [
+    31.5,
+    15.1,
+    -16.4
+   ]
+  },
+  "R=1.5 lin+quad": {
+   "npts": 890,
+   "T_sym": {
+    "Txx": 909.0,
+    "Tyy": -990.0,
+    "Tzz": -2109.0,
+    "Txy": 69.0,
+    "Txz": 76.0,
+    "Tyz": 7.0
+   },
+   "boot_sigma": {
+    "Txx": 10.0,
+    "Tyy": 8.0,
+    "Tzz": 14.0,
+    "Txy": 8.0,
+    "Txz": 8.0,
+    "Tyz": 7.0
+   },
+   "eig": [
+    -2111.0,
+    -993.0,
+    914.0
+   ],
+   "rho_trace": 0.0405,
+   "rho_boot_sigma": 0.0004,
+   "|asym|/|sym| (Frobenius)": 0.006,
+   "asym(xy,xz,yz)": [
+    -3.0,
+    9.0,
+    -4.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.041,
+    0.105,
+    -0.014
+   ],
+   "resid_rms_mmsyr": 0.223,
+   "dyn(Om,A,B) if axisym": [
+    31.5,
+    15.1,
+    -16.4
+   ]
+  },
+  "R=2.0 lin": {
+   "npts": 2048,
+   "T_sym": {
+    "Txx": 909.0,
+    "Tyy": -934.0,
+    "Tzz": -1929.0,
+    "Txy": 57.0,
+    "Txz": 75.0,
+    "Tyz": 10.0
+   },
+   "boot_sigma": {
+    "Txx": 10.0,
+    "Tyy": 5.0,
+    "Tzz": 14.0,
+    "Txy": 4.0,
+    "Txz": 8.0,
+    "Tyz": 7.0
+   },
+   "eig": [
+    -1931.0,
+    -935.0,
+    913.0
+   ],
+   "rho_trace": 0.0362,
+   "rho_boot_sigma": 0.0003,
+   "|asym|/|sym| (Frobenius)": 0.004,
+   "asym(xy,xz,yz)": [
+    -2.0,
+    -5.0,
+    -3.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.128,
+    0.215,
+    0.295
+   ],
+   "resid_rms_mmsyr": 0.38,
+   "dyn(Om,A,B) if axisym": [
+    30.6,
+    15.1,
+    -15.5
+   ]
+  },
+  "R=2.0 lin+quad": {
+   "npts": 2048,
+   "T_sym": {
+    "Txx": 904.0,
+    "Tyy": -933.0,
+    "Tzz": -1909.0,
+    "Txy": 56.0,
+    "Txz": 59.0,
+    "Tyz": 11.0
+   },
+   "boot_sigma": {
+    "Txx": 5.0,
+    "Tyy": 3.0,
+    "Tzz": 9.0,
+    "Txy": 3.0,
+    "Txz": 3.0,
+    "Tyz": 4.0
+   },
+   "eig": [
+    -1910.0,
+    -935.0,
+    907.0
+   ],
+   "rho_trace": 0.0359,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.001,
+   "asym(xy,xz,yz)": [
+    -1.0,
+    -1.0,
+    -2.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.023,
+    0.16,
+    0.076
+   ],
+   "resid_rms_mmsyr": 0.228,
+   "dyn(Om,A,B) if axisym": [
+    30.5,
+    15.0,
+    -15.5
+   ]
+  }
+ },
+ "star-weighted, true": {
+  "R=0.5 lin": {
+   "npts": 80,
+   "T_sym": {
+    "Txx": 1427.0,
+    "Tyy": -845.0,
+    "Tzz": -2130.0,
+    "Txy": 381.0,
+    "Txz": 290.0,
+    "Tyz": 230.0
+   },
+   "boot_sigma": {
+    "Txx": 63.0,
+    "Tyy": 39.0,
+    "Tzz": 78.0,
+    "Txy": 45.0,
+    "Txz": 44.0,
+    "Tyz": 42.0
+   },
+   "eig": [
+    -2184.0,
+    -882.0,
+    1518.0
+   ],
+   "rho_trace": 0.0286,
+   "rho_boot_sigma": 0.0019,
+   "|asym|/|sym| (Frobenius)": 0.022,
+   "asym(xy,xz,yz)": [
+    12.0,
+    -26.0,
+    33.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.08,
+    0.067,
+    -0.034
+   ],
+   "resid_rms_mmsyr": 0.121,
+   "dyn(Om,A,B) if axisym": [
+    29.1,
+    19.5,
+    -9.5
+   ]
+  },
+  "R=0.5 lin+quad": {
+   "npts": 80,
+   "T_sym": {
+    "Txx": 1469.0,
+    "Tyy": -837.0,
+    "Tzz": -2225.0,
+    "Txy": 395.0,
+    "Txz": 315.0,
+    "Tyz": 226.0
+   },
+   "boot_sigma": {
+    "Txx": 53.0,
+    "Tyy": 29.0,
+    "Tzz": 68.0,
+    "Txy": 37.0,
+    "Txz": 41.0,
+    "Tyz": 38.0
+   },
+   "eig": [
+    -2278.0,
+    -882.0,
+    1567.0
+   ],
+   "rho_trace": 0.0295,
+   "rho_boot_sigma": 0.0017,
+   "|asym|/|sym| (Frobenius)": 0.016,
+   "asym(xy,xz,yz)": [
+    5.0,
+    -22.0,
+    24.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.026,
+    0.024,
+    -0.046
+   ],
+   "resid_rms_mmsyr": 0.1,
+   "dyn(Om,A,B) if axisym": [
+    28.9,
+    19.9,
+    -9.0
+   ]
+  },
+  "R=0.75 lin": {
+   "npts": 337,
+   "T_sym": {
+    "Txx": 1407.0,
+    "Tyy": -941.0,
+    "Tzz": -2302.0,
+    "Txy": 297.0,
+    "Txz": 264.0,
+    "Tyz": 129.0
+   },
+   "boot_sigma": {
+    "Txx": 40.0,
+    "Tyy": 25.0,
+    "Tzz": 35.0,
+    "Txy": 17.0,
+    "Txz": 21.0,
+    "Tyz": 18.0
+   },
+   "eig": [
+    -2329.0,
+    -971.0,
+    1465.0
+   ],
+   "rho_trace": 0.034,
+   "rho_boot_sigma": 0.0011,
+   "|asym|/|sym| (Frobenius)": 0.018,
+   "asym(xy,xz,yz)": [
+    26.0,
+    -21.0,
+    -15.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.078,
+    0.107,
+    0.011
+   ],
+   "resid_rms_mmsyr": 0.181,
+   "dyn(Om,A,B) if axisym": [
+    30.7,
+    19.1,
+    -11.5
+   ]
+  },
+  "R=0.75 lin+quad": {
+   "npts": 337,
+   "T_sym": {
+    "Txx": 1323.0,
+    "Tyy": -935.0,
+    "Tzz": -2269.0,
+    "Txy": 281.0,
+    "Txz": 288.0,
+    "Tyz": 129.0
+   },
+   "boot_sigma": {
+    "Txx": 19.0,
+    "Tyy": 25.0,
+    "Tzz": 20.0,
+    "Txy": 15.0,
+    "Txz": 12.0,
+    "Tyz": 15.0
+   },
+   "eig": [
+    -2300.0,
+    -963.0,
+    1383.0
+   ],
+   "rho_trace": 0.0348,
+   "rho_boot_sigma": 0.0008,
+   "|asym|/|sym| (Frobenius)": 0.013,
+   "asym(xy,xz,yz)": [
+    23.0,
+    -13.0,
+    -4.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.079,
+    0.034,
+    -0.06
+   ],
+   "resid_rms_mmsyr": 0.129,
+   "dyn(Om,A,B) if axisym": [
+    30.6,
+    18.5,
+    -12.1
+   ]
+  },
+  "R=1.0 lin": {
+   "npts": 791,
+   "T_sym": {
+    "Txx": 1250.0,
+    "Tyy": -990.0,
+    "Tzz": -2314.0,
+    "Txy": 213.0,
+    "Txz": 204.0,
+    "Tyz": 55.0
+   },
+   "boot_sigma": {
+    "Txx": 24.0,
+    "Tyy": 14.0,
+    "Tzz": 27.0,
+    "Txy": 13.0,
+    "Txz": 15.0,
+    "Tyz": 13.0
+   },
+   "eig": [
+    -2327.0,
+    -1009.0,
+    1282.0
+   ],
+   "rho_trace": 0.038,
+   "rho_boot_sigma": 0.0007,
+   "|asym|/|sym| (Frobenius)": 0.008,
+   "asym(xy,xz,yz)": [
+    10.0,
+    -10.0,
+    -9.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.063,
+    0.145,
+    0.046
+   ],
+   "resid_rms_mmsyr": 0.25,
+   "dyn(Om,A,B) if axisym": [
+    31.5,
+    17.8,
+    -13.7
+   ]
+  },
+  "R=1.0 lin+quad": {
+   "npts": 791,
+   "T_sym": {
+    "Txx": 1185.0,
+    "Tyy": -974.0,
+    "Tzz": -2280.0,
+    "Txy": 187.0,
+    "Txz": 200.0,
+    "Tyz": 66.0
+   },
+   "boot_sigma": {
+    "Txx": 14.0,
+    "Tyy": 13.0,
+    "Tzz": 13.0,
+    "Txy": 10.0,
+    "Txz": 10.0,
+    "Tyz": 11.0
+   },
+   "eig": [
+    -2294.0,
+    -989.0,
+    1213.0
+   ],
+   "rho_trace": 0.0383,
+   "rho_boot_sigma": 0.0005,
+   "|asym|/|sym| (Frobenius)": 0.004,
+   "asym(xy,xz,yz)": [
+    4.0,
+    1.0,
+    -6.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.076,
+    0.055,
+    -0.045
+   ],
+   "resid_rms_mmsyr": 0.177,
+   "dyn(Om,A,B) if axisym": [
+    31.2,
+    17.3,
+    -13.9
+   ]
+  },
+  "R=1.5 lin": {
+   "npts": 2434,
+   "T_sym": {
+    "Txx": 964.0,
+    "Tyy": -1033.0,
+    "Tzz": -2255.0,
+    "Txy": 79.0,
+    "Txz": 123.0,
+    "Tyz": 6.0
+   },
+   "boot_sigma": {
+    "Txx": 11.0,
+    "Tyy": 6.0,
+    "Tzz": 16.0,
+    "Txy": 5.0,
+    "Txz": 9.0,
+    "Tyz": 6.0
+   },
+   "eig": [
+    -2260.0,
+    -1036.0,
+    972.0
+   ],
+   "rho_trace": 0.043,
+   "rho_boot_sigma": 0.0004,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    6.0,
+    3.0,
+    -7.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.076,
+    0.185,
+    0.167
+   ],
+   "resid_rms_mmsyr": 0.317,
+   "dyn(Om,A,B) if axisym": [
+    32.1,
+    15.5,
+    -16.6
+   ]
+  },
+  "R=1.5 lin+quad": {
+   "npts": 2434,
+   "T_sym": {
+    "Txx": 922.0,
+    "Tyy": -1007.0,
+    "Tzz": -2139.0,
+    "Txy": 63.0,
+    "Txz": 88.0,
+    "Tyz": 11.0
+   },
+   "boot_sigma": {
+    "Txx": 8.0,
+    "Tyy": 6.0,
+    "Tzz": 10.0,
+    "Txy": 4.0,
+    "Txz": 5.0,
+    "Tyz": 4.0
+   },
+   "eig": [
+    -2141.0,
+    -1009.0,
+    927.0
+   ],
+   "rho_trace": 0.0411,
+   "rho_boot_sigma": 0.0003,
+   "|asym|/|sym| (Frobenius)": 0.002,
+   "asym(xy,xz,yz)": [
+    1.0,
+    2.0,
+    -3.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.037,
+    0.126,
+    -0.014
+   ],
+   "resid_rms_mmsyr": 0.244,
+   "dyn(Om,A,B) if axisym": [
+    31.7,
+    15.2,
+    -16.5
+   ]
+  },
+  "R=2.0 lin": {
+   "npts": 5325,
+   "T_sym": {
+    "Txx": 1016.0,
+    "Tyy": -983.0,
+    "Tzz": -2132.0,
+    "Txy": 63.0,
+    "Txz": 113.0,
+    "Tyz": 2.0
+   },
+   "boot_sigma": {
+    "Txx": 7.0,
+    "Tyy": 4.0,
+    "Tzz": 12.0,
+    "Txy": 3.0,
+    "Txz": 5.0,
+    "Tyz": 4.0
+   },
+   "eig": [
+    -2136.0,
+    -985.0,
+    1023.0
+   ],
+   "rho_trace": 0.0388,
+   "rho_boot_sigma": 0.0003,
+   "|asym|/|sym| (Frobenius)": 0.003,
+   "asym(xy,xz,yz)": [
+    6.0,
+    0.0,
+    0.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.093,
+    0.209,
+    0.235
+   ],
+   "resid_rms_mmsyr": 0.383,
+   "dyn(Om,A,B) if axisym": [
+    31.4,
+    15.9,
+    -15.4
+   ]
+  },
+  "R=2.0 lin+quad": {
+   "npts": 5325,
+   "T_sym": {
+    "Txx": 918.0,
+    "Tyy": -938.0,
+    "Tzz": -1976.0,
+    "Txy": 54.0,
+    "Txz": 63.0,
+    "Tyz": 9.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 2.0,
+    "Tzz": 7.0,
+    "Txy": 2.0,
+    "Txz": 2.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -1977.0,
+    -939.0,
+    921.0
+   ],
+   "rho_trace": 0.0369,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.002,
+   "asym(xy,xz,yz)": [
+    1.0,
+    3.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.039,
+    0.164,
+    0.08
+   ],
+   "resid_rms_mmsyr": 0.241,
+   "dyn(Om,A,B) if axisym": [
+    30.6,
+    15.2,
+    -15.5
+   ]
+  },
+  "R=3.0 lin": {
+   "npts": 15478,
+   "T_sym": {
+    "Txx": 1176.0,
+    "Tyy": -1027.0,
+    "Tzz": -2064.0,
+    "Txy": 22.0,
+    "Txz": 108.0,
+    "Tyz": 18.0
+   },
+   "boot_sigma": {
+    "Txx": 6.0,
+    "Tyy": 3.0,
+    "Tzz": 11.0,
+    "Txy": 2.0,
+    "Txz": 5.0,
+    "Tyz": 4.0
+   },
+   "eig": [
+    -2068.0,
+    -1026.0,
+    1179.0
+   ],
+   "rho_trace": 0.0354,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    2.0,
+    -9.0,
+    2.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.204,
+    0.216,
+    0.248
+   ],
+   "resid_rms_mmsyr": 0.741,
+   "dyn(Om,A,B) if axisym": [
+    32.0,
+    17.2,
+    -14.9
+   ]
+  },
+  "R=3.0 lin+quad": {
+   "npts": 15478,
+   "T_sym": {
+    "Txx": 927.0,
+    "Tyy": -884.0,
+    "Tzz": -1729.0,
+    "Txy": 34.0,
+    "Txz": 28.0,
+    "Tyz": 22.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 1.0,
+    "Tzz": 7.0,
+    "Txy": 1.0,
+    "Txz": 2.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -1729.0,
+    -884.0,
+    928.0
+   ],
+   "rho_trace": 0.0312,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    4.0,
+    6.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    0.04,
+    0.227,
+    0.226
+   ],
+   "resid_rms_mmsyr": 0.419,
+   "dyn(Om,A,B) if axisym": [
+    29.7,
+    15.2,
+    -14.5
+   ]
+  },
+  "R=4.0 lin": {
+   "npts": 34096,
+   "T_sym": {
+    "Txx": 1263.0,
+    "Tyy": -1169.0,
+    "Tzz": -2126.0,
+    "Txy": 21.0,
+    "Txz": 89.0,
+    "Tyz": 18.0
+   },
+   "boot_sigma": {
+    "Txx": 4.0,
+    "Tyy": 4.0,
+    "Tzz": 10.0,
+    "Txy": 3.0,
+    "Txz": 4.0,
+    "Tyz": 3.0
+   },
+   "eig": [
+    -2129.0,
+    -1169.0,
+    1266.0
+   ],
+   "rho_trace": 0.0376,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.009,
+   "asym(xy,xz,yz)": [
+    -3.0,
+    -16.0,
+    3.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.462,
+    0.208,
+    0.242
+   ],
+   "resid_rms_mmsyr": 1.248,
+   "dyn(Om,A,B) if axisym": [
+    34.2,
+    17.8,
+    -16.4
+   ]
+  },
+  "R=4.0 lin+quad": {
+   "npts": 34096,
+   "T_sym": {
+    "Txx": 860.0,
+    "Tyy": -841.0,
+    "Tzz": -1526.0,
+    "Txy": 13.0,
+    "Txz": 8.0,
+    "Tyz": 17.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 2.0,
+    "Tzz": 8.0,
+    "Txy": 2.0,
+    "Txz": 3.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -1527.0,
+    -841.0,
+    860.0
+   ],
+   "rho_trace": 0.0279,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.014,
+   "asym(xy,xz,yz)": [
+    2.0,
+    19.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    0.183,
+    0.196,
+    0.34
+   ],
+   "resid_rms_mmsyr": 0.722,
+   "dyn(Om,A,B) if axisym": [
+    29.0,
+    14.7,
+    -14.3
+   ]
+  }
+ },
+ "star-weighted, Plummer-0.5kpc-smoothed": {
+  "R=0.5 lin": {
+   "npts": 80,
+   "T_sym": {
+    "Txx": 1113.0,
+    "Tyy": -968.0,
+    "Tzz": -2146.0,
+    "Txy": 162.0,
+    "Txz": 141.0,
+    "Tyz": 52.0
+   },
+   "boot_sigma": {
+    "Txx": 24.0,
+    "Tyy": 8.0,
+    "Tzz": 35.0,
+    "Txy": 9.0,
+    "Txz": 16.0,
+    "Tyz": 10.0
+   },
+   "eig": [
+    -2154.0,
+    -979.0,
+    1132.0
+   ],
+   "rho_trace": 0.037,
+   "rho_boot_sigma": 0.0008,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    3.0,
+    -3.0,
+    9.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.074,
+    0.133,
+    0.063
+   ],
+   "resid_rms_mmsyr": 0.034,
+   "dyn(Om,A,B) if axisym": [
+    31.1,
+    16.7,
+    -14.4
+   ]
+  },
+  "R=0.5 lin+quad": {
+   "npts": 80,
+   "T_sym": {
+    "Txx": 1125.0,
+    "Tyy": -969.0,
+    "Tzz": -2222.0,
+    "Txy": 163.0,
+    "Txz": 171.0,
+    "Tyz": 55.0
+   },
+   "boot_sigma": {
+    "Txx": 5.0,
+    "Tyy": 4.0,
+    "Tzz": 7.0,
+    "Txy": 3.0,
+    "Txz": 3.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -2232.0,
+    -980.0,
+    1147.0
+   ],
+   "rho_trace": 0.0382,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.003,
+   "asym(xy,xz,yz)": [
+    2.0,
+    4.0,
+    3.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.073,
+    0.118,
+    0.035
+   ],
+   "resid_rms_mmsyr": 0.006,
+   "dyn(Om,A,B) if axisym": [
+    31.1,
+    16.8,
+    -14.3
+   ]
+  },
+  "R=0.75 lin": {
+   "npts": 337,
+   "T_sym": {
+    "Txx": 1083.0,
+    "Tyy": -982.0,
+    "Tzz": -2223.0,
+    "Txy": 137.0,
+    "Txz": 138.0,
+    "Tyz": 35.0
+   },
+   "boot_sigma": {
+    "Txx": 14.0,
+    "Tyy": 5.0,
+    "Tzz": 21.0,
+    "Txy": 5.0,
+    "Txz": 10.0,
+    "Tyz": 7.0
+   },
+   "eig": [
+    -2230.0,
+    -990.0,
+    1098.0
+   ],
+   "rho_trace": 0.0393,
+   "rho_boot_sigma": 0.0005,
+   "|asym|/|sym| (Frobenius)": 0.004,
+   "asym(xy,xz,yz)": [
+    0.0,
+    -4.0,
+    -7.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.077,
+    0.152,
+    0.099
+   ],
+   "resid_rms_mmsyr": 0.068,
+   "dyn(Om,A,B) if axisym": [
+    31.3,
+    16.5,
+    -14.9
+   ]
+  },
+  "R=0.75 lin+quad": {
+   "npts": 337,
+   "T_sym": {
+    "Txx": 1055.0,
+    "Tyy": -979.0,
+    "Tzz": -2197.0,
+    "Txy": 131.0,
+    "Txz": 143.0,
+    "Tyz": 33.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 2.0,
+    "Tzz": 4.0,
+    "Txy": 2.0,
+    "Txz": 2.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -2203.0,
+    -987.0,
+    1070.0
+   ],
+   "rho_trace": 0.0392,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.001,
+   "asym(xy,xz,yz)": [
+    1.0,
+    2.0,
+    0.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.07,
+    0.121,
+    0.035
+   ],
+   "resid_rms_mmsyr": 0.017,
+   "dyn(Om,A,B) if axisym": [
+    31.3,
+    16.3,
+    -15.0
+   ]
+  },
+  "R=1.0 lin": {
+   "npts": 791,
+   "T_sym": {
+    "Txx": 1019.0,
+    "Tyy": -993.0,
+    "Tzz": -2186.0,
+    "Txy": 115.0,
+    "Txz": 125.0,
+    "Tyz": 17.0
+   },
+   "boot_sigma": {
+    "Txx": 10.0,
+    "Tyy": 4.0,
+    "Tzz": 17.0,
+    "Txy": 3.0,
+    "Txz": 8.0,
+    "Tyz": 5.0
+   },
+   "eig": [
+    -2191.0,
+    -999.0,
+    1031.0
+   ],
+   "rho_trace": 0.04,
+   "rho_boot_sigma": 0.0004,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    3.0,
+    -8.0,
+    -2.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.074,
+    0.168,
+    0.139
+   ],
+   "resid_rms_mmsyr": 0.108,
+   "dyn(Om,A,B) if axisym": [
+    31.5,
+    16.0,
+    -15.5
+   ]
+  },
+  "R=1.0 lin+quad": {
+   "npts": 791,
+   "T_sym": {
+    "Txx": 992.0,
+    "Tyy": -982.0,
+    "Tzz": -2159.0,
+    "Txy": 104.0,
+    "Txz": 114.0,
+    "Tyz": 23.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 2.0,
+    "Tzz": 5.0,
+    "Txy": 2.0,
+    "Txz": 2.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -2163.0,
+    -987.0,
+    1002.0
+   ],
+   "rho_trace": 0.0398,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.001,
+   "asym(xy,xz,yz)": [
+    0.0,
+    2.0,
+    -1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.067,
+    0.132,
+    0.043
+   ],
+   "resid_rms_mmsyr": 0.034,
+   "dyn(Om,A,B) if axisym": [
+    31.3,
+    15.7,
+    -15.6
+   ]
+  },
+  "R=1.5 lin": {
+   "npts": 2434,
+   "T_sym": {
+    "Txx": 970.0,
+    "Tyy": -984.0,
+    "Tzz": -2107.0,
+    "Txy": 78.0,
+    "Txz": 109.0,
+    "Tyz": 10.0
+   },
+   "boot_sigma": {
+    "Txx": 7.0,
+    "Tyy": 3.0,
+    "Tzz": 13.0,
+    "Txy": 2.0,
+    "Txz": 6.0,
+    "Tyz": 4.0
+   },
+   "eig": [
+    -2111.0,
+    -987.0,
+    977.0
+   ],
+   "rho_trace": 0.0392,
+   "rho_boot_sigma": 0.0003,
+   "|asym|/|sym| (Frobenius)": 0.003,
+   "asym(xy,xz,yz)": [
+    5.0,
+    1.0,
+    -3.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.096,
+    0.193,
+    0.212
+   ],
+   "resid_rms_mmsyr": 0.195,
+   "dyn(Om,A,B) if axisym": [
+    31.4,
+    15.6,
+    -15.8
+   ]
+  },
+  "R=1.5 lin+quad": {
+   "npts": 2434,
+   "T_sym": {
+    "Txx": 926.0,
+    "Tyy": -960.0,
+    "Tzz": -2011.0,
+    "Txy": 65.0,
+    "Txz": 74.0,
+    "Tyz": 13.0
+   },
+   "boot_sigma": {
+    "Txx": 2.0,
+    "Tyy": 1.0,
+    "Tzz": 5.0,
+    "Txy": 1.0,
+    "Txz": 2.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -2013.0,
+    -962.0,
+    930.0
+   ],
+   "rho_trace": 0.0378,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.001,
+   "asym(xy,xz,yz)": [
+    0.0,
+    1.0,
+    -1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.056,
+    0.156,
+    0.095
+   ],
+   "resid_rms_mmsyr": 0.081,
+   "dyn(Om,A,B) if axisym": [
+    31.0,
+    15.2,
+    -15.8
+   ]
+  },
+  "R=2.0 lin": {
+   "npts": 5325,
+   "T_sym": {
+    "Txx": 1016.0,
+    "Tyy": -968.0,
+    "Tzz": -2034.0,
+    "Txy": 58.0,
+    "Txz": 104.0,
+    "Tyz": 7.0
+   },
+   "boot_sigma": {
+    "Txx": 6.0,
+    "Tyy": 3.0,
+    "Tzz": 11.0,
+    "Txy": 2.0,
+    "Txz": 5.0,
+    "Tyz": 3.0
+   },
+   "eig": [
+    -2037.0,
+    -969.0,
+    1021.0
+   ],
+   "rho_trace": 0.0367,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.002,
+   "asym(xy,xz,yz)": [
+    4.0,
+    -2.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.123,
+    0.209,
+    0.262
+   ],
+   "resid_rms_mmsyr": 0.31,
+   "dyn(Om,A,B) if axisym": [
+    31.1,
+    15.9,
+    -15.2
+   ]
+  },
+  "R=2.0 lin+quad": {
+   "npts": 5325,
+   "T_sym": {
+    "Txx": 921.0,
+    "Tyy": -919.0,
+    "Tzz": -1892.0,
+    "Txy": 52.0,
+    "Txz": 55.0,
+    "Tyz": 13.0
+   },
+   "boot_sigma": {
+    "Txx": 1.0,
+    "Tyy": 1.0,
+    "Tzz": 6.0,
+    "Txy": 1.0,
+    "Txz": 1.0,
+    "Tyz": 1.0
+   },
+   "eig": [
+    -1893.0,
+    -920.0,
+    924.0
+   ],
+   "rho_trace": 0.035,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.001,
+   "asym(xy,xz,yz)": [
+    1.0,
+    2.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.044,
+    0.182,
+    0.15
+   ],
+   "resid_rms_mmsyr": 0.131,
+   "dyn(Om,A,B) if axisym": [
+    30.3,
+    15.2,
+    -15.1
+   ]
+  },
+  "R=3.0 lin": {
+   "npts": 15478,
+   "T_sym": {
+    "Txx": 1143.0,
+    "Tyy": -1024.0,
+    "Tzz": -1992.0,
+    "Txy": 22.0,
+    "Txz": 98.0,
+    "Tyz": 18.0
+   },
+   "boot_sigma": {
+    "Txx": 5.0,
+    "Tyy": 3.0,
+    "Tzz": 10.0,
+    "Txy": 2.0,
+    "Txz": 5.0,
+    "Tyz": 3.0
+   },
+   "eig": [
+    -1995.0,
+    -1024.0,
+    1147.0
+   ],
+   "rho_trace": 0.0346,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    3.0,
+    -9.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.242,
+    0.222,
+    0.269
+   ],
+   "resid_rms_mmsyr": 0.657,
+   "dyn(Om,A,B) if axisym": [
+    32.0,
+    16.9,
+    -15.1
+   ]
+  },
+  "R=3.0 lin+quad": {
+   "npts": 15478,
+   "T_sym": {
+    "Txx": 913.0,
+    "Tyy": -880.0,
+    "Tzz": -1681.0,
+    "Txy": 31.0,
+    "Txz": 26.0,
+    "Tyz": 21.0
+   },
+   "boot_sigma": {
+    "Txx": 2.0,
+    "Tyy": 1.0,
+    "Tzz": 6.0,
+    "Txy": 1.0,
+    "Txz": 2.0,
+    "Tyz": 1.0
+   },
+   "eig": [
+    -1681.0,
+    -880.0,
+    914.0
+   ],
+   "rho_trace": 0.0305,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.005,
+   "asym(xy,xz,yz)": [
+    4.0,
+    5.0,
+    1.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    0.017,
+    0.22,
+    0.26
+   ],
+   "resid_rms_mmsyr": 0.314,
+   "dyn(Om,A,B) if axisym": [
+    29.7,
+    15.1,
+    -14.6
+   ]
+  },
+  "R=4.0 lin": {
+   "npts": 34096,
+   "T_sym": {
+    "Txx": 1257.0,
+    "Tyy": -1159.0,
+    "Tzz": -2062.0,
+    "Txy": 21.0,
+    "Txz": 83.0,
+    "Tyz": 18.0
+   },
+   "boot_sigma": {
+    "Txx": 4.0,
+    "Tyy": 4.0,
+    "Tzz": 10.0,
+    "Txy": 2.0,
+    "Txz": 4.0,
+    "Tyz": 3.0
+   },
+   "eig": [
+    -2065.0,
+    -1159.0,
+    1260.0
+   ],
+   "rho_trace": 0.0363,
+   "rho_boot_sigma": 0.0002,
+   "|asym|/|sym| (Frobenius)": 0.008,
+   "asym(xy,xz,yz)": [
+    -3.0,
+    -14.0,
+    2.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    -0.497,
+    0.211,
+    0.259
+   ],
+   "resid_rms_mmsyr": 1.161,
+   "dyn(Om,A,B) if axisym": [
+    34.0,
+    17.7,
+    -16.3
+   ]
+  },
+  "R=4.0 lin+quad": {
+   "npts": 34096,
+   "T_sym": {
+    "Txx": 850.0,
+    "Tyy": -837.0,
+    "Tzz": -1495.0,
+    "Txy": 13.0,
+    "Txz": 7.0,
+    "Tyz": 17.0
+   },
+   "boot_sigma": {
+    "Txx": 3.0,
+    "Tyy": 2.0,
+    "Tzz": 7.0,
+    "Txy": 2.0,
+    "Txz": 3.0,
+    "Tyz": 2.0
+   },
+   "eig": [
+    -1496.0,
+    -837.0,
+    850.0
+   ],
+   "rho_trace": 0.0274,
+   "rho_boot_sigma": 0.0001,
+   "|asym|/|sym| (Frobenius)": 0.013,
+   "asym(xy,xz,yz)": [
+    3.0,
+    18.0,
+    0.0
+   ],
+   "a0 - a_obs (mm/s/yr)": [
+    0.113,
+    0.207,
+    0.356
+   ],
+   "resid_rms_mmsyr": 0.612,
+   "dyn(Om,A,B) if axisym": [
+    28.9,
+    14.6,
+    -14.4
+   ]
+  }
+ }
+}

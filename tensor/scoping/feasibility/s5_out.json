@@ -1,0 +1,146 @@
+{
+ "n=47": {
+  "median_fit": {
+   "Txx": 1003.0,
+   "Tyy": -979.0,
+   "Tzz": -2107.0,
+   "Txy": 20.0,
+   "Txz": 126.0,
+   "Tyz": -10.0
+  },
+  "scatter_of_noisefree_fits(16-84 half-width)": {
+   "Txx": 265.0,
+   "Tyy": 240.0,
+   "Tzz": 389.0,
+   "Txy": 196.0,
+   "Txz": 253.0,
+   "Tyz": 248.0
+  },
+  "median_forecast_sigma": {
+   "Txx": 189.0,
+   "Tyy": 253.0,
+   "Tzz": 326.0,
+   "Txy": 183.0,
+   "Txz": 219.0,
+   "Tyz": 243.0
+  },
+  "median_bias_vs_T(R=1)/sigma": {
+   "Txx": -1.29,
+   "Tyy": -0.11,
+   "Tzz": 0.5,
+   "Txy": -0.97,
+   "Txz": -0.18,
+   "Tyz": -0.25
+  },
+  "median_bias_vs_T(R=2)/sigma": {
+   "Txx": 0.5,
+   "Tyy": -0.18,
+   "Tzz": -0.55,
+   "Txy": -0.2,
+   "Txz": 0.24,
+   "Tyz": -0.08
+  },
+  "rho_eff median [16,84]": [
+   0.0386,
+   0.0312,
+   0.0459
+  ],
+  "d_median_of_draws": 1.15
+ },
+ "n=200": {
+  "median_fit": {
+   "Txx": 972.0,
+   "Tyy": -992.0,
+   "Tzz": -2051.0,
+   "Txy": 22.0,
+   "Txz": 122.0,
+   "Tyz": -6.0
+  },
+  "scatter_of_noisefree_fits(16-84 half-width)": {
+   "Txx": 183.0,
+   "Tyy": 167.0,
+   "Tzz": 297.0,
+   "Txy": 137.0,
+   "Txz": 175.0,
+   "Tyz": 173.0
+  },
+  "median_forecast_sigma": {
+   "Txx": 66.0,
+   "Tyy": 86.0,
+   "Tzz": 111.0,
+   "Txy": 62.0,
+   "Txz": 72.0,
+   "Tyz": 80.0
+  },
+  "median_bias_vs_T(R=1)/sigma": {
+   "Txx": -4.18,
+   "Tyy": -0.49,
+   "Tzz": 1.97,
+   "Txy": -2.86,
+   "Txz": -0.59,
+   "Tyz": -0.71
+  },
+  "median_bias_vs_T(R=2)/sigma": {
+   "Txx": 0.95,
+   "Tyy": -0.67,
+   "Tzz": -1.09,
+   "Txy": -0.57,
+   "Txz": 0.66,
+   "Tyz": -0.2
+  },
+  "rho_eff median [16,84]": [
+   0.0384,
+   0.0326,
+   0.0436
+  ],
+  "d_median_of_draws": 1.15
+ },
+ "n=2000": {
+  "median_fit": {
+   "Txx": 991.0,
+   "Tyy": -1019.0,
+   "Tzz": -1987.0,
+   "Txy": 30.0,
+   "Txz": 134.0,
+   "Tyz": -17.0
+  },
+  "scatter_of_noisefree_fits(16-84 half-width)": {
+   "Txx": 114.0,
+   "Tyy": 97.0,
+   "Tzz": 177.0,
+   "Txy": 68.0,
+   "Txz": 94.0,
+   "Tyz": 97.0
+  },
+  "median_forecast_sigma": {
+   "Txx": 17.0,
+   "Tyy": 22.0,
+   "Tzz": 29.0,
+   "Txy": 16.0,
+   "Txz": 19.0,
+   "Tyz": 21.0
+  },
+  "median_bias_vs_T(R=1)/sigma": {
+   "Txx": -14.8,
+   "Tyy": -3.07,
+   "Tzz": 9.61,
+   "Txy": -10.73,
+   "Txz": -1.65,
+   "Tyz": -3.28
+  },
+  "median_bias_vs_T(R=2)/sigma": {
+   "Txx": 4.75,
+   "Tyy": -3.79,
+   "Tzz": -1.99,
+   "Txy": -1.72,
+   "Txz": 3.11,
+   "Tyz": -1.29
+  },
+  "rho_eff median [16,84]": [
+   0.0377,
+   0.0344,
+   0.04
+  ],
+  "d_median_of_draws": 1.15
+ }
+}
