@@ -1,0 +1,123 @@
+{
+ "gate": "ab_noisy",
+ "name": "n0050_c000-009",
+ "ab": "nfw",
+ "device": "NVIDIA L40S",
+ "B": 100,
+ "n": 50,
+ "seconds_data": 15.009792804718018,
+ "seconds_train": 125.62479305267334,
+ "peak_gib": 3.4260714054107666,
+ "ms_per_model_epoch": 0.5024991722106934,
+ "checks": [
+  {
+   "name": "vmapped == train_noisy trainer, cat 0: loss (2 upd)",
+   "got": 2.1152569677622146e-07,
+   "want": 0.0,
+   "rel": 2.1152569677622146e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 0: chi (2 upd)",
+   "got": 2.851664402445131e-07,
+   "want": 0.0,
+   "rel": 2.851664402445131e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "stacked-rest == direct model, cat 0",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 9: loss (2 upd)",
+   "got": 2.5864987695594273e-07,
+   "want": 0.0,
+   "rel": 2.5864987695594273e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 9: chi (2 upd)",
+   "got": 2.401166774959288e-07,
+   "want": 0.0,
+   "rel": 2.401166774959288e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "stacked-rest == direct model, cat 9",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "hist == noisy shard (max rel)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "chi == noisy shard (max rel)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "chi_ens == noisy shard (max rel)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "e_chi == noisy shard",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "crossed == noisy shard",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "AB alone scalars vs clean nfw_alone.npz",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-05,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "ok": true
+}

@@ -1,0 +1,164 @@
+{
+ "name": "n0050_c000-009",
+ "arm": "nfw",
+ "ustar": "nfw",
+ "device": "NVIDIA L40S",
+ "B": 100,
+ "checks": [
+  {
+   "name": "vmapped-AB == clean trainer, cat 0, loss@0",
+   "rel": 1.3248954644495825e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 0, loss@1",
+   "rel": 1.373175706476104e-07,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "stacked-rest == direct model, cat 0",
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 9, loss@0",
+   "rel": 2.3047233810302714e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 9, loss@1",
+   "rel": 2.393864804162149e-07,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "stacked-rest == direct model, cat 9",
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "hist loss@49 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist acc_b2@49 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist gacc_b2@49 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist flux_b2@49 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist sun_off@49 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist loss@99 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist acc_b2@99 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist gacc_b2@99 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist flux_b2@99 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist sun_off@99 vs clean shard",
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "hist loss@2499 vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "hist acc_b2@2499 vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "hist gacc_b2@2499 vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "hist flux_b2@2499 vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "hist sun_off@2499 vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "final bub_a vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "final flux_sun vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "final ring_aR vs clean shard (info)",
+   "rel": 0.0,
+   "tol": null,
+   "ok": true
+  },
+  {
+   "name": "AB alone scalars vs clean nfw_alone.npz",
+   "rel": 0.0,
+   "tol": 1e-05,
+   "ok": true
+  }
+ ],
+ "seconds_data": 16.32506823539734,
+ "seconds_train": 112.1942789554596,
+ "peak_gib": 3.3566460609436035,
+ "ms_per_model_epoch": 0.4487771158218384,
+ "ok": true
+}

@@ -1,0 +1,62 @@
+{
+ "name": "n0050_c000-009",
+ "arm": "mw22fit",
+ "ustar": "nfw",
+ "device": "NVIDIA L40S",
+ "B": 100,
+ "checks": [
+  {
+   "name": "vmapped-AB == clean trainer, cat 0, loss@0",
+   "rel": 1.3876148159397417e-06,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 0, loss@1",
+   "rel": 1.5416338783325045e-06,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "stacked-rest == direct model, cat 0",
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 9, loss@0",
+   "rel": 5.596909886662615e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "name": "vmapped-AB == clean trainer, cat 9, loss@1",
+   "rel": 8.36740412069048e-07,
+   "tol": 0.0001,
+   "ok": true
+  },
+  {
+   "name": "stacked-rest == direct model, cat 9",
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "AB alone gacc_b2 vs fit_ab.py",
+   "rel": 2.3236656643896735e-06,
+   "tol": 0.002,
+   "ok": true
+  },
+  {
+   "name": "AB alone rho_tot(2 kpc) error vs fit_ab.py (abs)",
+   "rel": 5.759496866097891e-07,
+   "tol": 0.002,
+   "ok": true
+  }
+ ],
+ "seconds_data": 3.2263667583465576,
+ "seconds_train": 103.86679911613464,
+ "peak_gib": 6.83184289932251,
+ "ms_per_model_epoch": 0.41546719646453856,
+ "ok": true
+}

@@ -1,0 +1,78 @@
+{
+ "gate": "ab_noisy",
+ "name": "n0050_c000-009",
+ "ab": "mw22fit",
+ "device": "NVIDIA L40S",
+ "B": 100,
+ "n": 50,
+ "seconds_data": 3.533337354660034,
+ "seconds_train": 116.59895920753479,
+ "peak_gib": 6.863062381744385,
+ "ms_per_model_epoch": 0.4663958368301392,
+ "checks": [
+  {
+   "name": "vmapped == train_noisy trainer, cat 0: loss (2 upd)",
+   "got": 3.204061468317239e-07,
+   "want": 0.0,
+   "rel": 3.204061468317239e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 0: chi (2 upd)",
+   "got": 4.0850360160604553e-07,
+   "want": 0.0,
+   "rel": 4.0850360160604553e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "stacked-rest == direct model, cat 0",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 9: loss (2 upd)",
+   "got": 8.063402859218147e-07,
+   "want": 0.0,
+   "rel": 8.063402859218147e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "vmapped == train_noisy trainer, cat 9: chi (2 upd)",
+   "got": 7.617608253830895e-07,
+   "want": 0.0,
+   "rel": 7.617608253830895e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "stacked-rest == direct model, cat 9",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "AB alone gacc_b2 vs fit_ab.py (max rel)",
+   "got": 2.886416275583351e-06,
+   "want": 0.0,
+   "rel": 2.886416275583351e-06,
+   "tol": 0.002,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "ok": true
+}
