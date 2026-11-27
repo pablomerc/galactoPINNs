@@ -1,0 +1,6 @@
+det Ananke -1.000  det ours 1.000
+our observer in Ananke frame: [ 7.711 -2.479  0.069] azimuth 342.2 deg
+LSR0 az  90  |v_LSR| 225.6  dist to our observer 13.17 kpc
+LSR1 az 210  |v_LSR| 207.9  dist to our observer 14.90 kpc
+LSR2 az 330  |v_LSR| 206.2  dist to our observer 1.73 kpc
+v_c(8.1) = 241.1 km/s;  v_c^2 R/G = M_LSR(238, 8.3) at R = 8.08 kpc

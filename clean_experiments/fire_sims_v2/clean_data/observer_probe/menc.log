@@ -1,0 +1,15 @@
+# python -I menc.py /orcd/data/mki_aryeh/001/pablomer/galactopinns_multisim/m12i/particles.npz   (2026-10-14, login node, ~2.4 GB read)
+(147064162, 3) float32 (147064162,) float32 star_offset [133087677, 147064162]
+M(<6.0)=8.371e+10   sqrt(GM/r)=245.0
+M(<7.0)=9.454e+10   sqrt(GM/r)=241.0
+M(<7.5)=9.972e+10   sqrt(GM/r)=239.1
+M(<8.0)=1.048e+11   sqrt(GM/r)=237.4
+M(<8.1)=1.058e+11   sqrt(GM/r)=237.0
+M(<8.2)=1.068e+11   sqrt(GM/r)=236.7
+M(<8.3)=1.078e+11   sqrt(GM/r)=236.4
+M(<8.5)=1.098e+11   sqrt(GM/r)=235.8
+M(<9.0)=1.150e+11   sqrt(GM/r)=234.5
+M(<10.0)=1.255e+11   sqrt(GM/r)=232.3
+Folsom v=238,R0=8.3        M_LSR=1.093e+11 -> R_M=8.45 kpc  (scale r by 0.983, v by 1.009)
+Eilers19 v=229,R0=8.122    M_LSR=9.903e+10 -> R_M=7.43 kpc  (scale r by 1.093, v by 0.957)
+v=233,R0=8.178             M_LSR=1.032e+11 -> R_M=7.85 kpc  (scale r by 1.042, v by 0.979)
