@@ -1,0 +1,37 @@
+Wed Oct  7 20:29:38 EDT 2026
+25212378      COMPLETED   00:20:01 
+25212379      COMPLETED   00:21:15 
+
+=== f = sigma_true/sigma_reported = 1.2
+n0020_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.2e-07; e_chi retrain 90 vs derived 90 (baseline 33) OK; Z vs f*baseline max rel 1.5e-07; LOO-family epochs unchanged: True
+n0050_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.6e-07; e_chi retrain 827 vs derived 827 (baseline 94) OK; Z vs f*baseline max rel 1.7e-07; LOO-family epochs unchanged: True
+n0200_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.0e-07; e_chi retrain 1499* vs derived 1499 (baseline 1330) OK
+n0200_t01: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.3e-07; e_chi retrain 1499* vs derived 1499 (baseline 205) OK
+n0200_t02: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.9e-07; e_chi retrain 1499* vs derived 1499 (baseline 189) OK
+n0200_t03: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.5e-07; e_chi retrain 1499* vs derived 1499 (baseline 91) OK
+n0200_t04: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.3e-07; e_chi retrain 1499* vs derived 1499 (baseline 260) OK
+n0200_t05: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.5e-07; e_chi retrain 1499* vs derived 1499 (baseline 345) OK
+n0500_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.9e-07; e_chi retrain 1499* vs derived 1499 (baseline 1499) OK
+n0500_t01: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.3e-07; e_chi retrain 1499* vs derived 1499 (baseline 1499) OK
+n0500_t02: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.1e-07; e_chi retrain 1499* vs derived 1499 (baseline 66) OK
+n0500_t03: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.2e-07; e_chi retrain 1499* vs derived 1499 (baseline 1499) OK
+n0500_t04: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.1e-07; e_chi retrain 1499* vs derived 1499 (baseline 1499) OK
+n0500_t05: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.1e-07; e_chi retrain 1499* vs derived 1499 (baseline 790) OK
+
+=== f = sigma_true/sigma_reported = 0.8
+n0020_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.5e-07; e_chi retrain 10 vs derived 10 (baseline 33) OK; Z vs f*baseline max rel 1.6e-07; LOO-family epochs unchanged: True
+n0050_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 4.1e-07; e_chi retrain 15 vs derived 15 (baseline 94) OK; Z vs f*baseline max rel 1.8e-07; LOO-family epochs unchanged: True
+n0200_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.6e-07; e_chi retrain 35 vs derived 35 (baseline 1330) OK
+n0200_t01: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 2.9e-07; e_chi retrain 28 vs derived 28 (baseline 205) OK
+n0200_t02: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.0e-07; e_chi retrain 13 vs derived 13 (baseline 189) OK
+n0200_t03: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.1e-07; e_chi retrain 6 vs derived 6 (baseline 91) OK
+n0200_t04: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.6e-07; e_chi retrain 25 vs derived 25 (baseline 260) OK
+n0200_t05: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.2e-07; e_chi retrain 20 vs derived 20 (baseline 345) OK
+n0500_t00: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.4e-07; e_chi retrain 29 vs derived 29 (baseline 1499) OK
+n0500_t01: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.3e-07; e_chi retrain 23 vs derived 23 (baseline 1499) OK
+n0500_t02: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.4e-07; e_chi retrain 13 vs derived 13 (baseline 66) OK
+n0500_t03: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.5e-07; e_chi retrain 22 vs derived 22 (baseline 1499) OK
+n0500_t04: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.3e-07; e_chi retrain 26 vs derived 26 (baseline 1499) OK
+n0500_t05: trajectory (all cols but chi_fit) bit-identical to baseline: True; chi_fit vs f*baseline max rel 3.2e-07; e_chi retrain 23 vs derived 23 (baseline 790) OK
+
+[exited with code 0]

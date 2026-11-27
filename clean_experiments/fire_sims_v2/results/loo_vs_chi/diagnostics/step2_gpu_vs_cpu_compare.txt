@@ -1,0 +1,42 @@
+ COMPLETED   00:23:20 
+test clean_experiments/fire_sims_v2/results_loo_vs_chi_gpucheck/ref_gpu_engaging_n20-50_t0-1.json (gpu)  vs  ref clean_experiments/fire_sims_v2/results_loo_vs_chi_cpucheck/ref_cpu_engaging_n20-50_t0-1.json (cpu)
+
+n=20 trial=0
+  rule epochs: chi 33/33  loo 122/122  loo1se 5/5  iwloo 122/122  iwloo1se 4/4
+  rel diff at probe epochs [0, 10, 100, 500, 1499]
+    chi_fit  3.5e-07  2.8e-06  6.7e-06  6.6e-02  2.7e-02
+    gacc_b2  3.4e-07  1.9e-06  1.1e-05  5.4e-02  1.6e-02
+    flux_b2  4.6e-07  1.8e-06  5.1e-06  3.7e-02  6.2e-02
+    cv       2.7e-07  4.4e-07  2.0e-02  5.9e-03  3.6e-02
+    cvw      4.9e-07  1.1e-06  2.9e-02  6.1e-03  2.6e-02
+
+n=20 trial=1
+  rule epochs: chi 39/39  loo 18/18  loo1se 6/6  iwloo 19/19  iwloo1se 5/5
+  rel diff at probe epochs [0, 10, 100, 500, 1499]
+    chi_fit  5.8e-07  3.2e-07  1.1e-06  6.7e-06  2.0e-02
+    gacc_b2  2.6e-07  2.0e-07  3.7e-06  7.9e-06  2.4e-02
+    flux_b2  2.3e-07  3.4e-07  5.9e-06  1.3e-05  4.0e-02
+    cv       6.8e-07  1.1e-07  1.0e-07  1.7e-02  6.7e-04
+    cvw      5.8e-07  9.0e-07  8.4e-07  1.2e-02  5.0e-03
+
+n=50 trial=0
+  rule epochs: chi 94/94  loo 71/71  loo1se 26/26  iwloo 127/127  iwloo1se 3/3
+  rel diff at probe epochs [0, 10, 100, 500, 1499]
+    chi_fit  1.9e-07  4.7e-07  1.7e-06  2.2e-03  1.9e-01
+    gacc_b2  3.4e-07  6.0e-07  1.9e-06  2.6e-02  4.5e-02
+    flux_b2  3.4e-07  1.2e-06  7.7e-07  2.4e-02  6.4e-02
+    cv       4.0e-08  2.5e-07  2.5e-04  5.9e-02  4.7e-02
+    cvw      2.2e-07  1.3e-06  6.1e-04  1.3e-01  5.9e-02
+
+n=50 trial=1
+  rule epochs: chi 16/16  loo 6/6  loo1se 5/5  iwloo 581/550 (+31)  iwloo1se 6/6
+  rel diff at probe epochs [0, 10, 100, 500, 1499]
+    chi_fit  3.1e-07  6.4e-07  6.4e-06  2.3e-02  6.2e-03
+    gacc_b2  2.7e-07  5.0e-07  2.3e-06  3.1e-03  2.5e-02
+    flux_b2  1.4e-07  1.2e-06  1.2e-05  2.6e-02  1.6e-02
+    cv       3.0e-07  3.7e-07  7.9e-04  2.7e-03  2.9e-02
+    cvw      2.4e-07  1.9e-07  2.5e-03  2.8e-02  6.6e-02
+
+worst early-probe (epochs <= 100) rel diff: 2.9e-02 -> FAIL (>1e-3): stop
+
+[exited with code 0]

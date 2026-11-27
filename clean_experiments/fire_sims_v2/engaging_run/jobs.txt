@@ -1,0 +1,11 @@
+gpucheck=25204491 cpuref=25204492 step3=25204493 notify=25204494
+step3b_h200=25204572 notify=25204573  (25204491 + 25204493_60 moved to l40s)
+cancelled 25204572 (H200 n=500 t1) + notify 25204573: L40S fine, grid on uniform L40S
+grid= (array 0-59,61-69%4, L40S, 20 min/task) notify=
+grid head=25205903 (array 0-59,61-63%4, L40S, 20 min) ; tail 64-69 via helper 25205904 after 25205903_10 (MaxSubmitPU=64)
+tail array 25206696 (64-69)  final notify 25206697
+cpu full-only diagnostic (n=200,500 t0-5, frozen-table rows) = 25208739
+sigma-misreport retrain spot check (n=20,50,200 t0; f=1.2,0.8) = 25212127
+sigma-misreport CPU retrain check f=1.2 = 25212378 (n=20,50 t0 folds vs cpucheck; n=200,500 t0-5 full-only vs cpufull)
+sigma-misreport CPU retrain check f=0.8 = 25212379 (n=20,50 t0 folds vs cpucheck; n=200,500 t0-5 full-only vs cpufull)
+cancelled 25212127 (GPU spot check stuck behind clean_data cd_train using all 4 GPUs)

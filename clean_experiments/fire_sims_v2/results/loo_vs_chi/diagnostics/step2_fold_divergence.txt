@@ -1,0 +1,12 @@
+n0020_t00: median-fold rel diff e=0/10/50/100: 6.6e-07 3.8e-06 2.6e-06 6.8e-06
+   folds off by >1e-3 at e=100: 2/20 [11, 17]; z gpu/cpu there: +0.136/+0.136, -0.901/-0.485
+   CV(100) gpu 1.04565 cpu 1.02481 (rel 2.0e-02); without those folds: rel 1.4e-05
+n0020_t01: median-fold rel diff e=0/10/50/100: 9.9e-07 7.0e-07 1.8e-06 2.2e-06
+   folds off by >1e-3 at e=100: 0/20 []; z gpu/cpu there: 
+   CV(100) gpu 1.07179 cpu 1.07179 (rel 1.0e-07); without those folds: rel 1.0e-07
+n0050_t00: median-fold rel diff e=0/10/50/100: 5.2e-07 1.4e-06 2.6e-06 3.8e-06
+   folds off by >1e-3 at e=100: 2/50 [10, 29]; z gpu/cpu there: +0.298/+0.310, -0.012/-0.012
+   CV(100) gpu 0.95991 cpu 0.96014 (rel 2.5e-04); without those folds: rel 8.3e-07
+n0050_t01: median-fold rel diff e=0/10/50/100: 4.8e-07 1.7e-06 2.3e-06 6.4e-06
+   folds off by >1e-3 at e=100: 3/50 [23, 39, 41]; z gpu/cpu there: +0.171/+0.190, +0.042/+0.042, +0.202/+0.219
+   CV(100) gpu 0.91147 cpu 0.91219 (rel 7.9e-04); without those folds: rel 1.2e-05
