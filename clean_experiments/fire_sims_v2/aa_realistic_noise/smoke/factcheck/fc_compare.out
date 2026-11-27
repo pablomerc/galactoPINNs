@@ -1,0 +1,228 @@
+chi   ind gacc   n=  50 med mine=+11.1955 md=+11.20 diff=0.0045
+chi   ind gacc   n=  50 p5  mine=+7.8920 md=+7.89 diff=0.0020
+chi   ind gacc   n=  50 p95 mine=+18.8859 md=+18.89 diff=0.0041
+chi   ind rho2   n=  50 med mine=+14.0090 md=+14.0 diff=0.0090
+chi   ind rho2   n=  50 p5  mine=-46.2168 md=-46.2 diff=0.0168
+chi   ind rho2   n=  50 p95 mine=+69.3808 md=+69.4 diff=0.0192
+chi   ind rhodm2 n=  50 med mine=+43.4978 md=+43.5 diff=0.0022
+chi   ind rhodm2 n=  50 p5  mine=-143.5034 md=-143.5 diff=0.0034
+chi   ind rhodm2 n=  50 p95 mine=+215.4276 md=+215.4 diff=0.0276
+chi   ens gacc   n=  50 med mine=+10.8563 md=+10.86 diff=0.0037
+chi   ens gacc   n=  50 p5  mine=+7.7402 md=+7.74 diff=0.0002
+chi   ens gacc   n=  50 p95 mine=+18.0160 md=+18.02 diff=0.0040
+chi   ens rho2   n=  50 med mine=+12.9088 md=+12.9 diff=0.0088
+chi   ens rho2   n=  50 p5  mine=-45.3222 md=-45.3 diff=0.0222
+chi   ens rho2   n=  50 p95 mine=+67.7776 md=+67.8 diff=0.0224
+chi   ens rhodm2 n=  50 med mine=+40.0817 md=+40.1 diff=0.0183
+chi   ens rhodm2 n=  50 p5  mine=-140.7255 md=-140.7 diff=0.0255
+chi   ens rhodm2 n=  50 p95 mine=+210.4497 md=+210.4 diff=0.0497
+chi   ind gacc   n= 200 med mine=+7.3567 md=+7.36 diff=0.0033
+chi   ind gacc   n= 200 p5  mine=+5.6736 md=+5.67 diff=0.0036
+chi   ind gacc   n= 200 p95 mine=+11.3955 md=+11.40 diff=0.0045
+chi   ind rho2   n= 200 med mine=+8.2415 md=+8.2 diff=0.0415
+chi   ind rho2   n= 200 p5  mine=-13.3144 md=-13.3 diff=0.0144
+chi   ind rho2   n= 200 p95 mine=+34.2584 md=+34.3 diff=0.0416
+chi   ind rhodm2 n= 200 med mine=+25.5898 md=+25.6 diff=0.0102
+chi   ind rhodm2 n= 200 p5  mine=-41.3413 md=-41.3 diff=0.0413
+chi   ind rhodm2 n= 200 p95 mine=+106.3724 md=+106.4 diff=0.0276
+chi   ens gacc   n= 200 med mine=+7.2549 md=+7.25 diff=0.0049
+chi   ens gacc   n= 200 p5  mine=+5.6262 md=+5.63 diff=0.0038
+chi   ens gacc   n= 200 p95 mine=+10.5118 md=+10.51 diff=0.0018
+chi   ens rho2   n= 200 med mine=+8.1896 md=+8.2 diff=0.0104
+chi   ens rho2   n= 200 p5  mine=-10.8075 md=-10.8 diff=0.0075
+chi   ens rho2   n= 200 p95 mine=+31.6529 md=+31.7 diff=0.0471
+chi   ens rhodm2 n= 200 med mine=+25.4287 md=+25.4 diff=0.0287
+chi   ens rhodm2 n= 200 p5  mine=-33.5574 md=-33.6 diff=0.0426
+chi   ens rhodm2 n= 200 p95 mine=+98.2822 md=+98.3 diff=0.0178
+chi   ind gacc   n=1000 med mine=+5.5752 md=+5.58 diff=0.0048
+chi   ind gacc   n=1000 p5  mine=+4.4272 md=+4.43 diff=0.0028
+chi   ind gacc   n=1000 p95 mine=+7.1266 md=+7.13 diff=0.0034
+chi   ind rho2   n=1000 med mine=+4.8787 md=+4.9 diff=0.0213
+chi   ind rho2   n=1000 p5  mine=-6.6216 md=-6.6 diff=0.0216
+chi   ind rho2   n=1000 p95 mine=+16.6769 md=+16.7 diff=0.0231
+chi   ind rhodm2 n=1000 med mine=+15.1483 md=+15.1 diff=0.0483
+chi   ind rhodm2 n=1000 p5  mine=-20.5602 md=-20.6 diff=0.0398
+chi   ind rhodm2 n=1000 p95 mine=+51.7819 md=+51.8 diff=0.0181
+chi   ens gacc   n=1000 med mine=+5.3215 md=+5.32 diff=0.0015
+chi   ens gacc   n=1000 p5  mine=+4.3484 md=+4.35 diff=0.0016
+chi   ens gacc   n=1000 p95 mine=+6.3526 md=+6.35 diff=0.0026
+chi   ens rho2   n=1000 med mine=+5.3906 md=+5.4 diff=0.0094
+chi   ens rho2   n=1000 p5  mine=-5.5750 md=-5.6 diff=0.0250
+chi   ens rho2   n=1000 p95 mine=+13.8840 md=+13.9 diff=0.0160
+chi   ens rhodm2 n=1000 med mine=+16.7379 md=+16.7 diff=0.0379
+chi   ens rhodm2 n=1000 p5  mine=-17.3104 md=-17.3 diff=0.0104
+chi   ens rhodm2 n=1000 p95 mine=+43.1098 md=+43.1 diff=0.0098
+chi   ind gacc   n=2000 med mine=+4.8510 md=+4.85 diff=0.0010
+chi   ind gacc   n=2000 p5  mine=+3.9746 md=+3.97 diff=0.0046
+chi   ind gacc   n=2000 p95 mine=+6.0520 md=+6.05 diff=0.0020
+chi   ind rho2   n=2000 med mine=+4.6198 md=+4.6 diff=0.0198
+chi   ind rho2   n=2000 p5  mine=-4.2411 md=-4.2 diff=0.0411
+chi   ind rho2   n=2000 p95 mine=+12.0536 md=+12.1 diff=0.0464
+chi   ind rhodm2 n=2000 med mine=+14.3444 md=+14.3 diff=0.0444
+chi   ind rhodm2 n=2000 p5  mine=-13.1685 md=-13.2 diff=0.0315
+chi   ind rhodm2 n=2000 p95 mine=+37.4264 md=+37.4 diff=0.0264
+chi   ens gacc   n=2000 med mine=+4.5050 md=+4.50 diff=0.0050
+chi   ens gacc   n=2000 p5  mine=+3.9051 md=+3.91 diff=0.0049
+chi   ens gacc   n=2000 p95 mine=+5.3969 md=+5.40 diff=0.0031
+chi   ens rho2   n=2000 med mine=+4.2564 md=+4.3 diff=0.0436
+chi   ens rho2   n=2000 p5  mine=-3.1357 md=-3.1 diff=0.0357
+chi   ens rho2   n=2000 p95 mine=+11.0283 md=+11.0 diff=0.0283
+chi   ens rhodm2 n=2000 med mine=+13.2161 md=+13.2 diff=0.0161
+chi   ens rhodm2 n=2000 p5  mine=-9.7363 md=-9.7 diff=0.0363
+chi   ens rhodm2 n=2000 p95 mine=+34.2429 md=+34.2 diff=0.0429
+end   ind gacc   n=  50 med mine=+22.3363 md=+22.34 diff=0.0037
+end   ind gacc   n=  50 p5  mine=+13.0562 md=+13.06 diff=0.0038
+end   ind gacc   n=  50 p95 mine=+41.9740 md=+41.97 diff=0.0040
+end   ind rho2   n=  50 med mine=+16.7529 md=+16.8 diff=0.0471
+end   ind rho2   n=  50 p5  mine=-71.6065 md=-71.6 diff=0.0065
+end   ind rho2   n=  50 p95 mine=+121.8350 md=+121.8 diff=0.0350
+end   ind rhodm2 n=  50 med mine=+52.0178 md=+52.0 diff=0.0178
+end   ind rhodm2 n=  50 p5  mine=-222.3382 md=-222.3 diff=0.0382
+end   ind rhodm2 n=  50 p95 mine=+378.2980 md=+378.3 diff=0.0020
+end   ens gacc   n=  50 med mine=+21.2984 md=+21.30 diff=0.0016
+end   ens gacc   n=  50 p5  mine=+13.3747 md=+13.37 diff=0.0047
+end   ens gacc   n=  50 p95 mine=+36.3785 md=+36.38 diff=0.0015
+end   ens rho2   n=  50 med mine=+19.2336 md=+19.2 diff=0.0336
+end   ens rho2   n=  50 p5  mine=-65.3348 md=-65.3 diff=0.0348
+end   ens rho2   n=  50 p95 mine=+104.8766 md=+104.9 diff=0.0234
+end   ens rhodm2 n=  50 med mine=+59.7204 md=+59.7 diff=0.0204
+end   ens rhodm2 n=  50 p5  mine=-202.8645 md=-202.9 diff=0.0355
+end   ens rhodm2 n=  50 p95 mine=+325.6421 md=+325.6 diff=0.0421
+end   ind gacc   n= 200 med mine=+12.4993 md=+12.50 diff=0.0007
+end   ind gacc   n= 200 p5  mine=+8.1017 md=+8.10 diff=0.0017
+end   ind gacc   n= 200 p95 mine=+20.6406 md=+20.64 diff=0.0006
+end   ind rho2   n= 200 med mine=+5.5920 md=+5.6 diff=0.0080
+end   ind rho2   n= 200 p5  mine=-26.8519 md=-26.9 diff=0.0481
+end   ind rho2   n= 200 p95 mine=+42.5391 md=+42.5 diff=0.0391
+end   ind rhodm2 n= 200 med mine=+17.3632 md=+17.4 diff=0.0368
+end   ind rhodm2 n= 200 p5  mine=-83.3750 md=-83.4 diff=0.0250
+end   ind rhodm2 n= 200 p95 mine=+132.0840 md=+132.1 diff=0.0160
+end   ens gacc   n= 200 med mine=+11.8213 md=+11.82 diff=0.0013
+end   ens gacc   n= 200 p5  mine=+8.0943 md=+8.09 diff=0.0043
+end   ens gacc   n= 200 p95 mine=+17.7756 md=+17.78 diff=0.0044
+end   ens rho2   n= 200 med mine=+3.7389 md=+3.7 diff=0.0389
+end   ens rho2   n= 200 p5  mine=-22.4620 md=-22.5 diff=0.0380
+end   ens rho2   n= 200 p95 mine=+36.2425 md=+36.2 diff=0.0425
+end   ens rhodm2 n= 200 med mine=+11.6092 md=+11.6 diff=0.0092
+end   ens rhodm2 n= 200 p5  mine=-69.7446 md=-69.7 diff=0.0446
+end   ens rhodm2 n= 200 p95 mine=+112.5329 md=+112.5 diff=0.0329
+end   ind gacc   n=1000 med mine=+6.1191 md=+6.12 diff=0.0009
+end   ind gacc   n=1000 p5  mine=+4.7415 md=+4.74 diff=0.0015
+end   ind gacc   n=1000 p95 mine=+8.7419 md=+8.74 diff=0.0019
+end   ind rho2   n=1000 med mine=+4.6869 md=+4.7 diff=0.0131
+end   ind rho2   n=1000 p5  mine=-8.2474 md=-8.2 diff=0.0474
+end   ind rho2   n=1000 p95 mine=+16.8630 md=+16.9 diff=0.0370
+end   ind rhodm2 n=1000 med mine=+14.5530 md=+14.6 diff=0.0470
+end   ind rhodm2 n=1000 p5  mine=-25.6083 md=-25.6 diff=0.0083
+end   ind rhodm2 n=1000 p95 mine=+52.3596 md=+52.4 diff=0.0404
+end   ens gacc   n=1000 med mine=+5.6735 md=+5.67 diff=0.0035
+end   ens gacc   n=1000 p5  mine=+4.7389 md=+4.74 diff=0.0011
+end   ens gacc   n=1000 p95 mine=+7.0037 md=+7.00 diff=0.0037
+end   ens rho2   n=1000 med mine=+4.7157 md=+4.7 diff=0.0157
+end   ens rho2   n=1000 p5  mine=-6.6403 md=-6.6 diff=0.0403
+end   ens rho2   n=1000 p95 mine=+13.8398 md=+13.8 diff=0.0398
+end   ens rhodm2 n=1000 med mine=+14.6423 md=+14.6 diff=0.0423
+end   ens rhodm2 n=1000 p5  mine=-20.6182 md=-20.6 diff=0.0182
+end   ens rhodm2 n=1000 p95 mine=+42.9727 md=+43.0 diff=0.0273
+end   ind gacc   n=2000 med mine=+5.0177 md=+5.02 diff=0.0023
+end   ind gacc   n=2000 p5  mine=+4.0787 md=+4.08 diff=0.0013
+end   ind gacc   n=2000 p95 mine=+6.4152 md=+6.42 diff=0.0048
+end   ind rho2   n=2000 med mine=+4.1040 md=+4.1 diff=0.0040
+end   ind rho2   n=2000 p5  mine=-4.6571 md=-4.7 diff=0.0429
+end   ind rho2   n=2000 p95 mine=+12.3859 md=+12.4 diff=0.0141
+end   ind rhodm2 n=2000 med mine=+12.7430 md=+12.7 diff=0.0430
+end   ind rhodm2 n=2000 p5  mine=-14.4604 md=-14.5 diff=0.0396
+end   ind rhodm2 n=2000 p95 mine=+38.4582 md=+38.5 diff=0.0418
+end   ens gacc   n=2000 med mine=+4.5580 md=+4.56 diff=0.0020
+end   ens gacc   n=2000 p5  mine=+3.9293 md=+3.93 diff=0.0007
+end   ens gacc   n=2000 p95 mine=+5.3683 md=+5.37 diff=0.0017
+end   ens rho2   n=2000 med mine=+4.3853 md=+4.4 diff=0.0147
+end   ens rho2   n=2000 p5  mine=-2.8645 md=-2.9 diff=0.0355
+end   ens rho2   n=2000 p95 mine=+10.9992 md=+11.0 diff=0.0008
+end   ens rhodm2 n=2000 med mine=+13.6163 md=+13.6 diff=0.0163
+end   ens rhodm2 n=2000 p5  mine=-8.8944 md=-8.9 diff=0.0056
+end   ens rhodm2 n=2000 p95 mine=+34.1524 md=+34.2 diff=0.0476
+clean ind gacc   n=  50 med mine=+5.7224 md=+5.72 diff=0.0024
+clean ind gacc   n=  50 p5  mine=+4.4788 md=+4.48 diff=0.0012
+clean ind gacc   n=  50 p95 mine=+8.7493 md=+8.75 diff=0.0007
+clean ind rho2   n=  50 med mine=+11.7825 md=+11.8 diff=0.0175
+clean ind rho2   n=  50 p5  mine=-7.3866 md=-7.4 diff=0.0134
+clean ind rho2   n=  50 p95 mine=+38.7259 md=+38.7 diff=0.0259
+clean ind rhodm2 n=  50 med mine=+36.5847 md=+36.6 diff=0.0153
+clean ind rhodm2 n=  50 p5  mine=-22.9355 md=-22.9 diff=0.0355
+clean ind rhodm2 n=  50 p95 mine=+120.2439 md=+120.2 diff=0.0439
+clean ens gacc   n=  50 med mine=+5.4420 md=+5.44 diff=0.0020
+clean ens gacc   n=  50 p5  mine=+4.2581 md=+4.26 diff=0.0019
+clean ens gacc   n=  50 p95 mine=+8.2866 md=+8.29 diff=0.0034
+clean ens rho2   n=  50 med mine=+10.7640 md=+10.8 diff=0.0360
+clean ens rho2   n=  50 p5  mine=-6.0773 md=-6.1 diff=0.0227
+clean ens rho2   n=  50 p95 mine=+35.6306 md=+35.6 diff=0.0306
+clean ens rhodm2 n=  50 med mine=+33.4224 md=+33.4 diff=0.0224
+clean ens rhodm2 n=  50 p5  mine=-18.8700 md=-18.9 diff=0.0300
+clean ens rhodm2 n=  50 p95 mine=+110.6330 md=+110.6 diff=0.0330
+clean ind gacc   n= 200 med mine=+3.6836 md=+3.68 diff=0.0036
+clean ind gacc   n= 200 p5  mine=+3.2770 md=+3.28 diff=0.0030
+clean ind gacc   n= 200 p95 mine=+4.4199 md=+4.42 diff=0.0001
+clean ind rho2   n= 200 med mine=+4.7007 md=+4.7 diff=0.0007
+clean ind rho2   n= 200 p5  mine=-1.8721 md=-1.9 diff=0.0279
+clean ind rho2   n= 200 p95 mine=+11.1356 md=+11.1 diff=0.0356
+clean ind rhodm2 n= 200 med mine=+14.5956 md=+14.6 diff=0.0044
+clean ind rhodm2 n= 200 p5  mine=-5.8128 md=-5.8 diff=0.0128
+clean ind rhodm2 n= 200 p95 mine=+34.5759 md=+34.6 diff=0.0241
+clean ens gacc   n= 200 med mine=+3.4457 md=+3.45 diff=0.0043
+clean ens gacc   n= 200 p5  mine=+3.0628 md=+3.06 diff=0.0028
+clean ens gacc   n= 200 p95 mine=+3.9817 md=+3.98 diff=0.0017
+clean ens rho2   n= 200 med mine=+4.3619 md=+4.4 diff=0.0381
+clean ens rho2   n= 200 p5  mine=-0.0020 md=+0.0 diff=0.0020
+clean ens rho2   n= 200 p95 mine=+10.2077 md=+10.2 diff=0.0077
+clean ens rhodm2 n= 200 med mine=+13.5438 md=+13.5 diff=0.0438
+clean ens rhodm2 n= 200 p5  mine=-0.0062 md=+0.0 diff=0.0062
+clean ens rhodm2 n= 200 p95 mine=+31.6950 md=+31.7 diff=0.0050
+clean ind gacc   n=1000 med mine=+2.8938 md=+2.89 diff=0.0038
+clean ind gacc   n=1000 p5  mine=+2.4169 md=+2.42 diff=0.0031
+clean ind gacc   n=1000 p95 mine=+3.2729 md=+3.27 diff=0.0029
+clean ind rho2   n=1000 med mine=+2.0303 md=+2.0 diff=0.0303
+clean ind rho2   n=1000 p5  mine=-1.8266 md=-1.8 diff=0.0266
+clean ind rho2   n=1000 p95 mine=+6.1819 md=+6.2 diff=0.0181
+clean ind rhodm2 n=1000 med mine=+6.3041 md=+6.3 diff=0.0041
+clean ind rhodm2 n=1000 p5  mine=-5.6716 md=-5.7 diff=0.0284
+clean ind rhodm2 n=1000 p95 mine=+19.1949 md=+19.2 diff=0.0051
+clean ens gacc   n=1000 med mine=+2.5116 md=+2.51 diff=0.0016
+clean ens gacc   n=1000 p5  mine=+2.2708 md=+2.27 diff=0.0008
+clean ens gacc   n=1000 p95 mine=+2.8368 md=+2.84 diff=0.0032
+clean ens rho2   n=1000 med mine=+2.0239 md=+2.0 diff=0.0239
+clean ens rho2   n=1000 p5  mine=+0.4470 md=+0.4 diff=0.0470
+clean ens rho2   n=1000 p95 mine=+3.6217 md=+3.6 diff=0.0217
+clean ens rhodm2 n=1000 med mine=+6.2842 md=+6.3 diff=0.0158
+clean ens rhodm2 n=1000 p5  mine=+1.3880 md=+1.4 diff=0.0120
+clean ens rhodm2 n=1000 p95 mine=+11.2455 md=+11.2 diff=0.0455
+clean ind gacc   n=2000 med mine=+2.6737 md=+2.67 diff=0.0037
+clean ind gacc   n=2000 p5  mine=+2.2503 md=+2.25 diff=0.0003
+clean ind gacc   n=2000 p95 mine=+3.1169 md=+3.12 diff=0.0031
+clean ind rho2   n=2000 med mine=+1.5701 md=+1.6 diff=0.0299
+clean ind rho2   n=2000 p5  mine=-1.7886 md=-1.8 diff=0.0114
+clean ind rho2   n=2000 p95 mine=+5.1954 md=+5.2 diff=0.0046
+clean ind rhodm2 n=2000 med mine=+4.8753 md=+4.9 diff=0.0247
+clean ind rhodm2 n=2000 p5  mine=-5.5537 md=-5.6 diff=0.0463
+clean ind rhodm2 n=2000 p95 mine=+16.1317 md=+16.1 diff=0.0317
+clean ens gacc   n=2000 med mine=+2.3153 md=+2.32 diff=0.0047
+clean ens gacc   n=2000 p5  mine=+2.1589 md=+2.16 diff=0.0011
+clean ens gacc   n=2000 p95 mine=+2.5072 md=+2.51 diff=0.0028
+clean ens rho2   n=2000 med mine=+1.6475 md=+1.6 diff=0.0475
+clean ens rho2   n=2000 p5  mine=+0.3073 md=+0.3 diff=0.0073
+clean ens rho2   n=2000 p95 mine=+2.9086 md=+2.9 diff=0.0086
+clean ens rhodm2 n=2000 med mine=+5.1155 md=+5.1 diff=0.0155
+clean ens rhodm2 n=2000 p5  mine=+0.9543 md=+1.0 diff=0.0457
+clean ens rhodm2 n=2000 p95 mine=+9.0313 md=+9.0 diff=0.0313
+crossed n=  50 mine=0.9990 md=0.999 diff=0.0000
+crossed n=  75 mine=1.0000 md=1.0 diff=0.0000
+crossed n= 100 mine=0.9980 md=0.998 diff=0.0000
+crossed n= 150 mine=0.9960 md=0.996 diff=0.0000
+crossed n= 200 mine=0.9930 md=0.993 diff=0.0000
+crossed n= 300 mine=0.9630 md=0.963 diff=0.0000
+crossed n= 500 mine=0.9060 md=0.906 diff=0.0000
+crossed n= 750 mine=0.7860 md=0.786 diff=0.0000
+crossed n=1000 mine=0.6460 md=0.646 diff=0.0000
+crossed n=1500 mine=0.5920 md=0.592 diff=0.0000
+crossed n=2000 mine=0.3890 md=0.389 diff=0.0000
+n_rows 227 mismatches 0

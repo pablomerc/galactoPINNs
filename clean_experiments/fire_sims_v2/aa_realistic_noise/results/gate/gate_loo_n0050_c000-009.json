@@ -1,0 +1,541 @@
+{
+ "gate": "loo",
+ "name": "n0050_c000-009",
+ "device": "NVIDIA L40S",
+ "n": 50,
+ "epochs": 300,
+ "checks": [
+  {
+   "name": "n=50 c0: chi[0..94] max rel vs LOO",
+   "got": 5.51766959233646e-07,
+   "want": 0.0,
+   "rel": 5.51766959233646e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@0",
+   "got": 0.28761911392211914,
+   "want": 0.28761911392211914,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@10",
+   "got": 0.21829010546207428,
+   "want": 0.2182900756597519,
+   "rel": 1.3652623920279439e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@100",
+   "got": 0.16224856674671173,
+   "want": 0.16224858164787292,
+   "rel": 9.184154947661227e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: e_chi in {93, 94} (near-tie)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 3.450454823905602e-05,
+   "want": 0.0,
+   "rel": 3.450454823905602e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: chi[0..16] max rel vs LOO",
+   "got": 3.644786943368672e-07,
+   "want": 0.0,
+   "rel": 3.644786943368672e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@0",
+   "got": 0.3307904303073883,
+   "want": 0.3307904303073883,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@10",
+   "got": 0.2429066002368927,
+   "want": 0.2429066002368927,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@100",
+   "got": 0.19013814628124237,
+   "want": 0.19013823568820953,
+   "rel": 4.7022086846482125e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: e_chi",
+   "got": 16,
+   "want": 16,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.092720205837395e-05,
+   "want": 0.0,
+   "rel": 2.092720205837395e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: chi[0..96] max rel vs LOO",
+   "got": 3.5406458209763514e-06,
+   "want": 0.0,
+   "rel": 3.5406458209763514e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: loss@0",
+   "got": 0.38288167119026184,
+   "want": 0.38288167119026184,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: loss@10",
+   "got": 0.32817140221595764,
+   "want": 0.32817140221595764,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: loss@100",
+   "got": 0.1585163176059723,
+   "want": 0.15851642191410065,
+   "rel": 6.580272611245164e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: e_chi",
+   "got": 96,
+   "want": 96,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c2: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.7814036002382636e-05,
+   "want": 0.0,
+   "rel": 2.7814036002382636e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: chi[0..21] max rel vs LOO",
+   "got": 4.985614623365109e-07,
+   "want": 0.0,
+   "rel": 4.985614623365109e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: loss@0",
+   "got": 0.310313880443573,
+   "want": 0.3103138506412506,
+   "rel": 9.603929385093579e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: loss@10",
+   "got": 0.24902601540088654,
+   "want": 0.24902598559856415,
+   "rel": 1.1967554769398703e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: loss@100",
+   "got": 0.17827948927879333,
+   "want": 0.17827951908111572,
+   "rel": 1.6716627726509614e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: e_chi",
+   "got": 21,
+   "want": 21,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c3: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 3.4727054298855364e-05,
+   "want": 0.0,
+   "rel": 3.4727054298855364e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: chi[0..28] max rel vs LOO",
+   "got": 4.5676526383431337e-07,
+   "want": 0.0,
+   "rel": 4.5676526383431337e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: loss@0",
+   "got": 0.31531989574432373,
+   "want": 0.31531986594200134,
+   "rel": 9.451457572140498e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: loss@10",
+   "got": 0.2422124594449997,
+   "want": 0.24221250414848328,
+   "rel": 1.84563077709754e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: loss@100",
+   "got": 0.16565559804439545,
+   "want": 0.1656557321548462,
+   "rel": 8.095732368929021e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: e_chi",
+   "got": 28,
+   "want": 28,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c4: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 4.933719174005091e-05,
+   "want": 0.0,
+   "rel": 4.933719174005091e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: chi[0..23] max rel vs LOO",
+   "got": 3.3895605611178325e-07,
+   "want": 0.0,
+   "rel": 3.3895605611178325e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: loss@0",
+   "got": 0.2491699457168579,
+   "want": 0.2491699457168579,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: loss@10",
+   "got": 0.21624189615249634,
+   "want": 0.21624191105365753,
+   "rel": 6.89096779638021e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: loss@100",
+   "got": 0.1483890414237976,
+   "want": 0.14838743209838867,
+   "rel": 1.0845429642358795e-05,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: e_chi",
+   "got": 23,
+   "want": 23,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c5: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 3.870872387778945e-05,
+   "want": 0.0,
+   "rel": 3.870872387778945e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: chi[0..27] max rel vs LOO",
+   "got": 5.485323413267906e-07,
+   "want": 0.0,
+   "rel": 5.485323413267906e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: loss@0",
+   "got": 0.3294121325016022,
+   "want": 0.3294121325016022,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: loss@10",
+   "got": 0.2582058012485504,
+   "want": 0.2582058310508728,
+   "rel": 1.1542079647597348e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: loss@100",
+   "got": 0.18645930290222168,
+   "want": 0.18645930290222168,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: e_chi",
+   "got": 27,
+   "want": 27,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c6: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.5988076231442392e-05,
+   "want": 0.0,
+   "rel": 2.5988076231442392e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: chi[0..28] max rel vs LOO",
+   "got": 4.3826776163768955e-07,
+   "want": 0.0,
+   "rel": 4.3826776163768955e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: loss@0",
+   "got": 0.33687710762023926,
+   "want": 0.33687710762023926,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: loss@10",
+   "got": 0.24038106203079224,
+   "want": 0.24038106203079224,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: loss@100",
+   "got": 0.1639595776796341,
+   "want": 0.1639600247144699,
+   "rel": 2.7264868549536914e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: e_chi",
+   "got": 28,
+   "want": 28,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c7: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.5917324819602072e-05,
+   "want": 0.0,
+   "rel": 2.5917324819602072e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c8: chi[0..100] max rel vs LOO",
+   "got": 5.841214942847728e-07,
+   "want": 0.0,
+   "rel": 5.841214942847728e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c8: loss@0",
+   "got": 0.35755297541618347,
+   "want": 0.35755297541618347,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c8: loss@10",
+   "got": 0.28982630372047424,
+   "want": 0.28982630372047424,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c8: loss@100",
+   "got": 0.22993040084838867,
+   "want": 0.22993047535419464,
+   "rel": 3.2403625027654925e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c8: e_chi (late; info)",
+   "got": 271,
+   "want": 293,
+   "rel": 0.07508532423208192,
+   "tol": null,
+   "ok": true,
+   "info": true
+  },
+  {
+   "name": "n=50 c9: chi[0..59] max rel vs LOO",
+   "got": 8.24668688892416e-07,
+   "want": 0.0,
+   "rel": 8.24668688892416e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c9: loss@0",
+   "got": 0.3565346896648407,
+   "want": 0.3565346896648407,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c9: loss@10",
+   "got": 0.2774042785167694,
+   "want": 0.2774042785167694,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c9: loss@100",
+   "got": 0.15827134251594543,
+   "want": 0.15827152132987976,
+   "rel": 1.1297922810626915e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c9: e_chi",
+   "got": 59,
+   "want": 59,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c9: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.3472779503208585e-05,
+   "want": 0.0,
+   "rel": 2.3472779503208585e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "ok": true
+}

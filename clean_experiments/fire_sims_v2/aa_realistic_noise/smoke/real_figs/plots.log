@@ -1,0 +1,24 @@
+      models    of  catalogs  crossed  twins
+n                                           
+50       100  1000        10    1.000    100
+75         0  1000         0      NaN      0
+100        0  1000         0      NaN      0
+150      600  1000        60    1.000    600
+200      700  1000        70    0.990    700
+300     1000  1000       100    0.963   1000
+500     1000  1000       100    0.906   1000
+750     1000  1000       100    0.786   1000
+1000    1000  1000       100    0.646   1000
+1500    1000  1000       100    0.592   1000
+2000    1000  1000       100    0.389   1000
+wrote smoke/real_figs/noisy_error_vs_n.pdf
+wrote smoke/real_figs/noisy_cost_of_noise.pdf
+wrote smoke/real_figs/chi_stop_stats.pdf
+wrote smoke/real_figs/chi_stop_overfit.pdf
+wrote smoke/real_figs/chi_stop_overfit_paper.pdf
+wrote smoke/real_figs/baryon_budget.pdf
+wrote smoke/real_figs/rhodm_vs_n_baryon.pdf
+wrote smoke/real_figs/density_vs_R_noisy.pdf
+wrote smoke/real_figs/density_vs_R_clean.pdf
+wrote smoke/real_figs/noisy_rotation_curve_sun.pdf
+wrote smoke/real_figs/noisy_diagnostics.pdf

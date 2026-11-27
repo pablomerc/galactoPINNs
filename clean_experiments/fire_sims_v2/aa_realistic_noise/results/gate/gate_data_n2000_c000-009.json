@@ -1,0 +1,189 @@
+{
+ "gate": "data",
+ "name": "n2000_c000-009",
+ "device": "NVIDIA L40S",
+ "n": 2000,
+ "checks": [
+  {
+   "name": "fac == build_contexts_bfe residual fac",
+   "got": 0.2480838448007715,
+   "want": 0.2480838448007715,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "x_obs identical",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "a_obs identical",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "replay x bit-identical (all catalogs)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "replay a bit-identical (all catalogs)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "replay nv bit-identical (all catalogs)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "replay invsig bit-identical (all catalogs)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "replay w bit-identical (all catalogs)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "max |mean(W) - 1|",
+   "got": 1.1920928955078125e-07,
+   "want": 0.0,
+   "rel": 1.1920928955078125e-07,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "twin seeds == clean shard seeds",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "twin seeds == clean params seeds",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "twin x_cat == clean x_cat",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "twin pool_idx == clean pool_idx",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity bub_a (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity a_sun (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity flux_sun (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity flux_line (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity ring_aR (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity ring_aR_sec (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-06,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "eval identity lap_pix (max|d|/max|ref|)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 1e-05,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "ok": true
+}

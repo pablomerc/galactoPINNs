@@ -1,0 +1,48 @@
+50 D_noise gacc 16.14069 6.63791 35.99467
+50 D_stop gacc -10.82570 -30.34253 -0.22079
+50 D_total gacc 5.21406 1.53246 13.16051
+50 D_stop gacc (crossed) -10.83060 -30.34668 -0.23290
+50 crossed % 99.90000
+50 chi-stop epoch (crossers) 36.00000 11.00000 310.00000
+50 chi @2500 0.49412 0.34973 0.67235
+50 chi_noise 0.77761 0.65229 0.91488
+50 chi_noise stored-key max|diff| 0.00000
+50 chi_twin 0.80498 0.66349 0.95186
+50 twins <= chi* % 48.00000
+50 beta chi (median) 0.13969
+50 beta @2500 (median) 0.44221
+50 beta twin (median) 0.00220
+50 n_catalogs 100.00000
+50 n_models 1000.00000
+200 D_noise gacc 8.78015 4.44001 16.94253
+200 D_stop gacc -4.61643 -12.93636 -0.41769
+200 D_total gacc 3.64853 1.77343 7.55699
+200 D_stop gacc (crossed) -4.64137 -12.94886 -0.52683
+200 crossed % 99.30000
+200 chi-stop epoch (crossers) 221.00000 35.00000 1312.80000
+200 chi @2500 0.67440 0.59368 0.77513
+200 chi_noise 0.79007 0.72787 0.86564
+200 chi_noise stored-key max|diff| 0.00000
+200 chi_twin 0.81970 0.74949 0.90119
+200 twins <= chi* % 30.90000
+200 beta chi (median) 0.07038
+200 beta @2500 (median) 0.20890
+200 beta twin (median) 0.00196
+200 n_catalogs 100.00000
+200 n_models 1000.00000
+2000 D_noise gacc 2.35131 1.29742 3.84031
+2000 D_stop gacc 0.00000 -1.07187 0.04032
+2000 D_total gacc 2.19371 1.14983 3.51140
+2000 D_stop gacc (crossed) -0.37575 -1.43490 0.19168
+2000 crossed % 38.90000
+2000 chi-stop epoch (crossers) 2056.00000 934.20000 2466.40000
+2000 chi @2500 0.80602 0.77837 0.83254
+2000 chi_noise 0.79837 0.77489 0.81835
+2000 chi_noise stored-key max|diff| 0.00000
+2000 chi_twin 0.82653 0.80003 0.84468
+2000 twins <= chi* % 3.40000
+2000 beta chi (median) 0.03584
+2000 beta @2500 (median) 0.03883
+2000 beta twin (median) -0.00035
+2000 n_catalogs 100.00000
+2000 n_models 1000.00000

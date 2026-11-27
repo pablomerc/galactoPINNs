@@ -1,0 +1,339 @@
+{
+ "gate": "vs_single",
+ "name": "n2000_c000-009",
+ "device": "NVIDIA L40S",
+ "B": 100,
+ "n": 2000,
+ "seconds_data": 2.7717652320861816,
+ "seconds_train": 207.28997945785522,
+ "peak_gib": 6.878352165222168,
+ "ms_per_model_epoch": 0.8291599178314208,
+ "checks": [
+  {
+   "name": "loss@0",
+   "got": 0.3256482183933258,
+   "want": 0.3256482183933258,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "chi@0",
+   "got": 1.2971802949905396,
+   "want": 1.297180414199829,
+   "rel": 9.189877658855039e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "loss@10",
+   "got": 0.2808290421962738,
+   "want": 0.2808290719985962,
+   "rel": 1.0612264134124416e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "chi@10",
+   "got": 1.1208553314208984,
+   "want": 1.1208553314208984,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "loss@100",
+   "got": 0.21339139342308044,
+   "want": 0.21339145302772522,
+   "rel": 2.7932068746849836e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "chi@100",
+   "got": 0.8657211661338806,
+   "want": 0.8657212257385254,
+   "rel": 6.884970105147659e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "acc_b2@4",
+   "got": 0.5358703136444092,
+   "want": 0.5358703136444092,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "gacc_b2@4",
+   "got": 0.18421056866645813,
+   "want": 0.18421059846878052,
+   "rel": 1.6178397288513224e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "flux_b2@4",
+   "got": -0.20745962858200073,
+   "want": -0.20745964348316193,
+   "rel": 7.182679695461047e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "sun_off@4 (diff/|a_sun|)",
+   "got": 0.9575850963592529,
+   "want": 0.957585334777832,
+   "rel": 1.3247449714981485e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "acc_b2@9",
+   "got": 0.4100530743598938,
+   "want": 0.410053014755249,
+   "rel": 1.4535838488427544e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "gacc_b2@9",
+   "got": 0.1342216432094574,
+   "want": 0.1342216432094574,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "flux_b2@9",
+   "got": -0.3633587956428528,
+   "want": -0.3633587956428528,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "sun_off@9 (diff/|a_sun|)",
+   "got": 0.7475625276565552,
+   "want": 0.747562825679779,
+   "rel": 1.6559312143726856e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "acc_b2@49",
+   "got": 0.26921308040618896,
+   "want": 0.2692131996154785,
+   "rel": 4.428062538863742e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "gacc_b2@49",
+   "got": 0.06029798835515976,
+   "want": 0.06029793247580528,
+   "rel": 9.267209293284395e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "flux_b2@49",
+   "got": -0.30702102184295654,
+   "want": -0.30702102184295654,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "sun_off@49 (diff/|a_sun|)",
+   "got": 0.4842795133590698,
+   "want": 0.48427945375442505,
+   "rel": 3.311862428745371e-08,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "acc_b2@99",
+   "got": 0.08766897022724152,
+   "want": 0.08766908198595047,
+   "rel": 1.2747790378853097e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "gacc_b2@99",
+   "got": 0.051834288984537125,
+   "want": 0.05183430016040802,
+   "rel": 2.156076419623787e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "flux_b2@99",
+   "got": -0.3289349675178528,
+   "want": -0.3289342224597931,
+   "rel": 2.26506699618767e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "sun_off@99 (diff/|a_sun|)",
+   "got": 0.12765443325042725,
+   "want": 0.1276547908782959,
+   "rel": 1.9871174572472228e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "e_chi member0 vs single (crossed_ref=False, e_ref=2499)",
+   "got": 2499,
+   "want": 2499,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": true
+  },
+  {
+   "name": "final_eval gacc_b2 (ref chi model)",
+   "got": 0.05059529468417168,
+   "want": 0.050595324486494064,
+   "rel": 5.890331067348598e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "final_eval flux_b2 (ref chi model)",
+   "got": -0.2880345582962036,
+   "want": -0.2880345582962036,
+   "rel": 0.0,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "final_eval dex_b2 (ref chi model)",
+   "got": 0.17462417483329773,
+   "want": 0.17462430894374847,
+   "rel": 7.679941518290434e-07,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "gacc_b2@2499 vmapped vs single (info)",
+   "got": 0.048980772495269775,
+   "want": 0.050595324486494064,
+   "rel": 0.03191109001636505,
+   "tol": null,
+   "ok": true,
+   "info": true
+  },
+  {
+   "name": "e_chi == first crossing of stored chi (models off)",
+   "got": 0,
+   "want": 0,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "crossed == any(chi <= chi*) (models off)",
+   "got": 0,
+   "want": 0,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "never-crossed: chi raw keys == end raw keys (models off)",
+   "got": 0,
+   "want": 0,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "post-hoc chi from pred_chi vs chi[e_chi] (max rel)",
+   "got": 2.2432951141126978e-07,
+   "want": 0.0,
+   "rel": 2.2432951141126978e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "post-hoc chi from pred_end vs chi[-1] (max rel)",
+   "got": 2.246613917122886e-07,
+   "want": 0.0,
+   "rel": 2.246613917122886e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "Jensen: chi_ens <= mean member chi (max excess)",
+   "got": 0.0,
+   "want": 0.0,
+   "rel": 0.0,
+   "tol": 0.0,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "crossed fraction",
+   "got": 0.37,
+   "want": null,
+   "rel": null,
+   "tol": null,
+   "ok": true,
+   "info": true
+  },
+  {
+   "name": "median e_chi (crossed)",
+   "got": 2322.0,
+   "want": null,
+   "rel": null,
+   "tol": null,
+   "ok": true,
+   "info": true
+  },
+  {
+   "name": "peak GPU memory [GiB] < 40",
+   "got": 6.878352165222168,
+   "want": 0.0,
+   "rel": 6.878352165222168,
+   "tol": 40.0,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "seconds_ref_single": 17.463582515716553,
+ "ok": true
+}

@@ -1,0 +1,49 @@
+{
+ "shards": 110,
+ "models": 11000,
+ "crossed": 9268,
+ "posthoc_max_rel": 2.090738215655486e-06,
+ "posthoc_undetermined": 0,
+ "chi_ens_end_max_rel": 1.284811465212697e-06,
+ "jensen_max_rel_excess": 1.4149168743410908e-07,
+ "provenance": {
+  "arm": "W",
+  "chi_star": 0.7978845608,
+  "chunk_size": 10,
+  "code": {
+   "clean_common_54102513.py": "541025131d313465",
+   "datasets.py": "f1358877c30502fb",
+   "loo_vs_chi.py": "0b2037420aa8aaf2",
+   "mock_catalog/draw.py": "956003f6caf58362",
+   "noise.py": "5c052b67d5b6a614",
+   "run_arch_bfe_vmap.py": "b3209a084b90dfc9",
+   "run_noise_vmap.py": "25d69c8ff2d86714",
+   "train_clean_645d0c99.py": "645d0c99725e30e3",
+   "train_noisy.py": "f5e5a4fc6d44e387",
+   "val_split_check.py": "c1c119da6dde17fd"
+  },
+  "device": "NVIDIA L40S",
+  "epochs": 2500,
+  "family": "het",
+  "hist_fine_seg": 5,
+  "hist_fine_until": 300,
+  "jax": "0.8.2",
+  "matmul_precision": "highest",
+  "members": 10,
+  "n_colloc": 512,
+  "schedule": [
+   [
+    5,
+    60
+   ],
+   [
+    50,
+    44
+   ]
+  ],
+  "seed_scheme": "clean",
+  "seg": 50
+ },
+ "problems": [],
+ "ok": true
+}

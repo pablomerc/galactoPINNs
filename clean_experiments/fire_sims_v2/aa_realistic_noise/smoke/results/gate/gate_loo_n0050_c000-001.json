@@ -1,0 +1,118 @@
+{
+ "gate": "loo",
+ "name": "n0050_c000-001",
+ "device": "cpu",
+ "n": 50,
+ "epochs": 150,
+ "checks": [
+  {
+   "name": "n=50 c0: chi[0..94] max rel vs LOO",
+   "got": 4.25270354753593e-06,
+   "want": 0.0,
+   "rel": 4.25270354753593e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@0",
+   "got": 0.2876192033290863,
+   "want": 0.28761911392211914,
+   "rel": 3.10851959284264e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@10",
+   "got": 0.21829022467136383,
+   "want": 0.2182900756597519,
+   "rel": 6.826311960139719e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: loss@100",
+   "got": 0.16224850714206696,
+   "want": 0.16224858164787292,
+   "rel": 4.59207740277634e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: e_chi in {93, 94} (near-tie)",
+   "got": true,
+   "want": true,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c0: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 4.6335651859408244e-05,
+   "want": 0.0,
+   "rel": 4.6335651859408244e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: chi[0..16] max rel vs LOO",
+   "got": 1.546007865727006e-06,
+   "want": 0.0,
+   "rel": 1.546007865727006e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@0",
+   "got": 0.33079054951667786,
+   "want": 0.3307904303073883,
+   "rel": 3.603770721838373e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@10",
+   "got": 0.24290648102760315,
+   "want": 0.2429066002368927,
+   "rel": 4.907618631477817e-07,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: loss@100",
+   "got": 0.1901388317346573,
+   "want": 0.19013823568820953,
+   "rel": 3.1348058655567e-06,
+   "tol": 0.0001,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: e_chi",
+   "got": 16,
+   "want": 16,
+   "rel": 0.0,
+   "tol": null,
+   "ok": true,
+   "info": false
+  },
+  {
+   "name": "n=50 c1: chi-stop params vs LOO checkpoint (max rel)",
+   "got": 2.842542016878724e-05,
+   "want": 0.0,
+   "rel": 2.842542016878724e-05,
+   "tol": 0.001,
+   "ok": true,
+   "info": false
+  }
+ ],
+ "ok": true
+}
